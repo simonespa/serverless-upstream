@@ -27,6 +27,6 @@
     "serverless-http": "^3.2.0"
   },
   "devDependencies": {
-    "serverless": "^3.36.0"
+    "serverless": "^4.33.0"
   }
 }
