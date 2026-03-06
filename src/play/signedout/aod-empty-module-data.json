@@ -1,0 +1,29 @@
+{
+  "$schema": "https://rms.api.bbc.co.uk/docs/swagger.json#/definitions/ExperienceResponse",
+  "data": [
+    {
+      "type": "inline_display_module",
+      "id": "aod_play_area",
+      "style": null,
+      "title": "Player",
+      "description": null,
+      "state": "ok",
+      "uris": null,
+      "controls": null,
+      "total": 1,
+      "data": []
+    },
+    {
+      "type": "inline_display_module",
+      "id": "play_queue",
+      "style": null,
+      "title": "Coming Up Next",
+      "description": "Sorry, we’re having some trouble loading your shows. Come back soon to try again.",
+      "state": "empty",
+      "uris": null,
+      "controls": null,
+      "total": 0,
+      "data": []
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "$schema": "https://rms.api.bbc.co.uk/docs/swagger.json#/definitions/ExperienceResponse",
+  "data": [
+    {
+      "type": "inline_display_module",
+      "id": "listen_live",
+      "style": null,
+      "title": "Listen Live",
+      "description": "National BBC Stations",
+      "state": "error",
+      "uris": null,
+      "data": [
+        {
+          "type": "display_item",
+          "id": "listen_live_error",
+          "urn": "bbc:radio:content:listen_live_error",
+          "network": null,
+          "titles": {
+            "primary": "Sorry, we’re having some trouble loading your shows. Please come back soon to try again.",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "type": "inline_display_module",
+      "id": "priority_brands",
+      "style": null,
+      "title": "Hot Podcasts",
+      "description": null,
+      "state": "error",
+      "uris": null,
+      "data": [
+        {
+          "type": "display_item",
+          "id": "priority_brands_error",
+          "urn": "bbc:radio:content:priority_brands_error",
+          "network": null,
+          "titles": {
+            "primary": "Sorry, we’re having some trouble loading your shows. Please come back soon to try again.",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "type": "inline_display_module",
+      "id": "continue_listening",
+      "style": null,
+      "title": "Continue Listening",
+      "description": "Play History",
+      "state": "error",
+      "uris": null,
+      "data": [
+        {
+          "type": "display_item",
+          "id": "continue_listening_error",
+          "urn": "bbc:radio:content:continue_listening_error",
+          "network": null,
+          "titles": {
+            "primary": "Sorry, we’re having some trouble loading your shows. Please come back soon to try again.",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "type": "inline_display_module",
+      "id": "music_mixes",
+      "style": null,
+      "title": "Music Mixes",
+      "description": null,
+      "state": "error",
+      "uris": {
+        "pagination": {
+          "uri": "/v2/my/collections/p06pk7l2/members/latest/playable?offset={offset}&limit={limit}",
+          "offset": 0,
+          "limit": 30,
+          "total": 99
+        }
+      },
+      "data": [
+        {
+          "type": "display_item",
+          "id": "music_mixes_error",
+          "urn": "bbc:radio:content:music_mixes_error",
+          "network": null,
+          "titles": {
+            "primary": "Sorry, we’re having some trouble loading your shows. Please come back soon to try again.",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "type": "inline_display_module",
+      "id": "editorial_collection",
+      "style": null,
+      "title": "Daily Discovery",
+      "description": null,
+      "state": "error",
+      "uris": null,
+      "data": [
+        {
+          "type": "display_item",
+          "id": "editorial_collection_error",
+          "urn": "bbc:radio:content:editorial_collection_error",
+          "network": null,
+          "titles": {
+            "primary": "Sorry, we’re having some trouble loading your shows. Please come back soon to try again.",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "type": "inline_display_module",
+      "id": "recommendations",
+      "style": null,
+      "title": "Recommended For You",
+      "description": "Latest episodes recommended for you",
+      "state": "error",
+      "uris": null,
+      "data": [
+        {
+          "type": "display_item",
+          "id": "recommendations_error",
+          "urn": "bbc:radio:content:recommendations_error",
+          "network": null,
+          "titles": {
+            "primary": "Sorry, we’re having some trouble loading your shows. Please come back soon to try again.",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "type": "inline_display_module",
+      "id": "categories",
+      "style": null,
+      "title": "Categories",
+      "description": null,
+      "state": "error",
+      "uris": null,
+      "data": [
+        {
+          "type": "display_item",
+          "id": "categories_error",
+          "urn": "bbc:radio:content:categories_error",
+          "network": null,
+          "titles": {
+            "primary": "Sorry, we’re having some trouble loading your shows. Please come back soon to try again.",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "type": "inline_display_module",
+      "id": "listen_later",
+      "style": null,
+      "title": "Bookmark to listen later",
+      "description": "Save episodes of your favourite shows to enjoy whenever you like. Just look out for the +Bookmark button.",
+      "state": "error",
+      "uris": null,
+      "data": [
+        {
+          "type": "display_item",
+          "id": "listen_later_error",
+          "urn": "bbc:radio:content:listen_later_error",
+          "network": null,
+          "titles": {
+            "primary": "Sorry, we’re having some trouble loading your shows. Please come back soon to try again.",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": null
+        }
+      ]
+    }
+  ]
+}

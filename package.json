@@ -1,0 +1,32 @@
+{
+  "name": "mockery",
+  "version": "1.0.0",
+  "description": "An example of serverless app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/simonespa/serverless-echo-api.git"
+  },
+  "keywords": [
+    "Serverless",
+    "AWS",
+    "AWS Lambda"
+  ],
+  "author": {
+    "name": "Simone Spaccarotella",
+    "email": "spa.simone@gmail.com",
+    "url": "https://www.linkedin.com/in/simonespaccarotella"
+  },
+  "bugs": {
+    "url": "https://github.com/simonespa/serverless-echo-api/issues"
+  },
+  "homepage": "https://github.com/simonespa/serverless-echo-api#readme",
+  "license": "GPL-3.0-or-later",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "serverless-http": "^3.2.0"
+  },
+  "devDependencies": {
+    "serverless": "^3.36.0"
+  }
+}

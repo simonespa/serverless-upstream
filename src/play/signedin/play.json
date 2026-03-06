@@ -1,0 +1,2090 @@
+{
+  "$schema": "https://rms.api.bbc.co.uk/docs/swagger.json#/definitions/ExperienceResponse",
+  "data": [
+    {
+      "type": "inline_display_module",
+      "id": "live_play_area",
+      "style": null,
+      "title": "Player",
+      "description": null,
+      "state": "ok",
+      "uris": {
+        "pagination": {
+          "uri": "/v2/my/broadcasts/poll/bbc_radio_one?experience=domestic&offset={offset}&limit={limit}",
+          "offset": 0,
+          "limit": 5,
+          "total": 31
+        },
+        "polling": {
+          "uri": "/v2/my/broadcasts/poll/bbc_radio_one?experience=domestic&offset={offset}&limit={limit}",
+          "wait_before_poll_sec": 1800
+        }
+      },
+      "controls": null,
+      "total": 31,
+      "data": [
+        {
+          "type": "broadcast_summary",
+          "id": "p09mhg2v",
+          "urn": "urn:bbc:radio:episode:m000xsp7",
+          "start": "2021-07-15T09:00:00Z",
+          "end": "2021-07-15T09:32:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 1920,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Radio 1 Anthems",
+            "secondary": "with Greg James",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "Big anthems and tunes you haven't heard in ages!",
+            "medium": "Big anthems and tunes you haven't heard in ages!",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p091jz16.jpg",
+          "container": {
+            "type": "brand",
+            "id": "b094db4n",
+            "urn": "urn:bbc:radio:brand:b094db4n",
+            "title": "Radio 1 Anthems",
+            "activities": []
+          },
+          "playable_item": null
+        },
+        {
+          "type": "broadcast_summary",
+          "id": "p09mhg2w",
+          "urn": "urn:bbc:radio:episode:m000xsp9",
+          "start": "2021-07-15T09:32:00Z",
+          "end": "2021-07-15T10:02:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 1800,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Radio 1 Anthems",
+            "secondary": "with Clara Amfo",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "Big anthems and tunes you haven't heard in ages!",
+            "medium": "Big anthems and tunes you haven't heard in ages!",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p07t89mr.jpg",
+          "container": {
+            "type": "brand",
+            "id": "b094db4n",
+            "urn": "urn:bbc:radio:brand:b094db4n",
+            "title": "Radio 1 Anthems",
+            "activities": []
+          },
+          "playable_item": null
+        },
+        {
+          "type": "broadcast_summary",
+          "id": "p09mhg2y",
+          "urn": "urn:bbc:radio:episode:m000xspc",
+          "start": "2021-07-15T10:02:00Z",
+          "end": "2021-07-15T11:45:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 6180,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Clara Amfo",
+            "secondary": "15/07/2021",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "The home of Radio 1's Live Lounge.",
+            "medium": "The home of Radio 1's Live Lounge.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09b0gd5.jpg",
+          "container": {
+            "type": "brand",
+            "id": "b039rx03",
+            "urn": "urn:bbc:radio:brand:b039rx03",
+            "title": "Clara Amfo",
+            "activities": []
+          },
+          "playable_item": null
+        },
+        {
+          "type": "broadcast_summary",
+          "id": "p09mhg30",
+          "urn": "urn:bbc:radio:episode:m000xspf",
+          "start": "2021-07-15T11:45:00Z",
+          "end": "2021-07-15T12:00:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 900,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Newsbeat",
+            "secondary": "15/07/2021",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "The latest news from around the UK and around the world.",
+            "medium": "The latest news from around the UK and around the world.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p06s6rc4.jpg",
+          "container": {
+            "type": "brand",
+            "id": "b006wkry",
+            "urn": "urn:bbc:radio:brand:b006wkry",
+            "title": "Newsbeat",
+            "activities": []
+          },
+          "playable_item": null
+        },
+        {
+          "type": "broadcast_summary",
+          "id": "p09mhg33",
+          "urn": "urn:bbc:radio:episode:m000xsph",
+          "start": "2021-07-15T12:00:00Z",
+          "end": "2021-07-15T14:32:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 9120,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Scott Mills",
+            "secondary": "15/07/2021",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "Scott and Chris entertain the nation.",
+            "medium": "Scott and Chris entertain the nation.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09b0gqt.jpg",
+          "container": {
+            "type": "brand",
+            "id": "b006wkt4",
+            "urn": "urn:bbc:radio:brand:b006wkt4",
+            "title": "Scott Mills",
+            "activities": []
+          },
+          "playable_item": null
+        }
+      ],
+      "image_url": null
+    },
+    {
+      "type": "inline_display_module",
+      "id": "recent_tracks",
+      "style": null,
+      "title": "Recent Tracks",
+      "description": null,
+      "state": "ok",
+      "uris": {
+        "pagination": {
+          "uri": "/v2/services/bbc_radio_one/segments/latest?experience=domestic&offset={offset}&limit={limit}",
+          "offset": 0,
+          "limit": 4,
+          "total": 4
+        },
+        "polling": {
+          "uri": "/v2/services/bbc_radio_one/segments/latest?experience=domestic&offset={offset}&limit={limit}",
+          "wait_before_poll_sec": 30
+        }
+      },
+      "controls": null,
+      "total": 4,
+      "data": [
+        {
+          "type": "segment_item",
+          "id": "p09phblr",
+          "urn": "urn:bbc:radio:segment:music:nzzgdq",
+          "segment_type": "music",
+          "titles": {
+            "primary": "Icona Pop",
+            "secondary": "I Love It (feat. Charli XCX)",
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p01btg1n.jpg",
+          "offset": {
+            "start": 330,
+            "end": 483,
+            "label": "Less Than a Minute Ago",
+            "now_playing": false
+          },
+          "uris": []
+        },
+        {
+          "type": "segment_item",
+          "id": "p09phbbb",
+          "urn": "urn:bbc:radio:segment:music:nznwrr",
+          "segment_type": "music",
+          "titles": {
+            "primary": "LMFAO",
+            "secondary": "Party Rock Anthem",
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p01bwfys.jpg",
+          "offset": {
+            "start": 139,
+            "end": 330,
+            "label": "3 Minutes Ago",
+            "now_playing": false
+          },
+          "uris": []
+        },
+        {
+          "type": "segment_item",
+          "id": "p09phb3k",
+          "urn": "urn:bbc:radio:segment:music:n3cbhd",
+          "segment_type": "music",
+          "titles": {
+            "primary": "Justin Bieber",
+            "secondary": "What Do You Mean?",
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p030zzr7.jpg",
+          "offset": {
+            "start": 30,
+            "end": 138,
+            "label": "6 Minutes Ago",
+            "now_playing": false
+          },
+          "uris": []
+        },
+        {
+          "type": "segment_item",
+          "id": "p09ph9sl",
+          "urn": "urn:bbc:radio:segment:music:n6v9w5",
+          "segment_type": "music",
+          "titles": {
+            "primary": "MIST",
+            "secondary": "Rollin' (feat. Burna Boy)",
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09mgg07.jpg",
+          "offset": {
+            "start": 10617,
+            "end": 10776,
+            "label": "9 Minutes Ago",
+            "now_playing": false
+          },
+          "uris": []
+        }
+      ],
+      "image_url": null
+    },
+    {
+      "type": "inline_display_module",
+      "id": "display_promos",
+      "style": null,
+      "title": "More from Radio 1",
+      "description": null,
+      "state": "ok",
+      "uris": null,
+      "controls": null,
+      "total": null,
+      "data": [
+        {
+          "type": "display_item",
+          "id": "p09pcjjh",
+          "urn": "urn:bbc:radio:promotion:p09pcjjh",
+          "network": null,
+          "titles": {
+            "primary": "BBC Sounds Audio Lab",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Can you make the next podcast everyone talks about?",
+            "medium": null,
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09p7kl3.jpg",
+          "uris": [
+            {
+              "type": "link",
+              "id": null,
+              "label": "Link",
+              "uri": "https://www.bbc.co.uk/programmes/articles/1GypzkzY4yxz5RqT1bLCzGb/can-your-podcast-get-the-uk-talking"
+            }
+          ],
+          "cta_text": null,
+          "item": null
+        },
+        {
+          "type": "display_item",
+          "id": "p09fgn1s",
+          "urn": "urn:bbc:radio:promotion:p09fgn1s",
+          "network": null,
+          "titles": {
+            "primary": "Radio 1 Relax - listen now",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Listen to our new 24/7 stream to help unwind your mind.",
+            "medium": null,
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09ff0cf.jpg",
+          "uris": [
+            {
+              "type": "link",
+              "id": null,
+              "label": "Link",
+              "uri": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_one_relax"
+            }
+          ],
+          "cta_text": null,
+          "item": null
+        },
+        {
+          "type": "display_item",
+          "id": "p084qcqw",
+          "urn": "urn:bbc:radio:promotion:p084qcqw",
+          "network": null,
+          "titles": {
+            "primary": "The Playlist",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Listen to the mix",
+            "medium": null,
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p06w6mqb.jpg",
+          "uris": [
+            {
+              "type": "link",
+              "id": null,
+              "label": "Link",
+              "uri": "https://www.bbc.co.uk/programmes/articles/3tqPdBWF9yMbTrfjWvfKV8t/radio-1-playlist"
+            }
+          ],
+          "cta_text": null,
+          "item": null
+        },
+        {
+          "type": "display_item",
+          "id": "p08qxr9v",
+          "urn": "urn:bbc:radio:promotion:p08qxr9v",
+          "network": null,
+          "titles": {
+            "primary": "Subscribe to the Live Lounge",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "And get all the latest performances",
+            "medium": null,
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08q5pzt.jpg",
+          "uris": [
+            {
+              "type": "link",
+              "id": null,
+              "label": "Link",
+              "uri": "https://www.bbc.co.uk/sounds/brand/p01029mq"
+            }
+          ],
+          "cta_text": null,
+          "item": null
+        },
+        {
+          "type": "display_item",
+          "id": "p08v2r2k",
+          "urn": "urn:bbc:radio:promotion:p08v2r2k",
+          "network": null,
+          "titles": {
+            "primary": "Radio 1 Dance – listen now",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "24 hours of dance, everyday",
+            "medium": null,
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08rq8hh.jpg",
+          "uris": [
+            {
+              "type": "link",
+              "id": null,
+              "label": "Link",
+              "uri": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_one_dance"
+            }
+          ],
+          "cta_text": null,
+          "item": null
+        },
+        {
+          "type": "display_item",
+          "id": "p087jqwq",
+          "urn": "urn:bbc:radio:promotion:p087jqwq",
+          "network": null,
+          "titles": {
+            "primary": "The Official Chart",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Discover who is Number 1",
+            "medium": null,
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0807d3r.jpg",
+          "uris": [
+            {
+              "type": "link",
+              "id": null,
+              "label": "Link",
+              "uri": "https://www.officialcharts.com/charts/singles-chart/"
+            }
+          ],
+          "cta_text": null,
+          "item": null
+        }
+      ],
+      "image_url": null
+    },
+    {
+      "type": "inline_display_module",
+      "id": "playable_promos",
+      "style": null,
+      "title": "Highlights",
+      "description": null,
+      "state": "ok",
+      "uris": null,
+      "controls": null,
+      "total": null,
+      "data": [
+        {
+          "type": "playable_item",
+          "id": "m000xmbm",
+          "urn": "urn:bbc:radio:episode:m000xmbn",
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Radio 1 Anthems",
+            "secondary": "with Greg James",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Big anthems and tunes you haven't heard in ages!",
+            "medium": "Big anthems and tunes you haven't heard in ages!",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p091jz16.jpg",
+          "duration": {
+            "value": 1920,
+            "label": "32 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "b094db4n",
+            "urn": "urn:bbc:radio:brand:b094db4n",
+            "title": "Radio 1 Anthems",
+            "synopses": {
+              "short": "Radio 1's biggest anthems...",
+              "medium": "Radio 1's biggest anthems...",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 27000000,
+                "label": "27 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 35000000,
+                "label": "35 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 86000000,
+                "label": "86 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2021-07-08T09:34:24Z",
+            "to": "2021-08-07T09:32:00Z",
+            "label": "Available for 23 days"
+          },
+          "release": {
+            "date": "2021-07-08T00:00:00Z",
+            "label": "08 Jul 2021"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=b094db4n&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m000xl3g",
+          "urn": "urn:bbc:radio:episode:m000xl3h",
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Radio 1's Decompression Session",
+            "secondary": "Managing Emotions",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Stuart Sandeman explains how to work through difficult emotions in three simple steps.",
+            "medium": "Stuart Sandeman explains how you can work through difficult emotions in three simple steps - all over a mellow mix of music.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09hwvc7.jpg",
+          "duration": {
+            "value": 3600,
+            "label": "60 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "p09652dl",
+            "urn": "urn:bbc:radio:brand:p09652dl",
+            "title": "Radio 1's Decompression Session",
+            "synopses": {
+              "short": "Stuart Sandeman gives you tools to remain grounded - no matter what life throws at you.",
+              "medium": "Stuart Sandeman gives you the tools to remain grounded - no matter what life throws at you.",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 49000000,
+                "label": "49 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 65000000,
+                "label": "65 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 160000000,
+                "label": "160 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2021-07-06T02:02:07Z",
+            "to": "2021-08-13T13:00:00Z",
+            "label": "Available for 29 days"
+          },
+          "release": {
+            "date": "2021-07-06T00:00:00Z",
+            "label": "06 Jul 2021"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=p09652dl&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m000xf4w",
+          "urn": "urn:bbc:radio:episode:m000xf4x",
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "The Radio 1 Interview",
+            "secondary": "Lorde on the four-legged muse for her new album",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "The Solar Power superstar speaks to Annie Mac from her bed in New Zealand.",
+            "medium": "The Solar Power superstar speaks to Annie Mac from her bed in New Zealand, sharing how being outside in nature with her dog influenced the direction of her new album.",
+            "long": "The Solar Power superstar speaks to Annie Mac from her bed in New Zealand. She recounts a life-changing trip to Antarctica that forced her to confront climate change and explains how getting a dog changed her outlook on nature...and inspired her new music."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09n470l.jpg",
+          "duration": {
+            "value": 900,
+            "label": "15 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "m000m5dl",
+            "urn": "urn:bbc:radio:brand:m000m5dl",
+            "title": "The Radio 1 Interview",
+            "synopses": {
+              "short": "Get closer to the biggest, most exciting artists every week on Radio 1.",
+              "medium": "Get closer to the biggest, most exciting artists every week on Radio 1.",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 13000000,
+                "label": "13 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 17000000,
+                "label": "17 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 41000000,
+                "label": "41 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2021-07-01T01:17:23Z",
+            "to": "2021-07-31T01:15:00Z",
+            "label": "Available for 15 days"
+          },
+          "release": {
+            "date": "2021-07-01T00:00:00Z",
+            "label": "01 Jul 2021"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=m000m5dl&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m000xjvt",
+          "urn": "urn:bbc:radio:episode:m000xjvv",
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Radio 1's Power Down Playlist with Annie Mac",
+            "secondary": "London Grammar, Berwyn & Eloise",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Blissed-out warm sounds to relax to.",
+            "medium": "Blissed-out warm sounds to relax to.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09my3r7.jpg",
+          "duration": {
+            "value": 3600,
+            "label": "60 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "p04m6srg",
+            "urn": "urn:bbc:radio:brand:p04m6srg",
+            "title": "Radio 1's Power Down Playlist with Annie Mac",
+            "synopses": {
+              "short": "Blissed-out warm sounds to relax to.",
+              "medium": "Blissed-out warm sounds to relax to.",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 49000000,
+                "label": "49 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 65000000,
+                "label": "65 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 160000000,
+                "label": "160 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2021-07-05T20:43:07Z",
+            "to": "2021-08-13T19:00:00Z",
+            "label": "Available for 29 days"
+          },
+          "release": {
+            "date": "2021-07-05T00:00:00Z",
+            "label": "05 Jul 2021"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=p04m6srg&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m000xw4p",
+          "urn": "urn:bbc:radio:episode:m000xw4q",
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Radio 1's Live Lounge",
+            "secondary": "Aitch",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Stand-by for another unique performance in the Radio 1 Live Lounge...",
+            "medium": "Stand-by for another unique performance in the Radio 1 Live Lounge...",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09nnn19.jpg",
+          "duration": {
+            "value": 2700,
+            "label": "45 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "p01029mq",
+            "urn": "urn:bbc:radio:brand:p01029mq",
+            "title": "Radio 1's Live Lounge",
+            "synopses": {
+              "short": "The best performances from Radio 1's world famous Live Lounge, with Clara Amfo.",
+              "medium": "The best performances from Radio 1's world famous Live Lounge, with Clara Amfo.",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 37000000,
+                "label": "37 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 49000000,
+                "label": "49 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 120000000,
+                "label": "120 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2021-07-08T11:47:30Z",
+            "to": "2021-08-07T11:45:00Z",
+            "label": "Available for 23 days"
+          },
+          "release": {
+            "date": "2093-04-28T00:00:00Z",
+            "label": "28 Apr 2093"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=p01029mq&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m000xr5m",
+          "urn": "urn:bbc:radio:episode:m000xr5n",
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Radio 1's Ibiza Anthems",
+            "secondary": "Listen to 1 hour of FEEL GOOD dance anthems from Jax Jones, Daft Punk, Duke Dumont and more!",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "60 minutes of EPIC Ibiza vibes to get the party started!",
+            "medium": "60 minutes of EPIC Ibiza vibes to get the party started!",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09lvxt3.jpg",
+          "duration": {
+            "value": 3600,
+            "label": "60 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "m000xf54",
+            "urn": "urn:bbc:radio:brand:m000xf54",
+            "title": "Radio 1's Ibiza Anthems",
+            "synopses": {
+              "short": "Huge anthems guaranteed to get you moving!",
+              "medium": "Huge anthems guaranteed to get you moving!",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 49000000,
+                "label": "49 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 65000000,
+                "label": "65 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 160000000,
+                "label": "160 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2021-07-15T03:01:51Z",
+            "to": "2021-08-14T03:00:00Z",
+            "label": "Available for 29 days"
+          },
+          "release": {
+            "date": "2021-07-15T00:00:00Z",
+            "label": "15 Jul 2021"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=m000xf54&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        }
+      ],
+      "image_url": null
+    },
+    {
+      "type": "inline_display_module",
+      "id": "recommendations",
+      "style": null,
+      "title": "Recommended For You",
+      "description": "Latest episodes recommended for you",
+      "state": "ok",
+      "uris": null,
+      "controls": null,
+      "total": 12,
+      "data": [
+        {
+          "type": "playable_item",
+          "id": "p09c2p3s",
+          "urn": "urn:bbc:radio:episode:p09c2p1c",
+          "network": {
+            "id": "bbc_radio_two",
+            "key": "radio2",
+            "short_title": "Radio 2",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_two/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Trevor Nelson's Divas",
+            "secondary": "James Brown - without him No Hip Hop!",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "James Brown has the most monickers in music and he's one hundred percent Diva good and bad",
+            "medium": "James Brown has the most monickers in music - Soul Brother No 1, the Godfather of Soul, the Hardest Working Man In Showbiz - would he live up to his  status as both Diva and Hero?",
+            "long": "'First there was Beethoven, then there was Bach and then there was Brown' - that's what James Brown - Mr Brown to Trevor - said before they started an interview in a hotel, just a few days before he also recorded an exclusive concert for the BBC.\n\nJames Brown has the most monikers in music - Soul Brother Number One, the Godfather of Soul, the Hardest Working Man In Showbiz - but would he live up to his  status as both Diva and Hero for Trevor. He was charming, after throwing the first question straight back with a wise  and witty quip, but Trevor had the feeling that he could turn at any moment and the results would not have been pretty. \n\nKey tracks, his childhood in poverty, stage tricks, theatrics, his first visits to british television studios and the fact that he was the most sampled (and least financially compensated) artist on the planet all come up in their fascinating and thrilling conversation. \n\nHe was of course a huge figure - even at the age of 70  - sharp, sassy, cocky, complicated and provocative all at once. James Brown simply didn't care what people thought of his politics, behaviour and horrendous private life, but, without him, no Hip Hop and no great stage performances from the likes of Prince and Michael Jackson. One hundred percent true Diva."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09c2p1v.jpg",
+          "duration": {
+            "value": 2040,
+            "label": "34 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "p09b3mv0",
+            "urn": "urn:bbc:radio:brand:p09b3mv0",
+            "title": "Trevor Nelson's Divas",
+            "synopses": {
+              "short": "Trevor Nelson opens his interview archive to share the stories of our greatest divas.",
+              "medium": "Trevor Nelson opens his extraordinary interview archive to share the stories of our greatest divas.",
+              "long": "Don't let the title mislead you! Divas aren't all women. And diva is not a negative.\n\nFor Trevor Nelson, a diva is a super-successful artist, a household name, someone who is driven, has left their mark. Someone who is sure of themselves and sure of their own ability. And they have to be top of their game.\n\nThroughout his career Trevor has interviewed some of the best-loved musicians in the world, and along the way has gained a unique insights - and access - into their lives both on and off stage. In this podcast, he goes back into his own archive to share what he's learned about the biggest artists of our generation.\n\nHear Mariah Carey talking to Trevor on her private jet, as well as incredible early interviews with the likes of Beyoncé, Usher, Kanye West, Mary J. Blige and more."
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 28000000,
+                "label": "28 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 37000000,
+                "label": "37 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 91000000,
+                "label": "91 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2021-03-29T06:00:00Z",
+            "to": null,
+            "label": "Available for over a year"
+          },
+          "release": {
+            "date": "2021-04-10T00:00:00Z",
+            "label": "10 Apr 2021"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/my/programmes/playable?container=p09b3mv0&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": {
+            "algorithm": "xantus::recommended-for-you::1.1::personalised"
+          }
+        },
+        {
+          "type": "playable_item",
+          "id": "p098wyv6",
+          "urn": "urn:bbc:radio:episode:p098x0n4",
+          "network": {
+            "id": "bbc_radio_five_live",
+            "key": "5live",
+            "short_title": "Radio 5 live",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_five_live/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "The Fight Of The Century - Ali v Frazier",
+            "secondary": "Ep 1: 1967 - Public Enemy No.1",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Ali is fighting opponents in and out of the ring.",
+            "medium": "A year of drafts, protests and Black Power. Ali is facing his toughest opponent yet, the US Government, while Frazier starts his journey to become the champ.",
+            "long": "1967 - America is on the brink. Over 400,000 US troops are embroiled in a divisive war in South East Asia, while at home the counterculture, fuelled by new drugs, is taking hold. It's supposed to be the 'Summer of Love', but there are protests across the land about civil rights, women rights, ecological concerns, and, of course, the ongoing conflict in Vietnam.\n\nMeanwhile Muhammad Ali dominates the world heavyweight championship - undefeated, a colossus of world sport and one of the most famous faces on the planet. In early '67 he will face his next opponent, Ernie Terrell, a fighter who insists on calling him by his old name of Cassius Clay, but it's the fight outside of the ring that will be the most challenging as his battle against the US Government begins. \n\nFor Joe Frazier ’67 is another year on the long road in his effort to become heavyweight champion. He'll have six fights this year, but already it's clear one man stands in his way - Muhammad Ali.\n\nLet legendary rapper Nas be your guide as we set off on a journey of words, music and drama that will lead to ’The Fight of The Century - Ali v Frazier'.\n\n======\n\nCredits:\n\nPresenter - Nas\nProducer - Mark Sharman\nWriter - Ayad Andrews\nDrama Producer - Owen Lewis\nExecutive Producer - Phil Critchlow\nExecutive Producer - Nas\nDrama Recording - Jerry O’Riordan\nSound Design - Micky Curling\nOriginal Music - Owen Parker\nProduction Assistant - Gabby Morris and Sera Baker\nDrama Assistant - Maia Henderson\nCasting Director - Emma Hearn \n\nACTORS\n\nTrevor Dion Nicholas\nAaron Pierre\nDavid Menkin\nCourtney Winston\nTomini Babs\nEvlyne Oyedokun\nJennifer Armour\nEarl R Perkins\nClinton Liberty\nPhilip Desmeules\nJose Palma\nFinbar Lynch\n\nA TBI Media Production for BBC Sounds."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p098l34k.jpg",
+          "duration": {
+            "value": 2956,
+            "label": "49 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "p098l4b4",
+            "urn": "urn:bbc:radio:brand:p098l4b4",
+            "title": "The Fight Of The Century - Ali v Frazier",
+            "synopses": {
+              "short": "Hip hop legend Nas recounts a sporting event that changed the world forever.",
+              "medium": "Using words, music, archive and drama, hip hop legend Nas presents 'The Fight of the Century - Ali v Frazier', an event that transcended sport and changed the world forever.",
+              "long": "March 8th, 1971, Madison Square Garden, New York, USA.  A small, illuminated square of canvas. Camera lenses point from every direction, the world is watching. In the surrounding seats an unlikely mix of spectators rub shoulders - the cream of Hollywood, music stars, gangsters, pimps and politicians. Outside touts are making a killing, asking astronomical prices for the hottest ticket in town. In order to gain the best view in the house, legendary singer Frank Sinatra has become an accredited press photographer. \n\nIn opposite corners of the ring are Muhammad Ali and Joe Frazier, the first time two undefeated heavyweight fighters have met in a world title clash. But this is more than just about boxing. The fight takes place in a divided America. An America of riots, assassinations, military drafts, social unrest and racial tensions, with the Vietnam War at its height. \n\nIn one corner is Muhammad Ali - portrayed in the media as a dangerous rebel, a symbol of the counterculture, whose defiant stance on the Vietnam War and his involvement with the Nation of Islam has brought the wrath of the US Government down on him. But, to many, he was the king in exile, back to reclaim what had been wrongly taken away from him. A charismatic and eloquent talker, the TV camera loves him and his face is one of the most well-known images in the world.\n\nIn the opposite corner is Joe Frazier, once a friend of Ali but now a fearsome rival. He's fought even harder than Ali to earn the heavyweight championship belt around his waist, but the merciless insults of his opponent has vilified him a stooge for a racist, white establishment. A vicious puncher and a pummelling gladiator, Frazier is determined to earn the respect and recognition he feels he deserves. Reserved and less comfortable in a TV studio, Frazier is the opposite to the garrulous Ali.\n\nBoth fighters have been guaranteed a staggering $2.5 million each, the largest single pay day for any entertainer or athlete at the time.  With the rights owned by a new breed of Hollywood promoter and super-agent, the fight heralds a new era in the commercialisation of sport - the effects we still feel today. Watched by 300 million around the globe - considerably more than had watched the moon landing 2 years earlier - the fight is even relayed to GIs in Vietnam. \n\n This is The Fight Of The Century - Ali v Frazier.\n\nOver 6 episodes hip hop legend Nas will take the listener on a journey that starts in 1967 and ends with a sporting event dubbed ‘The Fight of The Century’ in 1971. Mixing words, music, archive, expert witnesses and original drama, this series will take the listener through a story that sees our protagonists go from friendly rivals to enmity at a time while America is on the brink, rocked by race riots, political assassinations and the continuing war in South East Asia. Using the power of drama and a little imagination, Nas will pull back the curtain and guide the listener ‘behind the scenes’ of one of the greatest sporting events of all time as we build up to and explore the greater meaning of what happened back on 8th March, 1971.\n\n It’s a story of many parts that takes us from the gyms of Philadelphia to the court houses of America, from the canvas of Madison Square Garden to the White House, and from Army induction centres to TV studios. It’s a story that gets to the heart of America and peels back the issues which still reverberate today. It’s a story that shines a light on a USA that was in the cross-fire, ripped apart by divisions, bogged down by the war in Vietnam and yet was bright and innovative enough to put a man on the moon and create some of the best music ever recorded."
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "non_drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 128,
+                "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p098wyv6.mp3",
+                "file_size": 48000000,
+                "label": "48 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p098wyv6.mp3",
+                "file_size": 48000000,
+                "label": "48 MB"
+              },
+              "high": {
+                "bitrate": 128,
+                "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p098wyv6.mp3",
+                "file_size": 48000000,
+                "label": "48 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2021-03-08T04:30:00Z",
+            "to": null,
+            "label": "Available for over a year"
+          },
+          "release": {
+            "date": "2021-03-08T00:00:00Z",
+            "label": "08 Mar 2021"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/my/programmes/playable?container=p098l4b4&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": {
+            "algorithm": "xantus::recommended-for-you::1.1::personalised"
+          }
+        },
+        {
+          "type": "playable_item",
+          "id": "m000xfmy",
+          "urn": "urn:bbc:radio:episode:m000xfmz",
+          "network": {
+            "id": "bbc_radio_two",
+            "key": "radio2",
+            "short_title": "Radio 2",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_two/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "A Dance Through The Decades",
+            "secondary": "70s Blondie, 80s Tiffany and Katy Perry from the 10s!",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Uplifting nostalgia, featuring brilliant songs from each of the last six decades.",
+            "medium": "Uplifting nostalgia, featuring brilliant songs from each of the last six decades.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09hm5k4.jpg",
+          "duration": {
+            "value": 1620,
+            "label": "27 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "m000ssqd",
+            "urn": "urn:bbc:radio:brand:m000ssqd",
+            "title": "A Dance Through The Decades",
+            "synopses": {
+              "short": "Uplifting nostalgia, including the best summer reggae from each of the last six decades.",
+              "medium": "Uplifting nostalgia, featuring brilliant songs from each of the last six decades.",
+              "long": "Uplifting nostalgia, featuring brilliant songs from each of the last six decades."
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 23000000,
+                "label": "23 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 30000000,
+                "label": "30 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 73000000,
+                "label": "73 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2021-07-02T03:34:06Z",
+            "to": "2021-08-01T03:30:00Z",
+            "label": "Available for 16 days"
+          },
+          "release": {
+            "date": "2021-07-02T00:00:00Z",
+            "label": "02 Jul 2021"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/my/programmes/playable?container=m000ssqd&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": {
+            "algorithm": "xantus::recommended-for-you::1.1::personalised"
+          }
+        },
+        {
+          "type": "playable_item",
+          "id": "m000v9kc",
+          "urn": "urn:bbc:radio:episode:m000v9kd",
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Radio 1's Motivate Me Mix",
+            "secondary": "Zara Larsson",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Queen of pop Zara Larsson gives you her favourite feel good tracks.",
+            "medium": "Queen of pop Zara Larsson gives you her favourite feel good tracks and tips for staying motivated.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09fdwj6.jpg",
+          "duration": {
+            "value": 3600,
+            "label": "60 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "p096527g",
+            "urn": "urn:bbc:radio:brand:p096527g",
+            "title": "Radio 1's Motivate Me Mix",
+            "synopses": {
+              "short": "Get your mind and mood on their a-game with these inspirational tracks and tips.",
+              "medium": "Get your mind and mood on their a-game with these inspirational tracks and tips.",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 49000000,
+                "label": "49 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 65000000,
+                "label": "65 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 160000000,
+                "label": "160 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2021-06-16T08:00:00Z",
+            "to": "2021-07-30T08:00:00Z",
+            "label": "Available for 14 days"
+          },
+          "release": {
+            "date": "2021-04-23T00:00:00Z",
+            "label": "23 Apr 2021"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/my/programmes/playable?container=p096527g&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": {
+            "algorithm": "xantus::recommended-for-you::1.1::personalised"
+          }
+        },
+        {
+          "type": "playable_item",
+          "id": "p09b3lyw",
+          "urn": "urn:bbc:radio:episode:p09b3kfh",
+          "network": {
+            "id": "bbc_1xtra",
+            "key": "1xtra",
+            "short_title": "Radio 1Xtra",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_1xtra/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Songs To Live By",
+            "secondary": "Jordan Stephens and Benjamin Zephaniah",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Jordan Stephens and Benjamin Zephaniah share the songs that have shaped them.",
+            "medium": "Rizzle Kicks singer Jordan Stephens and poet Benjamin Zephaniah share songs that shaped them - chatting about music, lyrics, growing up (and Jordan's fanboy crush on Benjamin).",
+            "long": "Songs To Live By is a podcast celebrating different generations of Black culture through the shared love of music. Host Vick Hope is joined by two guests, who grew up at different times, to share the songs that shaped their lives.\n\nIn this episode, Vick is joined by Rizzle Kicks singer Jordan Stephens and poet Benjamin Zephaniah. They pick tracks by The Streets and The Meditations and talk about spoken word, lyrics and life (and why Jordan has a fanboy crush on Benjamin).\n\nThey chat about their work and their passions and go back and forth on what music and art really means to them, and how it has shaped their views today.\n\nBenjamin is a writer, poet and musician with talents aplenty and never one to bottle his thoughts and views. Jordan is one half of the Hip Hop group ‘Rizzle Kicks’, writer, poet and presenter of the show ‘Don’t Hate The Playaz’."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09bp7cm.jpg",
+          "duration": {
+            "value": 1920,
+            "label": "32 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "p09b3h1l",
+            "urn": "urn:bbc:radio:brand:p09b3h1l",
+            "title": "Songs To Live By",
+            "synopses": {
+              "short": "Songs To Live By celebrates Black culture through the music we love.",
+              "medium": "Songs To Live By celebrates Black culture through the music we love. Host Vick Hope is joined by two guests from different generations to share songs that have shaped them.",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "non_drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 128,
+                "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p09b3lyw.mp3",
+                "file_size": 31000000,
+                "label": "31 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p09b3lyw.mp3",
+                "file_size": 31000000,
+                "label": "31 MB"
+              },
+              "high": {
+                "bitrate": 128,
+                "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p09b3lyw.mp3",
+                "file_size": 31000000,
+                "label": "31 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2021-03-19T07:15:00Z",
+            "to": null,
+            "label": "Available for over a year"
+          },
+          "release": {
+            "date": "2021-03-19T00:00:00Z",
+            "label": "19 Mar 2021"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/my/programmes/playable?container=p09b3h1l&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": {
+            "algorithm": "xantus::recommended-for-you::1.1::personalised"
+          }
+        },
+        {
+          "type": "playable_item",
+          "id": "m000th1y",
+          "urn": "urn:bbc:radio:episode:m000th1z",
+          "network": {
+            "id": "bbc_1xtra",
+            "key": "1xtra",
+            "short_title": "Radio 1Xtra",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_1xtra/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Africa 360 with...",
+            "secondary": "WizKid",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Africa 360 with…Wizkid will take you on a musical discovery across Nigeria.",
+            "medium": "Africa 360 with…Wizkid will take you on a musical discovery across Nigeria.",
+            "long": "Each week AFRICA 360 sees leading Artists and DJs from Africa showcasing talent from their country. \n\nThey will hand-pick the music to take you on a journey, introducing you to their world.  This feel good music mix is a celebration of young Africa.  Get ready to experience the real authentic vibes of Africa!  \n\nWe kick off in Nigeria with Wizkid!\n\nDownload the app and subscribe to enjoy a fresh new mix every week."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09b6zvq.jpg",
+          "duration": {
+            "value": 3600,
+            "label": "60 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "m000vxvy",
+            "urn": "urn:bbc:radio:brand:m000vxvy",
+            "title": "Africa 360 with...",
+            "synopses": {
+              "short": "The sound of Africa 360 with 1Xtra.",
+              "medium": "The sound of Africa 360 with 1Xtra.",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 49000000,
+                "label": "49 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 65000000,
+                "label": "65 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 160000000,
+                "label": "160 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2021-07-05T01:02:30Z",
+            "to": "2021-08-04T01:00:00Z",
+            "label": "Available for 19 days"
+          },
+          "release": {
+            "date": "2021-03-22T00:00:00Z",
+            "label": "22 Mar 2021"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/my/programmes/playable?container=m000vxvy&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": {
+            "algorithm": "xantus::recommended-for-you::1.1::personalised"
+          }
+        },
+        {
+          "type": "playable_item",
+          "id": "m000xkjt",
+          "urn": "urn:bbc:radio:episode:m000xkjv",
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "The Happy Hour from Radio 1",
+            "secondary": "Summer Breeze",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "1 hour of chilled songs to enjoy on a hazy summer day!",
+            "medium": "1 hour of chilled songs to enjoy on a hazy summer day! Sun-kissed songs from The Weeknd, Miley Cyrus, Nicki Minaj and many more to make you smile in the sun.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08r5cjj.jpg",
+          "duration": {
+            "value": 3600,
+            "label": "60 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "p06mtsjm",
+            "urn": "urn:bbc:radio:brand:p06mtsjm",
+            "title": "The Happy Hour from Radio 1",
+            "synopses": {
+              "short": "The ultimate upbeat antidote to help fuel you through the day with a smile.",
+              "medium": "The ultimate upbeat antidote to help fuel you through the day with a smile.",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 49000000,
+                "label": "49 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 65000000,
+                "label": "65 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 160000000,
+                "label": "160 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2021-07-03T06:01:57Z",
+            "to": "2021-08-02T06:00:00Z",
+            "label": "Available for 17 days"
+          },
+          "release": {
+            "date": "2021-07-03T00:00:00Z",
+            "label": "03 Jul 2021"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/my/programmes/playable?container=p06mtsjm&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": {
+            "algorithm": "xantus::recommended-for-you::1.1::personalised"
+          }
+        },
+        {
+          "type": "playable_item",
+          "id": "m000x687",
+          "urn": "urn:bbc:radio:episode:m000x688",
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Radio 1's Workout Anthems",
+            "secondary": "Huge tracks from Purple Disco Machine, Disclosure & more!",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Motivational tunes to get you moving!",
+            "medium": "Motivational tunes to get you moving!",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p07grdmd.jpg",
+          "duration": {
+            "value": 3600,
+            "label": "60 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "p04m6tcs",
+            "urn": "urn:bbc:radio:brand:p04m6tcs",
+            "title": "Radio 1's Workout Anthems",
+            "synopses": {
+              "short": "Motivational tunes to get you moving!",
+              "medium": "Motivational tunes to get you moving!",
+              "long": null
+            },
+            "activities": [
+              {
+                "type": "follow_activity",
+                "action": "followed",
+                "urn": null
+              }
+            ]
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 49000000,
+                "label": "49 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 65000000,
+                "label": "65 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 160000000,
+                "label": "160 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2021-06-22T03:01:49Z",
+            "to": "2021-08-13T08:00:00Z",
+            "label": "Available for 28 days"
+          },
+          "release": {
+            "date": "2021-06-22T00:00:00Z",
+            "label": "22 Jun 2021"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/my/programmes/playable?container=p04m6tcs&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": {
+            "algorithm": "xantus::recommended-for-you::1.1::personalised"
+          }
+        },
+        {
+          "type": "playable_item",
+          "id": "m000xdd9",
+          "urn": "urn:bbc:radio:episode:m000xddb",
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Radio 1's Power Down Playlist with Annie Mac",
+            "secondary": "SBTRKT, Clairo and Berwyn",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Blissed-out warm sounds to relax to.",
+            "medium": "Blissed-out warm sounds to relax to.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09fdw37.jpg",
+          "duration": {
+            "value": 3600,
+            "label": "60 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "p04m6srg",
+            "urn": "urn:bbc:radio:brand:p04m6srg",
+            "title": "Radio 1's Power Down Playlist with Annie Mac",
+            "synopses": {
+              "short": "Blissed-out warm sounds to relax to.",
+              "medium": "Blissed-out warm sounds to relax to.",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 49000000,
+                "label": "49 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 65000000,
+                "label": "65 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 160000000,
+                "label": "160 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2021-06-28T19:02:35Z",
+            "to": "2021-08-12T19:00:00Z",
+            "label": "Available for 28 days"
+          },
+          "release": {
+            "date": "2021-06-28T00:00:00Z",
+            "label": "28 Jun 2021"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/my/programmes/playable?container=p04m6srg&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": {
+            "algorithm": "xantus::recommended-for-you::1.1::personalised"
+          }
+        },
+        {
+          "type": "playable_item",
+          "id": "p07qsyxw",
+          "urn": "urn:bbc:radio:episode:p07qsx38",
+          "network": {
+            "id": "bbc_radio_four",
+            "key": "radio4",
+            "short_title": "Radio 4",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_four/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Have You Heard George's Podcast?",
+            "secondary": "Chapter 1",
+            "tertiary": "2. Popcorn"
+          },
+          "synopses": {
+            "short": "George explores the roles of family and formal education in the lives of young people.",
+            "medium": "George explores the roles of family and formal education in the lives of young people.",
+            "long": "George explores the roles of family and formal education in the lives of marginalised young people. With more elaborate scene-setting, his lyrical stream of consciousness flows over a soundscape that is increasingly cinematic and journalistic. The Poet argues that inner city music acts as a pressure valve for voiceless young people who face systemic disadvantage. Expanding on the points of the previous episode, he advocates for youth having space to \"speak their truth,\" and for listeners to take consideration of the problematic realities behind this art."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p07sn10t.jpg",
+          "duration": {
+            "value": 1229,
+            "label": "20 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "p07915kd",
+            "urn": "urn:bbc:radio:brand:p07915kd",
+            "title": "Have You Heard George's Podcast?",
+            "synopses": {
+              "short": "The award-winning podcast from George the Poet delivers a fresh take on inner city life.",
+              "medium": "The award-winning and critically-acclaimed podcast from George the Poet delivers a fresh take on inner city life through a mix of storytelling, music and fiction.",
+              "long": "The award-winning and critically-acclaimed podcast from George the Poet delivers a fresh take on inner city life through a mix of storytelling, music and fiction.\n\nWritten by George The Poet\nProduced by Benbrick & George The Poet\nOriginal music by Benbrick\n\nCommissioning Executive for BBC: Dylan Haskins\n\nHave You Heard George’s Podcast? is a George the Poet production for BBC Sounds."
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "non_drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 128,
+                "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p07qsyxw.mp3",
+                "file_size": 20000000,
+                "label": "20 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p07qsyxw.mp3",
+                "file_size": 20000000,
+                "label": "20 MB"
+              },
+              "high": {
+                "bitrate": 128,
+                "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p07qsyxw.mp3",
+                "file_size": 20000000,
+                "label": "20 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2019-10-11T12:20:41Z",
+            "to": null,
+            "label": "Available for over a year"
+          },
+          "release": {
+            "date": "2019-09-02T00:00:00Z",
+            "label": "02 Sep 2019"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": {
+              "short": "Contains strong language.",
+              "long": "Contains strong language."
+            }
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/my/programmes/playable?container=p07mjkm8&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": {
+            "algorithm": "xantus::recommended-for-you::1.1::personalised"
+          }
+        },
+        {
+          "type": "playable_item",
+          "id": "m000xw4p",
+          "urn": "urn:bbc:radio:episode:m000xw4q",
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Radio 1's Live Lounge",
+            "secondary": "Aitch",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Stand-by for another unique performance in the Radio 1 Live Lounge...",
+            "medium": "Stand-by for another unique performance in the Radio 1 Live Lounge...",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09nnn19.jpg",
+          "duration": {
+            "value": 2700,
+            "label": "45 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "p01029mq",
+            "urn": "urn:bbc:radio:brand:p01029mq",
+            "title": "Radio 1's Live Lounge",
+            "synopses": {
+              "short": "The best performances from Radio 1's world famous Live Lounge, with Clara Amfo.",
+              "medium": "The best performances from Radio 1's world famous Live Lounge, with Clara Amfo.",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 37000000,
+                "label": "37 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 49000000,
+                "label": "49 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 120000000,
+                "label": "120 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2021-07-08T11:47:30Z",
+            "to": "2021-08-07T11:45:00Z",
+            "label": "Available for 23 days"
+          },
+          "release": {
+            "date": "2093-04-28T00:00:00Z",
+            "label": "28 Apr 2093"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/my/programmes/playable?container=p01029mq&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": {
+            "algorithm": "xantus::recommended-for-you::1.1::personalised"
+          }
+        },
+        {
+          "type": "playable_item",
+          "id": "p09gq5jd",
+          "urn": "urn:bbc:radio:episode:m000vwpx",
+          "network": {
+            "id": "bbc_radio_three",
+            "key": "radio3",
+            "short_title": "Radio 3",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_three/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "The Listening Service",
+            "secondary": "Is Music Good for You?",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "The tightly entwined relationship of music and our minds.",
+            "medium": "Tom Service examines the intimate relationship between music and our minds. How does music affect our mental health? How do we use music to alter or deepen the way we feel?",
+            "long": "Tom Service examines the intimate relationship between music and our minds. How does music affect our mental health? How do we use music to alter, deepen or understand the way we feel?"
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p062klhl.jpg",
+          "duration": {
+            "value": 1774,
+            "label": "29 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "b078n25h",
+            "urn": "urn:bbc:radio:brand:b078n25h",
+            "title": "The Listening Service",
+            "synopses": {
+              "short": "An odyssey through the musical universe, presented by Tom Service",
+              "medium": "Rethink music with The Listening Service. Tom Service presents a journey of imagination and insight, exploring how music works",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "non_drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 128,
+                "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p09gq5jd.mp3",
+                "file_size": 29000000,
+                "label": "29 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p09gq5jd.mp3",
+                "file_size": 29000000,
+                "label": "29 MB"
+              },
+              "high": {
+                "bitrate": 128,
+                "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p09gq5jd.mp3",
+                "file_size": 29000000,
+                "label": "29 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2021-05-09T16:30:00Z",
+            "to": null,
+            "label": "Available for over a year"
+          },
+          "release": {
+            "date": "2021-05-09T00:00:00Z",
+            "label": "09 May 2021"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/my/programmes/playable?container=b078n25h&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": {
+            "algorithm": "xantus::recommended-for-you::1.1::personalised"
+          }
+        }
+      ],
+      "image_url": null
+    }
+  ]
+}

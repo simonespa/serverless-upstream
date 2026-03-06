@@ -1,0 +1,88 @@
+{
+  "$schema": "https://rms.api.bbc.co.uk/docs/swagger.json#/definitions/SegmentItemsResponse",
+  "total": 4,
+  "limit": 4,
+  "offset": 0,
+  "data": [
+    {
+      "type": "segment_item",
+      "id": "p09rf4td",
+      "urn": "urn:bbc:radio:segment:music:n6wrhb",
+      "segment_type": "music",
+      "titles": {
+        "primary": "Royal Blood",
+        "secondary": "Oblivion",
+        "tertiary": null
+      },
+      "synopses": null,
+      "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09jxhqn.jpg",
+      "offset": {
+        "start": 3938,
+        "end": 4100,
+        "label": "1 Minute Ago",
+        "now_playing": false
+      },
+      "uris": []
+    },
+    {
+      "type": "segment_item",
+      "id": "p09rf4dm",
+      "urn": "urn:bbc:radio:segment:music:n6bcbb",
+      "segment_type": "music",
+      "titles": {
+        "primary": "Ariana Grande",
+        "secondary": "positions",
+        "tertiary": null
+      },
+      "synopses": null,
+      "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08yc9qz.jpg",
+      "offset": {
+        "start": 3774,
+        "end": 3942,
+        "label": "4 Minutes Ago",
+        "now_playing": false
+      },
+      "uris": []
+    },
+    {
+      "type": "segment_item",
+      "id": "p09rf43k",
+      "urn": "urn:bbc:radio:segment:music:n6v955",
+      "segment_type": "music",
+      "titles": {
+        "primary": "Doja Cat",
+        "secondary": "You Right (feat. The Weeknd)",
+        "tertiary": null
+      },
+      "synopses": null,
+      "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09mgbg6.jpg",
+      "offset": {
+        "start": 3607,
+        "end": 3779,
+        "label": "6 Minutes Ago",
+        "now_playing": false
+      },
+      "uris": []
+    },
+    {
+      "type": "segment_item",
+      "id": "p09rf3ny",
+      "urn": "urn:bbc:radio:segment:music:n6jxjj",
+      "segment_type": "music",
+      "titles": {
+        "primary": "ArrDee",
+        "secondary": "Oliver Twist",
+        "tertiary": null
+      },
+      "synopses": null,
+      "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09l72n3.jpg",
+      "offset": {
+        "start": 3425,
+        "end": 3598,
+        "label": "9 Minutes Ago",
+        "now_playing": false
+      },
+      "uris": []
+    }
+  ]
+}

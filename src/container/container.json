@@ -1,0 +1,231 @@
+{
+  "$schema": "https://rms.api.bbc.co.uk/docs/swagger.json#/definitions/ExperienceResponse",
+  "data": [
+    {
+      "type": "inline_header_module",
+      "id": "container",
+      "style": null,
+      "title": "Doctor Who: Redacted",
+      "description": "Do you remember the Doctor? Ten-part drama starring Charlie Craggs, with Jodie Whittaker.",
+      "data": {
+        "type": "container_item",
+        "id": "p0c0krqf",
+        "urn": "urn:bbc:radio:brand:p0c0krqf",
+        "tlec_urn": "urn:bbc:radio:brand:p0c0krqf",
+        "network": {
+          "id": "bbc_sounds_podcasts",
+          "key": "podcasts",
+          "short_title": "Sounds",
+          "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_sounds_podcasts/{type}_{size}.{format}"
+        },
+        "titles": {
+          "primary": "Doctor Who: Redacted",
+          "secondary": null,
+          "tertiary": null
+        },
+        "synopses": {
+          "short": "Do you remember the Doctor? Ten-part drama starring Charlie Craggs, with Jodie Whittaker.",
+          "medium": null,
+          "long": "Click through to our programme page for episode transcripts.\n\nCharlie Craggs, Lois Chimimba and Holly Quin-Ankrah are Cleo, Abby and Shawna - three best friends and university dropouts who make a truly terrible conspiracy podcast together. Their favourite conspiracy? The one about the random blue box actually being an alien spaceship. Of course, it's obviously not. Right...? \n\nCleo Proctor got kicked out of her home at 16 when she came out as trans to her mum. Now she's living with her brother, saving up for surgery and working front of house at the Queen Vic Theatre. A class clown who never takes anything seriously, Cleo's big heart gets her in no end of trouble.\n\nAbby McPhail is a full-time carer for her mum in Glasgow. She wants to do something amazing and leave her mark on the world. But her Mum needs her, and she can't leave home. Brilliant, driven, ambitious and intelligent, Abby is the research powerhouse behind the girls' investigations.\n\nShawna Thompson is the only woman on her computing course at college in Sheffield. Group skeptic Shawna doesn't believe in aliens and magic. But she takes part in the podcast because Abby asked her to. Fiercely protective, loyal, and endlessly exasperated, Shawna tries her best to keep Cleo and Abby out of trouble.\n\nBrand new audio drama from Juno Dawson, with a debut performance from trans activist Charlie Craggs. Full of beloved names and characters from Doctor Who - including Jodie Whittaker, Jemma Redgrave, Ingrid Oliver, and Anjili Mohindra - and a host of amazing comedy talent including Doon Mackichan, Jacob Hawley, Ken Cheng, Alasdair Beckett-King, Kieran Hodgson and Ambika Mod. \n\n#DoctorWhoRedacted"
+        },
+        "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0c0wgx6.jpg",
+        "activities": [],
+        "uris": [
+          {
+            "type": "latest",
+            "id": null,
+            "label": "Latest",
+            "uri": "/v2/programmes/playable?container=p0c0krqf&sort=sequential&type=episode&experience=domestic"
+          }
+        ],
+        "playable_count": null
+      }
+    },
+    {
+      "type": "inline_display_module",
+      "id": "container_list",
+      "style": null,
+      "title": "Latest Episodes from Doctor Who: Redacted",
+      "description": null,
+      "state": "ok",
+      "uris": null,
+      "controls": null,
+      "total": 2,
+      "data": [
+        {
+          "type": "playable_item",
+          "id": "p0c0p4p5",
+          "urn": "urn:bbc:radio:episode:p0c0p4kf",
+          "network": {
+            "id": "bbc_sounds_podcasts",
+            "key": "podcasts",
+            "short_title": "Sounds",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_sounds_podcasts/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Doctor Who: Redacted",
+            "secondary": "Introducing Doctor Who: Redacted",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Do you remember the Doctor? Ten-part drama starring Charlie Craggs, with Jodie Whittaker.",
+            "medium": null,
+            "long": "Someone's trying to break through....In episode 0 of Doctor Who: Redacted, a mysterious woman calling herself the Doctor is trying and failing to contact Earth. Her friends are disappearing; being redacted from reality. And if you remember her? Then it's going to get you, too.\n\nClick through to our programme page for episode transcripts.\n\nCharlie Craggs, Lois Chimimba and Holly Quin-Ankrah are Cleo, Abby and Shawna – three best friends and university dropouts who make a truly terrible conspiracy podcast together. Their favourite conspiracy? Is this one random blue box actually an alien spaceship? Obviously not. Right…? \n\nCleo Proctor got kicked out at 16 when she came out as trans to her Mum. Now she’s living with her brother, saving up for surgery and working front of house at the Queen Vic Theatre. A class clown who never takes anything seriously, Cleo’s big heart gets her in no end of trouble.\n\nAbby McPhail is a full-time carer for her Mum in Glasgow. She wants to do something amazing and leave her mark on the world. But her Mum needs her, and she can’t leave home. Brilliant, driven, ambitious and intelligent, Abby is the research powerhouse behind the girls’ investigations.\n\nShawna Thompson is the only woman on her Computing course at college in Sheffield. Group skeptic, Shawna doesn’t believe in aliens and magic. But she does the podcast because Abby asked her to. Fiercely protective, loyal, and endlessly exasperated, Shawna tries to keep Cleo and Abby out of trouble.\n\nBrand new audio drama from Juno Dawson, with a debut performance from trans activist Charlie Craggs. Full of beloved names and characters from Doctor Who – including Jodie Whittaker, Jemma Redgrave, Ingrid Oliver, and Anjili Mohindra – and a host of amazing comedy talent including Doon Mackichan, Jacob Hawley, Ken Cheng, Alasdair Beckett-King, Kieran Hodgson and Ambika Mod. \n\n#DoctorWhoRedacted"
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0c0wgx6.jpg",
+          "duration": {
+            "value": 92,
+            "label": "1 min"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "p0c0krqf",
+            "urn": "urn:bbc:radio:brand:p0c0krqf",
+            "title": "Doctor Who: Redacted",
+            "synopses": {
+              "short": "Do you remember the Doctor? Ten-part drama starring Charlie Craggs, with Jodie Whittaker.",
+              "medium": null,
+              "long": "Click through to our programme page for episode transcripts.\n\nCharlie Craggs, Lois Chimimba and Holly Quin-Ankrah are Cleo, Abby and Shawna - three best friends and university dropouts who make a truly terrible conspiracy podcast together. Their favourite conspiracy? The one about the random blue box actually being an alien spaceship. Of course, it's obviously not. Right...? \n\nCleo Proctor got kicked out of her home at 16 when she came out as trans to her mum. Now she's living with her brother, saving up for surgery and working front of house at the Queen Vic Theatre. A class clown who never takes anything seriously, Cleo's big heart gets her in no end of trouble.\n\nAbby McPhail is a full-time carer for her mum in Glasgow. She wants to do something amazing and leave her mark on the world. But her Mum needs her, and she can't leave home. Brilliant, driven, ambitious and intelligent, Abby is the research powerhouse behind the girls' investigations.\n\nShawna Thompson is the only woman on her computing course at college in Sheffield. Group skeptic Shawna doesn't believe in aliens and magic. But she takes part in the podcast because Abby asked her to. Fiercely protective, loyal, and endlessly exasperated, Shawna tries her best to keep Cleo and Abby out of trouble.\n\nBrand new audio drama from Juno Dawson, with a debut performance from trans activist Charlie Craggs. Full of beloved names and characters from Doctor Who - including Jodie Whittaker, Jemma Redgrave, Ingrid Oliver, and Anjili Mohindra - and a host of amazing comedy talent including Doon Mackichan, Jacob Hawley, Ken Cheng, Alasdair Beckett-King, Kieran Hodgson and Ambika Mod. \n\n#DoctorWhoRedacted"
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 3000000,
+                "label": "3 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 3000000,
+                "label": "3 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 6000000,
+                "label": "6 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2022-04-12T05:00:00Z",
+            "to": null,
+            "label": "Available for over a year"
+          },
+          "release": {
+            "date": "2022-04-12T00:00:00Z",
+            "label": "12 Apr 2022"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=p0c0nd1v&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "p0c0wkpz",
+          "urn": "urn:bbc:radio:episode:p0c0wkjf",
+          "network": {
+            "id": "bbc_sounds_podcasts",
+            "key": "podcasts",
+            "short_title": "Sounds",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_sounds_podcasts/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Doctor Who: Redacted",
+            "secondary": "1. SOS",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Do you remember the Doctor? Ten-part drama starring Charlie Craggs, with Jodie Whittaker.",
+            "medium": null,
+            "long": "Cleo, Abby and Shawna make The Blue Box Files – a podcast about their favourite conspiracy theory: is this one random blue box actually a spaceship? This week they discuss shady pharmaceutical company Adipose Industries. But things get a bit real when they start hearing about a mysterious figure called ‘the Doctor’.\n\nClick through to our programme page for episode transcripts.\n\nCredits:\n\nCleo Proctor - Charlie Craggs\nAbby McPhail - Lois Chimimba\nShawna Thompson - Holly Quin-Ankrah\nThe Doctor - Jodie Whittaker\nRani Chandra - Anjili Mohindra\nJordan Proctor - Jacob Hawley\nPenny Carter - Siena Kelly\n\nAdditional Voices - Ambika Mod and Pip Gladwin\n\nWritten by Juno Dawson\nProduced by Ella Watts\nDirected by Ella Watts and James Robinson\nExecutive Producer: James Robinson\n\nSound Engineer: Paul Clark\nStudio Assistant: Jacob Tombling\nSound Design: David Thomas\nAdditional Sound Design: Arlie Adlington\nOriginal Composition: David Devereux\nProduction Co-ordinators: Sarah Sharpe and Sarah Nicholls\nRecorded at Sonica Studios, Clapham.\n\nA BBC Studios Production for BBC Sounds.\n\n#DoctorWhoRedacted"
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0c0wgx6.jpg",
+          "duration": {
+            "value": 1800,
+            "label": "30 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "p0c0krqf",
+            "urn": "urn:bbc:radio:brand:p0c0krqf",
+            "title": "Doctor Who: Redacted",
+            "synopses": {
+              "short": "Do you remember the Doctor? Ten-part drama starring Charlie Craggs, with Jodie Whittaker.",
+              "medium": null,
+              "long": "Click through to our programme page for episode transcripts.\n\nCharlie Craggs, Lois Chimimba and Holly Quin-Ankrah are Cleo, Abby and Shawna - three best friends and university dropouts who make a truly terrible conspiracy podcast together. Their favourite conspiracy? The one about the random blue box actually being an alien spaceship. Of course, it's obviously not. Right...? \n\nCleo Proctor got kicked out of her home at 16 when she came out as trans to her mum. Now she's living with her brother, saving up for surgery and working front of house at the Queen Vic Theatre. A class clown who never takes anything seriously, Cleo's big heart gets her in no end of trouble.\n\nAbby McPhail is a full-time carer for her mum in Glasgow. She wants to do something amazing and leave her mark on the world. But her Mum needs her, and she can't leave home. Brilliant, driven, ambitious and intelligent, Abby is the research powerhouse behind the girls' investigations.\n\nShawna Thompson is the only woman on her computing course at college in Sheffield. Group skeptic Shawna doesn't believe in aliens and magic. But she takes part in the podcast because Abby asked her to. Fiercely protective, loyal, and endlessly exasperated, Shawna tries her best to keep Cleo and Abby out of trouble.\n\nBrand new audio drama from Juno Dawson, with a debut performance from trans activist Charlie Craggs. Full of beloved names and characters from Doctor Who - including Jodie Whittaker, Jemma Redgrave, Ingrid Oliver, and Anjili Mohindra - and a host of amazing comedy talent including Doon Mackichan, Jacob Hawley, Ken Cheng, Alasdair Beckett-King, Kieran Hodgson and Ambika Mod. \n\n#DoctorWhoRedacted"
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 25000000,
+                "label": "25 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 33000000,
+                "label": "33 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 81000000,
+                "label": "81 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2022-04-17T18:50:00Z",
+            "to": null,
+            "label": "Available for over a year"
+          },
+          "release": {
+            "date": "2022-04-17T00:00:00Z",
+            "label": "17 Apr 2022"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=p0c0nd1v&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        }
+      ],
+      "image_url": null
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "$schema": "https://rms.api.bbc.co.uk/docs/swagger.json#/definitions/ExperienceResponse",
+  "data": [
+    {
+      "type": "inline_display_module",
+      "id": "my_sounds_sign_in_upsell",
+      "style": null,
+      "title": "All your favourite Sounds in one place",
+      "description": null,
+      "state": "signed_out",
+      "uris": null,
+      "controls": null,
+      "total": null,
+      "data": [
+        {
+          "type": "display_item",
+          "id": "upsell_listen_later",
+          "urn": "bbc:radio:content:upsell_listen_later",
+          "network": null,
+          "titles": {
+            "primary": "Listen Later",
+            "secondary": "Add shows to listen to whenever you like",
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": "https://sounds.files.bbci.co.uk/2.3.0/icons/listen_later_upsell/{type}_{size}.{format}",
+          "uris": [],
+          "cta_text": null,
+          "item": null
+        },
+        {
+          "type": "display_item",
+          "id": "upsell_subscribe",
+          "urn": "bbc:radio:content:upsell_subscribe",
+          "network": null,
+          "titles": {
+            "primary": "Subscribe",
+            "secondary": "Get shiny new episodes as they drop",
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": "https://sounds.files.bbci.co.uk/2.3.0/icons/subscribe_upsell/{type}_{size}.{format}",
+          "uris": [],
+          "cta_text": null,
+          "item": null
+        },
+        {
+          "type": "display_item",
+          "id": "upsell_discover",
+          "urn": "bbc:radio:content:upsell_discover",
+          "network": null,
+          "titles": {
+            "primary": "Discover",
+            "secondary": "Personalised recommendations every day",
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": "https://sounds.files.bbci.co.uk/2.3.0/icons/discover_upsell/{type}_{size}.{format}",
+          "uris": [],
+          "cta_text": null,
+          "item": null
+        }
+      ],
+      "image_url": null
+    }
+  ]
+}

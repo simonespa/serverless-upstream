@@ -1,0 +1,977 @@
+{
+  "$schema": "https://rms.api.bbc.co.uk/docs/swagger.json#/definitions/ExperienceResponse",
+  "data": [
+    {
+      "type": "inline_display_module",
+      "id": "promoted_stations",
+      "style": null,
+      "title": "Stations",
+      "description": null,
+      "state": "ok",
+      "uris": null,
+      "controls": null,
+      "total": null,
+      "data": [
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_one",
+          "urn": "urn:bbc:radio:network:bbc_radio_one",
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Newsbeat",
+            "secondary": "12:45 - 13:00",
+            "tertiary": "23/03/2021"
+          },
+          "synopses": {
+            "short": "A special programme reflecting one year since the first national lockdown was announced.",
+            "medium": "A special programme reflecting one year since the first national lockdown was announced, focusing on people's positives.",
+            "long": "A special programme reflecting one year since the first national lockdown was announced, focusing on people's positives."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08mxhmx.jpg",
+          "duration": {
+            "value": 900,
+            "label": "15 mins"
+          },
+          "progress": {
+            "value": 175,
+            "label": "12 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2021-03-23T00:00:00Z",
+            "label": "23 Mar 2021"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_one_dance",
+          "urn": "urn:bbc:radio:network:bbc_radio_one_dance",
+          "network": {
+            "id": "bbc_radio_one_dance",
+            "key": "radio1dance",
+            "short_title": "Radio 1 Dance",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one_dance/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Radio 1's Dance Anthems",
+            "secondary": "12:00 - 13:00",
+            "tertiary": "23/03/2021"
+          },
+          "synopses": {
+            "short": "Non-stop Classic Dance Anthems with Charlie!",
+            "medium": "Non-stop Classic Dance Anthems with Charlie!",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08wxs13.jpg",
+          "duration": {
+            "value": 3600,
+            "label": "60 mins"
+          },
+          "progress": {
+            "value": 2871,
+            "label": "12 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2021-03-21T00:00:00Z",
+            "label": "21 Mar 2021"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_1xtra",
+          "urn": "urn:bbc:radio:network:bbc_1xtra",
+          "network": {
+            "id": "bbc_1xtra",
+            "key": "1xtra",
+            "short_title": "Radio 1Xtra",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_1xtra/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Newsbeat",
+            "secondary": "12:45 - 13:00",
+            "tertiary": "23/03/2021"
+          },
+          "synopses": {
+            "short": "A special programme reflecting one year since the first national lockdown was announced.",
+            "medium": "A special programme reflecting one year since the first national lockdown was announced, focusing on people's positives.",
+            "long": "A special programme reflecting one year since the first national lockdown was announced, focusing on people's positives."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08mxhmx.jpg",
+          "duration": {
+            "value": 900,
+            "label": "15 mins"
+          },
+          "progress": {
+            "value": 171,
+            "label": "12 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2021-03-23T00:00:00Z",
+            "label": "23 Mar 2021"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_two",
+          "urn": "urn:bbc:radio:network:bbc_radio_two",
+          "network": {
+            "id": "bbc_radio_two",
+            "key": "radio2",
+            "short_title": "Radio 2",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_two/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Jeremy Vine",
+            "secondary": "12:00 - 14:00",
+            "tertiary": "23/03/2021"
+          },
+          "synopses": {
+            "short": "Jeremy and guests discuss the news headlines and talk to the people making them.",
+            "medium": "Jeremy and guests discuss the news headlines and talk to the people making them.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0957hxw.jpg",
+          "duration": {
+            "value": 7200,
+            "label": "120 mins"
+          },
+          "progress": {
+            "value": 2874,
+            "label": "72 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2021-03-23T00:00:00Z",
+            "label": "23 Mar 2021"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_three",
+          "urn": "urn:bbc:radio:network:bbc_radio_three",
+          "network": {
+            "id": "bbc_radio_three",
+            "key": "radio3",
+            "short_title": "Radio 3",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_three/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Composer of the Week",
+            "secondary": "12:00 - 13:00",
+            "tertiary": "23/03/2021"
+          },
+          "synopses": {
+            "short": "Donald Macleod looks at Ravel’s relationship with Paris, where image means everything.",
+            "medium": "Donald Macleod drops five pins on the map of Ravel’s life story. Today, young Ravel uses creative and sartorial tactics to get noticed in Parisian musical society.",
+            "long": "Donald Macleod looks at Ravel’s relationship with Paris, where image means everything. Maurice Ravel is one of France’s most enigmatic, original and beloved composers. While less prolific than some of his contemporaries, Ravel was a master of detail - his works are elegant and exquisitely crafted, and precision was a guiding force in both his creativity and personality. He is often linked with impressionism for his painterly approach to orchestration and vivid sound worlds of his piano writing, but his distinctive voice bears influences from the baroque, to the exotic, to jazz. Over the course of this week, Donald Macleod drops five pins on the map of Ravel’s life story, discovering the places that were important to him and what they reveal about his character. Today, Ravel’s youthful escapades and many addresses in Paris, a city which he loved but didn’t always love him back. We’ll join the aspiring composer as he tries to make his mark on the exclusive salon circuit, spends too many hours in front of the mirror, forms a secret society, and becomes the centre of a musical scandal. D’Anne jouant de l’espinette Anne Sofie von Otter, soprano Bengt Forsberg, piano Jeux d’eau Martha Argerich, piano String Quartet (1st and 2nd movements) Quatuor Ebène Miroirs (III. Une barque sur l‘océan; V. Vallée des cloches) Pierre-Laurent Aimard, piano Introduction and Allegro for harp, flute, clarinet and string quartet Skaila Kanga, harp Philippa Davies, flute Michael Collins, clarinet Nash Ensemble Produced in Cardiff by Amelia Parker"
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p099wsyt.jpg",
+          "duration": {
+            "value": 3600,
+            "label": "60 mins"
+          },
+          "progress": {
+            "value": 2871,
+            "label": "12 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2021-03-23T00:00:00Z",
+            "label": "23 Mar 2021"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_fourfm",
+          "urn": "urn:bbc:radio:network:bbc_radio_four",
+          "network": {
+            "id": "bbc_radio_four",
+            "key": "radio4",
+            "short_title": "Radio 4",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_four/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "You and Yours",
+            "secondary": "12:21 - 12:57",
+            "tertiary": "23/03/2021"
+          },
+          "synopses": {
+            "short": "Call You and Yours: What's changed in your life in the last year that you'd like to keep?",
+            "medium": "Call You and Yours: What's changed in your life in the last year that you'd like to keep? Email youandyours@bbc.co.uk and don't forget to include your phone number.",
+            "long": "On today’s Call You & Yours we are asking what has changed in your life in the last year that you'd like to keep. It’s been a year of loss and uncertainty for us all, but on the day that marks a year since the first national lockdown was called, we want to hear about what you have learned or benefited from during lockdown. Has working from home given you more time with the family? Have you picked up a new skill or language? Found a new way to meet people and socialise? Discovered a new passion or started something new in your life? Is there anything that you want to hold on to as \"normal\" life slowly re-starts? Do let us know what's changed in your life in the last year that you'd like to keep. Email us now - youandyours@bbc.co.uk and don't forget to include your phone number. From 11.00am on Tuesday 23rd March, you can call us direct on 03700 100444. Producer: Jonathan Hallewell Presenter: Winifred Robinson"
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09bh6py.jpg",
+          "duration": {
+            "value": 2160,
+            "label": "36 mins"
+          },
+          "progress": {
+            "value": 1615,
+            "label": "9 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2021-03-23T00:00:00Z",
+            "label": "23 Mar 2021"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_four_extra",
+          "urn": "urn:bbc:radio:network:bbc_radio_four_extra",
+          "network": {
+            "id": "bbc_radio_four_extra",
+            "key": "radio4extra",
+            "short_title": "Radio 4 Extra",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_four_extra/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Rent",
+            "secondary": "12:30 - 13:00",
+            "tertiary": "23/03/2021"
+          },
+          "synopses": {
+            "short": "Can Maria and Richard help Paul and Ruby get rid of an unwanted guest?",
+            "medium": "Can Maria and Richard help Paul and Ruby get rid of an unwanted guest? Stars Barbara Flynn. From June 1998.",
+            "long": "Maria and Richard's lives are now being ruled by Eva, the nanny, while Paul and Ruby have to contend with his disreputable cousin, Dave. Lucy Flannery's award-winning sitcom about Maria and Richard Reynolds and their lodgers. Maria …. Barbara Flynn Richard …. Patrick Barlow Ruby …. Vivienne Rochester Paul …. Dave Lamb With Sarah Parkinson and Toby Longworth. Producer: Liz Anstee First broadcast on BBC Radio 4 in June 1998."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p06ttnyh.jpg",
+          "duration": {
+            "value": 1800,
+            "label": "30 mins"
+          },
+          "progress": {
+            "value": 1071,
+            "label": "12 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "1998-06-18T00:00:00Z",
+            "label": "18 Jun 1998"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_five_live",
+          "urn": "urn:bbc:radio:network:bbc_radio_five_live",
+          "network": {
+            "id": "bbc_radio_five_live",
+            "key": "5live",
+            "short_title": "Radio 5 live",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_five_live/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Naga Munchetty",
+            "secondary": "10:00 - 13:00",
+            "tertiary": "23/03/2021"
+          },
+          "synopses": {
+            "short": "Naga Munchetty features news, experiences, and big name interviews from around the UK.",
+            "medium": "Naga Munchetty features news, experiences, and big name interviews from around the UK. Join the conversation, text 85058 (charged at your standard message rate).",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p094pxqw.jpg",
+          "duration": {
+            "value": 10800,
+            "label": "180 mins"
+          },
+          "progress": {
+            "value": 10075,
+            "label": "12 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2021-03-23T00:00:00Z",
+            "label": "23 Mar 2021"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_five_live_sports_extra",
+          "urn": "urn:bbc:radio:network:bbc_radio_five_live_sports_extra",
+          "network": {
+            "id": "bbc_radio_five_live_sports_extra",
+            "key": "5livesportsextra",
+            "short_title": "Radio 5 live sports extra",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_five_live_sports_extra/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "10 Today",
+            "secondary": "12:45 - 13:00",
+            "tertiary": "23/03/2021"
+          },
+          "synopses": {
+            "short": "A 10-minute physical exercise routine from Sport England to get you stretching and moving.",
+            "medium": "A 10-minute physical exercise routine from Sport England to get you stretching and moving.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p087htgp.jpg",
+          "duration": {
+            "value": 900,
+            "label": "15 mins"
+          },
+          "progress": {
+            "value": 174,
+            "label": "12 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2020-03-24T00:00:00Z",
+            "label": "24 Mar 2020"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_6music",
+          "urn": "urn:bbc:radio:network:bbc_6music",
+          "network": {
+            "id": "bbc_6music",
+            "key": "6music",
+            "short_title": "Radio 6 Music",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_6music/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Mary Anne Hobbs",
+            "secondary": "10:30 - 13:00",
+            "tertiary": "23/03/2021"
+          },
+          "synopses": {
+            "short": "Mary Anne selects her favourite new music of the day and some old skool classics.",
+            "medium": "Mary Anne selects her favourite new music of the day and some old skool classics, plus there's a moment to relax with our Hit Reset track, just before noon.",
+            "long": "Mary Anne selects her favourite new music of the day and some old skool classics. Plus there's a moment to relax with our Hit Reset track, just before noon. Two and a half hours of fascinating musical journeys with an infusion of the arts, it's mid-mornings for music lovers."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p099rgzj.jpg",
+          "duration": {
+            "value": 9000,
+            "label": "150 mins"
+          },
+          "progress": {
+            "value": 8271,
+            "label": "12 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2021-03-23T00:00:00Z",
+            "label": "23 Mar 2021"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_asian_network",
+          "urn": "urn:bbc:radio:network:bbc_asian_network",
+          "network": {
+            "id": "bbc_asian_network",
+            "key": "asiannetwork",
+            "short_title": "Asian Network",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_asian_network/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Newsbeat",
+            "secondary": "12:45 - 13:00",
+            "tertiary": "23/03/2021"
+          },
+          "synopses": {
+            "short": "A special programme reflecting one year since the first national lockdown was announced.",
+            "medium": "A special programme reflecting one year since the first national lockdown was announced, focusing on people's positives.",
+            "long": "A special programme reflecting one year since the first national lockdown was announced, focusing on people's positives."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08mxhmx.jpg",
+          "duration": {
+            "value": 900,
+            "label": "15 mins"
+          },
+          "progress": {
+            "value": 173,
+            "label": "12 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2021-03-23T00:00:00Z",
+            "label": "23 Mar 2021"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_world_service",
+          "urn": "urn:bbc:radio:network:bbc_world_service",
+          "network": {
+            "id": "bbc_world_service",
+            "key": "worldserviceradio",
+            "short_title": "World Service",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_world_service/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Outlook",
+            "secondary": "12:06 - 12:50",
+            "tertiary": "23/03/2021"
+          },
+          "synopses": {
+            "short": "Sailor Vikash Mishra lived on a leaky cargo ship after its owners ran out of money",
+            "medium": "Merchant seaman Vikash Mishra was left adrift for nearly three years after the ship's owners ran out of money.",
+            "long": "Merchant seaman Vikash Mishra was left adrift for nearly three years after the ship's owners ran out of money. Get in touch: outlook@bbc.com Picture: Vikash Mishra Credit: Vikash Mishra"
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09bkb86.jpg",
+          "duration": {
+            "value": 2640,
+            "label": "44 mins"
+          },
+          "progress": {
+            "value": 2513,
+            "label": "2 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2021-03-23T00:00:00Z",
+            "label": "23 Mar 2021"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_scotland_fm",
+          "urn": "urn:bbc:radio:network:bbc_radio_scotland",
+          "network": {
+            "id": "bbc_radio_scotland",
+            "key": "radioscotland",
+            "short_title": "Radio Scotland",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_scotland/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Lunchtime Live",
+            "secondary": "12:00 - 13:30",
+            "tertiary": "23/03/2021"
+          },
+          "synopses": {
+            "short": "News updates from Scotland and beyond, plus all your lunchtime sport, travel and weather.",
+            "medium": "News updates from Scotland and beyond, plus all your lunchtime sport, travel and weather.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p082zmh8.jpg",
+          "duration": {
+            "value": 5400,
+            "label": "90 mins"
+          },
+          "progress": {
+            "value": 2874,
+            "label": "42 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2021-03-23T00:00:00Z",
+            "label": "23 Mar 2021"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_nan_gaidheal",
+          "urn": "urn:bbc:radio:network:bbc_radio_nan_gaidheal",
+          "network": {
+            "id": "bbc_radio_nan_gaidheal",
+            "key": "radionangaidheal",
+            "short_title": "Radio nan Gàidheal",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_nan_gaidheal/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Feasgar",
+            "secondary": "12:30 - 14:00",
+            "tertiary": "23/03/2021"
+          },
+          "synopses": {
+            "short": "Dè an t-àite bu neònaiche no a b’ annasaiche san do chaidil sibh a-riamh?",
+            "medium": "Dè an t-àite a bu neònaiche san do chaidil sibh a-riamh? What's the strangest place you've ever slept? Lunchtime music and chat with Calum Angus MacKay.",
+            "long": "Chan eil nas fheàrr na leabaidh chofhurtail ‘son oidhche mhath cadail. Tha am mìos seo ga chomharrachadh gach bliadhna mar Mhìos Nàiseanta na Leapa ‘son aire tharraing chun diofar a nì oidhche mhath a chadal dhuinn. Ach dè an t-àite a bu neònaiche san do chaidil sibh a-riamh? Bidh aoighean ag innse nan sgeulachdan aca fhèin! Ceòl bho Sam Smith, Elderbrook, Bombay Bicycle Club, Katy Perry, The Lumineers agus mòran eile."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p03mrwrj.jpg",
+          "duration": {
+            "value": 5400,
+            "label": "90 mins"
+          },
+          "progress": {
+            "value": 1071,
+            "label": "72 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2021-03-23T00:00:00Z",
+            "label": "23 Mar 2021"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_ulster",
+          "urn": "urn:bbc:radio:network:bbc_radio_ulster",
+          "network": {
+            "id": "bbc_radio_ulster",
+            "key": "radioulster",
+            "short_title": "Radio Ulster",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_ulster/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Talkback",
+            "secondary": "12:00 - 13:30",
+            "tertiary": "23/03/2021"
+          },
+          "synopses": {
+            "short": "William Crawley debates challenging issues and talks to the people making the headlines.",
+            "medium": "Join the conversation on the news stories everyone is talking about. William Crawley debates challenging issues and talks to the people making the headlines.",
+            "long": "Join the conversation on the news stories everyone is talking about. William Crawley debates challenging issues and talks to the people making the headlines. Listeners can call in on 03030 80 55 55 (standard geographic charges from landlines and mobiles will apply) or air their views on email at talk.back@bbc.co.uk."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p06c7dmx.jpg",
+          "duration": {
+            "value": 5400,
+            "label": "90 mins"
+          },
+          "progress": {
+            "value": 2875,
+            "label": "42 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2021-03-23T00:00:00Z",
+            "label": "23 Mar 2021"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_foyle",
+          "urn": "urn:bbc:radio:network:bbc_radio_foyle",
+          "network": {
+            "id": "bbc_radio_foyle",
+            "key": "radiofoyle",
+            "short_title": "Radio Foyle",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_foyle/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Talkback",
+            "secondary": "12:00 - 13:00",
+            "tertiary": "23/03/2021"
+          },
+          "synopses": {
+            "short": "William Crawley debates challenging issues and talks to the people making the headlines.",
+            "medium": "Join the conversation on the news stories everyone is talking about. William Crawley debates challenging issues and talks to the people making the headlines.",
+            "long": "Join the conversation on the news stories everyone is talking about. William Crawley debates challenging issues and talks to the people making the headlines. Listeners can call in on 03030 80 55 55 (standard geographic charges from landlines and mobiles will apply) or air their views on email at talk.back@bbc.co.uk."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p06c7dmx.jpg",
+          "duration": {
+            "value": 3600,
+            "label": "60 mins"
+          },
+          "progress": {
+            "value": 2873,
+            "label": "12 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2021-03-23T00:00:00Z",
+            "label": "23 Mar 2021"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_wales_fm",
+          "urn": "urn:bbc:radio:network:bbc_radio_wales",
+          "network": {
+            "id": "bbc_radio_wales",
+            "key": "radiowales",
+            "short_title": "Radio Wales",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_wales/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Wynne Evans",
+            "secondary": "11:00 - 14:00",
+            "tertiary": "23/03/2021"
+          },
+          "synopses": {
+            "short": "Wynne with great music and chat, where the listeners are the stars of the show.",
+            "medium": "Wynne with great music and chat, where the listeners are the stars of the show. Get in touch with the programme. Email wynne@bbc.co.uk. Tweet @bbcradiowales.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08jg6vl.jpg",
+          "duration": {
+            "value": 10800,
+            "label": "180 mins"
+          },
+          "progress": {
+            "value": 6473,
+            "label": "72 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2021-03-23T00:00:00Z",
+            "label": "23 Mar 2021"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_cymru",
+          "urn": "urn:bbc:radio:network:bbc_radio_cymru",
+          "network": {
+            "id": "bbc_radio_cymru",
+            "key": "radiocymru",
+            "short_title": "Radio Cymru",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_cymru/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Dros Ginio",
+            "secondary": "12:30 - 14:00",
+            "tertiary": "23/03/2021"
+          },
+          "synopses": {
+            "short": "Trin a thrafod Cymru a’r byd, gyda Jennifer Jones yn cyflwyno.",
+            "medium": "Trin a thrafod Cymru a’r byd. Jennifer Jones sy'n codi'r pynciau a gofyn y cwestiynau sy'n bwysig i chi. Discussing Wales and the world.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08jgcmq.jpg",
+          "duration": {
+            "value": 5400,
+            "label": "90 mins"
+          },
+          "progress": {
+            "value": 1074,
+            "label": "72 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2021-03-23T00:00:00Z",
+            "label": "23 Mar 2021"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_cymru_2",
+          "urn": "urn:bbc:radio:network:bbc_radio_cymru_2",
+          "network": {
+            "id": "bbc_radio_cymru_2",
+            "key": "radiocymru2",
+            "short_title": "Radio Cymru 2",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_cymru_2/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Dros Ginio",
+            "secondary": "12:30 - 14:00",
+            "tertiary": "23/03/2021"
+          },
+          "synopses": {
+            "short": "Trin a thrafod Cymru a’r byd, gyda Jennifer Jones yn cyflwyno.",
+            "medium": "Trin a thrafod Cymru a’r byd. Jennifer Jones sy'n codi'r pynciau a gofyn y cwestiynau sy'n bwysig i chi. Discussing Wales and the world.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08jgcmq.jpg",
+          "duration": {
+            "value": 5400,
+            "label": "90 mins"
+          },
+          "progress": {
+            "value": 1071,
+            "label": "72 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2021-03-23T00:00:00Z",
+            "label": "23 Mar 2021"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "cbeebies_radio",
+          "urn": "urn:bbc:radio:network:cbeebies_radio",
+          "network": {
+            "id": "cbeebies_radio",
+            "key": "cbeebiesradio",
+            "short_title": "CBeebies Radio",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/cbeebies_radio/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "The CBeebies Magic Den",
+            "secondary": "12:42 - 12:54",
+            "tertiary": "23/03/2021"
+          },
+          "synopses": {
+            "short": "Chris and Stuffy surprise Antie Edie with a birthday cake and adventure.",
+            "medium": null,
+            "long": "Chris Jarvis and Stuffy surprise Auntie Edie with a birthday cake then journey to 'Planet Potato' with Ryan Russell. They meet robots and a monster masher who introduces Ryan to tasty mashed potato."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p093w1xx.jpg",
+          "duration": {
+            "value": 720,
+            "label": "12 mins"
+          },
+          "progress": {
+            "value": 351,
+            "label": "6 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": null,
+            "label": null
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        }
+      ]
+    },
+    {
+      "type": "inline_display_module",
+      "id": "local_stations",
+      "style": null,
+      "title": "Local Stations",
+      "description": null,
+      "state": "ok",
+      "uris": null,
+      "controls": null,
+      "total": null,
+      "data": [
+        {
+          "type": "inline_display_module",
+          "id": "local_stations",
+          "style": null,
+          "title": "Local Stations",
+          "description": null,
+          "state": "error",
+          "uris": null,
+          "controls": null,
+          "total": null,
+          "data": [
+            {
+              "type": "display_item",
+              "id": "local_stations_error",
+              "urn": "bbc:radio:content:local_stations_error",
+              "network": null,
+              "titles": {
+                "primary": "Sorry, we’re having some trouble loading the local stations. Please come back soon to try again.",
+                "secondary": null,
+                "tertiary": null
+              },
+              "synopses": null,
+              "image_url": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

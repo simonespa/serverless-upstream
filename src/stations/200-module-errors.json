@@ -1,0 +1,57 @@
+{
+  "$schema": "https://rms.api.bbc.co.uk/docs/swagger.json#/definitions/ExperienceResponse",
+  "data": [
+    {
+      "type": "inline_display_module",
+      "id": "promoted_stations",
+      "style": null,
+      "title": "Stations",
+      "description": null,
+      "state": "error",
+      "uris": null,
+      "controls": null,
+      "total": null,
+      "data": [
+        {
+          "type": "display_item",
+          "id": "promoted_stations_error",
+          "urn": "bbc:radio:content:promoted_stations_error",
+          "network": null,
+          "titles": {
+            "primary": "Sorry, we’re having some trouble loading the stations. Please come back soon to try again.",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "type": "inline_display_module",
+      "id": "local_stations",
+      "style": null,
+      "title": "Local Stations",
+      "description": null,
+      "state": "error",
+      "uris": null,
+      "controls": null,
+      "total": null,
+      "data": [
+        {
+          "type": "display_item",
+          "id": "local_stations_error",
+          "urn": "bbc:radio:content:local_stations_error",
+          "network": null,
+          "titles": {
+            "primary": "Sorry, we’re having some trouble loading the local stations. Please come back soon to try again.",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": null
+        }
+      ]
+    }
+  ]
+}

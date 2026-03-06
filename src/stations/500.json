@@ -1,0 +1,12 @@
+{
+  "$schema":"https://rms.api.bbc.co.uk/docs/swagger.json#/definitions/ErrorResponse",
+  "errors":[
+     {
+        "id":"a7fe63eb-56bc-4101-9efe-8ac81339a2ad",
+        "href":"http://confluence.dev.bbc.co.uk/display/RMServices",
+        "status":500,
+        "message":"BOOM",
+        "replied_at":"2021-02-24T13:22:49Z"
+     }
+  ]
+}

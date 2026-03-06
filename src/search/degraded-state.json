@@ -1,0 +1,13 @@
+{
+  "$schema": "https://rms.api.bbc.co.uk/docs/swagger.json#/definitions/ExperienceResponse",
+  "data": [
+    {
+      "title": "Shows",
+      "description": "Oops, looks like we're having some trouble with our search. Come back soon to try again.",
+      "type": "inline_fallback_module",
+      "id": "search_error",
+      "data": null,
+      "state": "ok"
+    }
+  ]
+}

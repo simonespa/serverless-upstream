@@ -1,0 +1,12 @@
+{
+  "$schema": "https://rms.api.bbc.co.uk/docs/swagger.json#/definitions/ErrorResponse",
+  "errors": [
+    {
+      "id": "bf5205fb-63d5-48f3-bfdf-f33771232a99",
+      "href": "http://confluence.dev.bbc.co.uk/display/RMServices",
+      "status": 400,
+      "message": "This podcasts is not found",
+      "replied_at": "2020-11-24T13:45:01Z"
+    }
+  ]
+}

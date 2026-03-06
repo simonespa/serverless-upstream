@@ -1,0 +1,3771 @@
+{
+  "$schema": "https://rms.api.bbc.co.uk/docs/swagger.json#/definitions/ExperienceResponse",
+  "data": [
+    {
+      "type": "inline_display_module",
+      "id": "listen_sign_in_upsell",
+      "style": null,
+      "title": "Your world of Sounds",
+      "description": "Save shows to listen to later, subscribe to your favourites and get fresh recommendations everyday.",
+      "state": "ok",
+      "uris": null,
+      "controls": null,
+      "total": null,
+      "data": [],
+      "image_url": null
+    },
+    {
+      "type": "inline_display_module",
+      "id": "listen_live",
+      "style": null,
+      "title": "Listen Live",
+      "description": "National BBC Stations",
+      "state": "ok",
+      "uris": null,
+      "controls": null,
+      "total": null,
+      "data": [
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_one",
+          "urn": "urn:bbc:radio:network:bbc_radio_one",
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_one/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Rickie, Melvin and Charlie",
+            "secondary": "11:00 - 12:45",
+            "tertiary": "08/08/2023"
+          },
+          "synopses": {
+            "short": "Seen anyone you like recently? Shout them on the show!",
+            "medium": null,
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0g59v7f.jpg",
+          "duration": {
+            "value": 6300,
+            "label": "105 mins"
+          },
+          "progress": {
+            "value": 201,
+            "label": "101 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2023-08-08T00:00:00Z",
+            "label": "08 Aug 2023"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_one_dance",
+          "urn": "urn:bbc:radio:network:bbc_radio_one_dance",
+          "network": {
+            "id": "bbc_radio_one_dance",
+            "key": "radio1dance",
+            "short_title": "Radio 1 Dance",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_one_dance/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Radio 1 Dance",
+            "secondary": "11:00 - 12:00",
+            "tertiary": "08/08/2023"
+          },
+          "synopses": {
+            "short": "Classic hits and the best new dance tracks.",
+            "medium": "Classic hits and the best new dance tracks.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0bvn7kb.jpg",
+          "duration": {
+            "value": 3600,
+            "label": "60 mins"
+          },
+          "progress": {
+            "value": 200,
+            "label": "56 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2023-08-03T00:00:00Z",
+            "label": "03 Aug 2023"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_one_relax",
+          "urn": "urn:bbc:radio:network:bbc_radio_one_relax",
+          "network": {
+            "id": "bbc_radio_one_relax",
+            "key": "radio1relax",
+            "short_title": "Radio 1 Relax",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_one_relax/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Radio 1 Relax in Love",
+            "secondary": "11:00 - 12:00",
+            "tertiary": "08/08/2023"
+          },
+          "synopses": {
+            "short": "Join your favourite artists in love and heartbreak, with Emma-Louise.",
+            "medium": "Join your favourite artists in love and heartbreak, with Emma-Louise. With songs from FKA Twigs and Madison Beer",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0f3qhqt.jpg",
+          "duration": {
+            "value": 3600,
+            "label": "60 mins"
+          },
+          "progress": {
+            "value": 200,
+            "label": "56 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2022-08-26T00:00:00Z",
+            "label": "26 Aug 2022"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_1xtra",
+          "urn": "urn:bbc:radio:network:bbc_1xtra",
+          "network": {
+            "id": "bbc_1xtra",
+            "key": "1xtra",
+            "short_title": "Radio 1Xtra",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_1xtra/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Ace",
+            "secondary": "10:15 - 12:45",
+            "tertiary": "08/08/2023"
+          },
+          "synopses": {
+            "short": "Lively chat and the best soundtrack for your morning grind with Ace!  @1Xtra on social",
+            "medium": "Join Ace for Tuesday's big question and all the latest tracks and best throwback's. @1Xtra on social",
+            "long": "Join Ace for Tuesday's big question and all the latest tracks and best throwback's. @1Xtra on social"
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0bwmnky.jpg",
+          "duration": {
+            "value": 9000,
+            "label": "150 mins"
+          },
+          "progress": {
+            "value": 2904,
+            "label": "101 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2023-08-08T00:00:00Z",
+            "label": "08 Aug 2023"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_two",
+          "urn": "urn:bbc:radio:network:bbc_radio_two",
+          "network": {
+            "id": "bbc_radio_two",
+            "key": "radio2",
+            "short_title": "Radio 2",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_two/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Vernon Kay",
+            "secondary": "09:30 - 12:00",
+            "tertiary": "08/08/2023"
+          },
+          "synopses": {
+            "short": "Pundit and former footballer Ian Wright chooses his Tracks of My Years.",
+            "medium": "Pundit and former footballer Ian Wright chooses his Tracks of My Years. Plus, there'll be more from Vernon's Vault, the Record and Album of the Week and, of course, Ten to the Top",
+            "long": "Ian Wright tells us the story of his life through songs for Tracks of My Years.\n\nIan is a former professional footballer-turned-television and radio personality. A regular pundit for BBC and ITV, he also hosts his own weekly podcast called Wrighty's House.\n\nDuring his career, Ian became the second-highest goal-scorer of all time for Arsenal, and the third-highest for Crystal Palace. He also earned 33 England caps and scored nine goals, and was made an OBE in June in the king’s first honours list\n\nA big believer in community work and charity, Ian is an ambassador for women’s football, and has been campaigning to get more female coaches into the game. In 2022, Ian was part of the FA's Let Girls Play campaign.\n\nToday, we hear why Talking Heads and Michael Jackson are Ian's next two picks.\n\nThere'll be more audio nuggets from the BBC Archive in Vernon's Vault, as well as the Record and Album of the Week and the mid-morning music quiz Ten to the Top.\n\nWhatever you're up to, Vern wants to hear from you: email vernon@bbc.co.uk - and if you’d like to apply to take part in Ten to the Top, the address you need is tentothetop@bbc.co.uk."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0fkdh54.jpg",
+          "duration": {
+            "value": 9000,
+            "label": "150 mins"
+          },
+          "progress": {
+            "value": 5600,
+            "label": "56 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2023-08-08T00:00:00Z",
+            "label": "08 Aug 2023"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_three",
+          "urn": "urn:bbc:radio:network:bbc_radio_three",
+          "network": {
+            "id": "bbc_radio_three",
+            "key": "radio3",
+            "short_title": "Radio 3",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_three/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Essential Classics",
+            "secondary": "09:00 - 12:00",
+            "tertiary": "08/08/2023"
+          },
+          "synopses": {
+            "short": "The best classical music, specially selected for your morning.",
+            "medium": "Georgia Mann plays the best in classical music, with discoveries and surprises rubbing shoulders with familiar favourites.",
+            "long": "Georgia Mann plays the best in classical music, with discoveries and surprises rubbing shoulders with familiar favourites.\n\n0930 Playlist starter – listen and send us your ideas for the next step in our musical journey today.\n\n1010 Song of the Day – harnessing the magic of words, music and the human voice.\n\n1045 Playlist reveal – a sequence of music suggested by you in response to our starter today.\n\n1130 Slow Moment – time to take a break for a moment's musical reflection."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0byc833.jpg",
+          "duration": {
+            "value": 10800,
+            "label": "180 mins"
+          },
+          "progress": {
+            "value": 7404,
+            "label": "56 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2023-08-08T00:00:00Z",
+            "label": "08 Aug 2023"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_fourfm",
+          "urn": "urn:bbc:radio:network:bbc_radio_four",
+          "network": {
+            "id": "bbc_radio_four",
+            "key": "radio4",
+            "short_title": "Radio 4",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_four/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Bug in the System: The Past, Present and Future of Cancer",
+            "secondary": "11:00 - 11:30",
+            "tertiary": "08/08/2023"
+          },
+          "synopses": {
+            "short": "Dr Kat Arney explores why it is so hard to cure cancer, and its incredible complexity.",
+            "medium": "Dr Kat Arney explores why it is so hard to cure cancer today, with modern technology revealing more of the incredible complexity of this ancient disease.",
+            "long": "Why is it so hard to cure cancer? Although half of all people diagnosed with cancer a decade ago are still alive today - a figure that has doubled over the last 40 years - too many families are still suffering terrible losses while scientists scramble to find \"a cure\".  Dr Kat Arney explores the incredible complexity that modern technology has revealed about this ancient disease, showing that every person's cancer is a unique medley of mutated cells, any one of which could be carrying the seeds of resistance to treatment, and meets researchers who are peering deep into our DNA to discover how to beat it for good. \n\nProduced for BBC Audio Bristol by Beth Sagar-Fenton"
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0g3547p.jpg",
+          "duration": {
+            "value": 1800,
+            "label": "30 mins"
+          },
+          "progress": {
+            "value": 199,
+            "label": "26 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2023-08-08T00:00:00Z",
+            "label": "08 Aug 2023"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_four_extra",
+          "urn": "urn:bbc:radio:network:bbc_radio_four_extra",
+          "network": {
+            "id": "bbc_radio_four_extra",
+            "key": "radio4extra",
+            "short_title": "Radio 4 Extra",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_four_extra/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Dick Francis",
+            "secondary": "11:00 - 11:30",
+            "tertiary": "08/08/2023"
+          },
+          "synopses": {
+            "short": "When the favourite for the Newmarket 2000 Guineas race was nobbled, where was Sid?",
+            "medium": "When the favourite for the Newmarket 2000 Guineas race was nobbled, how come Sid Halley was hiding in Paris? Stars Mick Ford.",
+            "long": "When the favourite for the Newmarket 2000 Guineas was nobbled, why was Sid Halley hiding out in Paris? \n\nDick Francis's thriller set in the world of horse-racing.\n\nStarring Mick Ford.\n\nDramatised by Alan England.\n\nSid Halley ...... Mick Ford\nGeorge Caspar ...... Alan Devereux\nUnwin ...... David Vann\nChico Barnes ...... Kim Durham\nRosemary Caspar ...... Patricia Gallimore\nJenny ...... Petra Markha\nCharles ...... Simon Carter\nTrevor Deansgate ...... Terry Molloy\nMartin England    ......    Christopher England\n\nOther parts played by:\n\nSusan Sheridan\nDavid Neal \n\nProducer: Philip Martin\n\nFirst broadcast on BBC Radio 4 in November 1991."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08gk7z6.jpg",
+          "duration": {
+            "value": 1800,
+            "label": "30 mins"
+          },
+          "progress": {
+            "value": 200,
+            "label": "26 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "1991-11-19T00:00:00Z",
+            "label": "19 Nov 1991"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_five_live",
+          "urn": "urn:bbc:radio:network:bbc_radio_five_live",
+          "network": {
+            "id": "bbc_radio_five_live",
+            "key": "5live",
+            "short_title": "Radio 5 Live",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_five_live/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Naga Munchetty",
+            "secondary": "11:00 - 13:00",
+            "tertiary": "08/08/2023"
+          },
+          "synopses": {
+            "short": "Naga Munchetty features news, experiences, and big name interviews from around the UK.",
+            "medium": "Naga Munchetty features news, experiences, and big name interviews from around the UK. Join the conversation, text 85058 (charged at your standard message rate).",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0byv91p.jpg",
+          "duration": {
+            "value": 7200,
+            "label": "120 mins"
+          },
+          "progress": {
+            "value": 203,
+            "label": "116 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2023-08-08T00:00:00Z",
+            "label": "08 Aug 2023"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_five_live_sports_extra",
+          "urn": "urn:bbc:radio:network:bbc_radio_five_live_sports_extra",
+          "network": {
+            "id": "bbc_radio_five_live_sports_extra",
+            "key": "5livesportsextra",
+            "short_title": "Radio 5 Sports Extra",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_five_live_sports_extra/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Cricket",
+            "secondary": "11:00 - 14:55",
+            "tertiary": "08/08/2023"
+          },
+          "synopses": {
+            "short": "Live ball-by-ball commentary of Leicestershire Foxes v Notts Outlaws in the One Day Cup.",
+            "medium": "Live ball-by-ball commentary of Leicestershire Foxes v Notts Outlaws in the One Day Cup.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0c7v5qw.jpg",
+          "duration": {
+            "value": 14100,
+            "label": "235 mins"
+          },
+          "progress": {
+            "value": 201,
+            "label": "231 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2023-08-08T00:00:00Z",
+            "label": "08 Aug 2023"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_6music",
+          "urn": "urn:bbc:radio:network:bbc_6music",
+          "network": {
+            "id": "bbc_6music",
+            "key": "6music",
+            "short_title": "Radio 6 Music",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_6music/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Mary Anne Hobbs",
+            "secondary": "10:30 - 13:00",
+            "tertiary": "08/08/2023"
+          },
+          "synopses": {
+            "short": "Nemone selects her favourite new music of the day and some old skool classics.",
+            "medium": "Nemone selects her favourite new music of the day and some old skool classics, and there's a moment to relax with our Hit Reset track just before noon.",
+            "long": "Nemone selects her favourite new music of the day and some old skool classics. And there's a moment to relax with our Hit Reset track just before noon. Two and a half hours of fascinating musical journeys with an infusion of the arts, it's mid-mornings for music lovers."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0dpdgsy.jpg",
+          "duration": {
+            "value": 9000,
+            "label": "150 mins"
+          },
+          "progress": {
+            "value": 2003,
+            "label": "116 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2023-08-08T00:00:00Z",
+            "label": "08 Aug 2023"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_asian_network",
+          "urn": "urn:bbc:radio:network:bbc_asian_network",
+          "network": {
+            "id": "bbc_asian_network",
+            "key": "asiannetwork",
+            "short_title": "Asian Network",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_asian_network/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Haroon Rashid",
+            "secondary": "11:00 - 12:45",
+            "tertiary": "08/08/2023"
+          },
+          "synopses": {
+            "short": "Haroon's dropping the hottest tunes and sets a mission in a game of Search Party.",
+            "medium": "Haroon's dropping the hottest tunes and sets a mission in a game of Search Party. What random object will he ask you to find?",
+            "long": "Haroon's dropping the hottest tunes and sets a mission in a game of Search Party. What random object will he ask you to find? And can you do it up against the timer! Haroon also spins you his track of the week, Admirin You by Karan Aujla."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0fjw0vd.jpg",
+          "duration": {
+            "value": 6300,
+            "label": "105 mins"
+          },
+          "progress": {
+            "value": 204,
+            "label": "101 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2023-08-08T00:00:00Z",
+            "label": "08 Aug 2023"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_world_service",
+          "urn": "urn:bbc:radio:network:bbc_world_service",
+          "network": {
+            "id": "bbc_world_service",
+            "key": "worldserviceradio",
+            "short_title": "World Service",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_world_service/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "BBC News",
+            "secondary": "11:00 - 11:06",
+            "tertiary": "08/08/2023"
+          },
+          "synopses": {
+            "short": "The latest five minute news bulletin from BBC World Service.",
+            "medium": "The latest five minute news bulletin from BBC World Service.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p060dh18.jpg",
+          "duration": {
+            "value": 360,
+            "label": "6 mins"
+          },
+          "progress": {
+            "value": 199,
+            "label": "2 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2023-08-08T00:00:00Z",
+            "label": "08 Aug 2023"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_scotland_fm",
+          "urn": "urn:bbc:radio:network:bbc_radio_scotland",
+          "network": {
+            "id": "bbc_radio_scotland",
+            "key": "radioscotland",
+            "short_title": "Radio Scotland",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_scotland/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Mornings",
+            "secondary": "09:00 - 12:00",
+            "tertiary": "08/08/2023"
+          },
+          "synopses": {
+            "short": "Kaye Adams gets to the heart of the stories making the news.",
+            "medium": "Kaye Adams gets to the heart of the news and offers listeners the opportunity to have their say.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p06fh4x2.jpg",
+          "duration": {
+            "value": 10800,
+            "label": "180 mins"
+          },
+          "progress": {
+            "value": 7399,
+            "label": "56 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2023-08-08T00:00:00Z",
+            "label": "08 Aug 2023"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_nan_gaidheal",
+          "urn": "urn:bbc:radio:network:bbc_radio_nan_gaidheal",
+          "network": {
+            "id": "bbc_radio_nan_gaidheal",
+            "key": "radionangaidheal",
+            "short_title": "Radio nan Gàidheal",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_nan_gaidheal/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "A' Mire ri Mòir",
+            "secondary": "10:00 - 12:00",
+            "tertiary": "08/08/2023"
+          },
+          "synopses": {
+            "short": "Tha Mairead a' feitheamh ribh le taghadh de dh'òrain Ghàidhlig.",
+            "medium": "Tha Mairead NicIllinnein a' feitheamh ribh le taghadh ciùil agus beachdan air cuspairean an latha. Join Mairead for lively banter and a great choice of traditional Gaelic music.",
+            "long": "Tha Mairead NicIllinnein a' feitheamh ribh le taghadh ciùil agus beachdan air cuspairean an latha. Feuch gum bi sibh ann còmhla rithe le cupa tì nar làimh. Cuiribh fios thugainn dè tha dol agaibhse agus ar naidheachdan le bhith fàgail teachaireachd air duilleag Facebook no sgrìobhaibh post-dealain gu mor@bbc.co.uk no fònaibh an asgaidh gu 08000 967050."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0cy2gxj.jpg",
+          "duration": {
+            "value": 7200,
+            "label": "120 mins"
+          },
+          "progress": {
+            "value": 3804,
+            "label": "56 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2023-08-08T00:00:00Z",
+            "label": "08 Aug 2023"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_ulster",
+          "urn": "urn:bbc:radio:network:bbc_radio_ulster",
+          "network": {
+            "id": "bbc_radio_ulster",
+            "key": "radioulster",
+            "short_title": "Radio Ulster",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_ulster/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "The Connor Phillips Show",
+            "secondary": "10:30 - 12:00",
+            "tertiary": "08/08/2023"
+          },
+          "synopses": {
+            "short": "Join Connor Phillips for his mid-morning mix of music, great guests and mischief.",
+            "medium": "Join Connor Phillips for his mid-morning mix of music, great guests and mischief. With fun features such as Does My Head In, Useless Superpowers, Guess the Guest and Taylor Sifts.",
+            "long": "Join Connor Phillips for his mid-morning mix of music, great guests and mischief. \nWith fun features such as Does My Head In, Useless Superpowers, Guess The Guest and Taylor Sifts.\nContact Connor on 03030 805555, Text 81771 or connor@bbc.co.uk (standard geographic charges from landlines and mobiles will apply)."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0f90v2d.jpg",
+          "duration": {
+            "value": 5400,
+            "label": "90 mins"
+          },
+          "progress": {
+            "value": 2003,
+            "label": "56 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2023-08-08T00:00:00Z",
+            "label": "08 Aug 2023"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_foyle",
+          "urn": "urn:bbc:radio:network:bbc_radio_foyle",
+          "network": {
+            "id": "bbc_radio_foyle",
+            "key": "radiofoyle",
+            "short_title": "Radio Foyle",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_foyle/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "The Connor Phillips Show",
+            "secondary": "10:30 - 12:00",
+            "tertiary": "08/08/2023"
+          },
+          "synopses": {
+            "short": "Join Connor Phillips for his mid-morning mix of music, great guests and mischief.",
+            "medium": "Join Connor Phillips for his mid-morning mix of music, great guests and mischief. With fun features such as Does My Head In, Useless Superpowers, Guess the Guest and Taylor Sifts.",
+            "long": "Join Connor Phillips for his mid-morning mix of music, great guests and mischief. \nWith fun features such as Does My Head In, Useless Superpowers, Guess The Guest and Taylor Sifts.\nContact Connor on 03030 805555, Text 81771 or connor@bbc.co.uk (standard geographic charges from landlines and mobiles will apply)."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0f90v2d.jpg",
+          "duration": {
+            "value": 5400,
+            "label": "90 mins"
+          },
+          "progress": {
+            "value": 2004,
+            "label": "56 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2023-08-08T00:00:00Z",
+            "label": "08 Aug 2023"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_wales_fm",
+          "urn": "urn:bbc:radio:network:bbc_radio_wales",
+          "network": {
+            "id": "bbc_radio_wales",
+            "key": "radiowales",
+            "short_title": "Radio Wales",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_wales/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Wynne Evans",
+            "secondary": "09:00 - 12:00",
+            "tertiary": "08/08/2023"
+          },
+          "synopses": {
+            "short": "Laugh your way to lunchtime with Wynne, great music and chat.",
+            "medium": "Wynne with great music and chat, where the listeners are the stars of the show. Get in touch with the programme.  Email wynne@bbc.co.uk. Tweet @bbcradiowales.",
+            "long": "Laugh your way to lunchtime!\nJoin Wynne for great music and chat, where the listeners are the stars of the show. We hear your soundtrack stories, and play the Mystery Voice.\nCall or WhatsApp 03700 100 110\nText 81012 \nTweet @bbcradiowales\nEmail wynne@bbc.co.uk"
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0fy86ty.jpg",
+          "duration": {
+            "value": 10800,
+            "label": "180 mins"
+          },
+          "progress": {
+            "value": 7403,
+            "label": "56 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2023-08-08T00:00:00Z",
+            "label": "08 Aug 2023"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_cymru",
+          "urn": "urn:bbc:radio:network:bbc_radio_cymru",
+          "network": {
+            "id": "bbc_radio_cymru",
+            "key": "radiocymru",
+            "short_title": "Radio Cymru",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_cymru/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Eisteddfod Genedlaethol 2023",
+            "secondary": "11:00 - 13:00",
+            "tertiary": "08/08/2023"
+          },
+          "synopses": {
+            "short": "Holl adloniant maes Eisteddfod Genedlaethol 2023 yn Llŷn ac Eifionydd.",
+            "medium": "Holl adloniant maes Eisteddfod Genedlaethol 2023 yn Llŷn ac Eifionydd. Music and entertainment from the National Eisteddfod.",
+            "long": "Holl adloniant maes Eisteddfod Genedlaethol 2023 yn Llŷn ac Eifionydd, yng nghwmni Shân Cothi, Steffan Rhys Hughes, a Ffion Emyr."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0g50gs3.jpg",
+          "duration": {
+            "value": 7200,
+            "label": "120 mins"
+          },
+          "progress": {
+            "value": 204,
+            "label": "116 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2023-08-08T00:00:00Z",
+            "label": "08 Aug 2023"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "bbc_radio_cymru_2",
+          "urn": "urn:bbc:radio:network:bbc_radio_cymru_2",
+          "network": {
+            "id": "bbc_radio_cymru_2",
+            "key": "radiocymru2",
+            "short_title": "Radio Cymru 2",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_cymru_2/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Eisteddfod Genedlaethol 2023",
+            "secondary": "11:00 - 13:00",
+            "tertiary": "08/08/2023"
+          },
+          "synopses": {
+            "short": "Holl adloniant maes Eisteddfod Genedlaethol 2023 yn Llŷn ac Eifionydd.",
+            "medium": "Holl adloniant maes Eisteddfod Genedlaethol 2023 yn Llŷn ac Eifionydd. Music and entertainment from the National Eisteddfod.",
+            "long": "Holl adloniant maes Eisteddfod Genedlaethol 2023 yn Llŷn ac Eifionydd, yng nghwmni Shân Cothi, Steffan Rhys Hughes, a Ffion Emyr."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0g50gs3.jpg",
+          "duration": {
+            "value": 7200,
+            "label": "120 mins"
+          },
+          "progress": {
+            "value": 201,
+            "label": "116 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2023-08-08T00:00:00Z",
+            "label": "08 Aug 2023"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "cbeebies_radio",
+          "urn": "urn:bbc:radio:network:cbeebies_radio",
+          "network": {
+            "id": "cbeebies_radio",
+            "key": "cbeebiesradio",
+            "short_title": "CBeebies Radio",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/cbeebies_radio/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Hey Duggee",
+            "secondary": "11:03 - 11:07",
+            "tertiary": "08/08/2023"
+          },
+          "synopses": {
+            "short": "We love football! Kick it! Head it! Put it in the net!",
+            "medium": null,
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0g3x16j.jpg",
+          "duration": {
+            "value": 240,
+            "label": "4 mins"
+          },
+          "progress": {
+            "value": 19,
+            "label": "3 mins left"
+          },
+          "container": null,
+          "download": null,
+          "availability": {
+            "from": null,
+            "to": null,
+            "label": "Live"
+          },
+          "release": {
+            "date": "2023-08-08T00:00:00Z",
+            "label": "08 Aug 2023"
+          },
+          "guidance": null,
+          "activities": [],
+          "uris": [],
+          "play_context": null,
+          "recommendation": null
+        }
+      ],
+      "image_url": null
+    },
+    {
+      "type": "inline_display_module",
+      "id": "priority_brands",
+      "style": null,
+      "title": "New & Trending",
+      "description": null,
+      "state": "ok",
+      "uris": null,
+      "controls": null,
+      "total": 12,
+      "data": [
+        {
+          "type": "container_item",
+          "id": "p02nrsln",
+          "urn": "urn:bbc:radio:series:p02nrsln",
+          "tlec_urn": "urn:bbc:radio:series:p02nrsln",
+          "network": {
+            "id": "bbc_radio_five_live",
+            "key": "5live",
+            "short_title": "Radio 5 Live",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_five_live/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Football Daily",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "The latest news & analysis from the Premier League, EFL, WWC & more.",
+            "medium": "The latest news, insight, analysis and big name guests from the Premier League, WSL and the Football League, plus Scottish, International and European football. Join us!",
+            "long": "Mark Chapman, Kelly Cates, Steve Crossman, Darren Fletcher and the rest of the BBC Radio 5 Live Football Daily team bring you the latest news, insight, analysis and big name guests from the Premier League, WSL and the Football League, plus Scottish, International and European football.\n\nGet in touch with us @5liveSport on social media and remember to leave us your ratings and reviews."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0g5b6zy.jpg",
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=p02nrsln&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "playable_count": null
+        },
+        {
+          "type": "container_item",
+          "id": "p0frx9jm",
+          "urn": "urn:bbc:radio:brand:p0frx9jm",
+          "tlec_urn": "urn:bbc:radio:brand:p0frx9jm",
+          "network": {
+            "id": "bbc_1xtra",
+            "key": "1xtra",
+            "short_title": "Radio 1Xtra",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_1xtra/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "How The UK Changed Hip-Hop Forever",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "From Drake to Jay-Z... Top Boy's Ashley Walters explores the UK's influence on hip-hop.",
+            "medium": "From Drake to Jay-Z... Top Boy's Ashley Walters explores the UK's influence on hip-hop.",
+            "long": "To mark hip-hop's 50th anniversary this year, this series explores the UK's influence on hip-hop. From foundational British artists to the unexpected encounters that influenced a generation, each episode will tell the story of a surprising but significant link between the UK and a key moment in hip-hop history.\n\nEach episode starts with a key moment. We'll then reveal the UK involvement through key interviews and archive moments, and ask why it matters now."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0g31c2f.jpg",
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=p0frx9jm&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "playable_count": null
+        },
+        {
+          "type": "container_item",
+          "id": "m001n1sy",
+          "urn": "urn:bbc:radio:brand:m001n1sy",
+          "tlec_urn": "urn:bbc:radio:brand:m001n1sy",
+          "network": {
+            "id": "bbc_radio_four",
+            "key": "radio4",
+            "short_title": "Radio 4",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_four/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Maisie Adam: The Beautiful Game",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Comedian Maisie Adam talks about her love of football ahead of the Women's World Cup 2023.",
+            "medium": "Comedian Maisie Adam presents her stand-up special where she discusses her love of football and her experience of the women's game ahead of the Women's World Cup 2023.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0ftpwgv.jpg",
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=m001n1sy&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "playable_count": null
+        },
+        {
+          "type": "container_item",
+          "id": "p09q4b76",
+          "urn": "urn:bbc:radio:brand:p09q4b76",
+          "tlec_urn": "urn:bbc:radio:brand:p09q4b76",
+          "network": {
+            "id": "bbc_radio_five_live",
+            "key": "5live",
+            "short_title": "Radio 5 Live",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_five_live/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Transfer Gossip Daily",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Comedian and Leeds Utd fan Maisie Adam brings you the hottest football transfer gossip.",
+            "medium": "Comedian and Leeds Utd fan Maisie Adam is joined by some of the country's best football journalists to dissect the day's most tantalising transfer rumours",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0g42v1c.jpg",
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=p09q4b76&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "playable_count": null
+        },
+        {
+          "type": "container_item",
+          "id": "p04v5n4p",
+          "urn": "urn:bbc:radio:series:p04v5n4p",
+          "tlec_urn": "urn:bbc:radio:series:p04v5n4p",
+          "network": {
+            "id": "bbc_radio_five_live",
+            "key": "5live",
+            "short_title": "Radio 5 Live",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_five_live/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "5 Live Boxing with Steve Bunce",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Discussion, analysis and the latest news from big fight nights and the world of boxing.",
+            "medium": "Discussion, analysis and the latest news from big fight nights and the world of boxing, featuring special guests.",
+            "long": "Discussion, analysis and the latest news from big fight nights and the world of boxing, featuring special guests. \n\nNew episodes every Monday, get in touch with the pod via 5 Live Sport on social media and remember to share your ratings and reviews."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0g4n781.jpg",
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=p04v5n4p&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "playable_count": null
+        },
+        {
+          "type": "container_item",
+          "id": "m001nt9t",
+          "urn": "urn:bbc:radio:series:m001nt9t",
+          "tlec_urn": "urn:bbc:radio:brand:m001nt7d",
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_one/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Radio 1's Dance Weekend",
+            "secondary": "Radio 1 Dance: Ibiza",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Huge sets and more from Radio 1 Dance in Ibiza, 2023.",
+            "medium": "Huge sets and more from Radio 1 Dance in Ibiza, 2023.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0fzcv9k.jpg",
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=m001nt9t&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "playable_count": null
+        },
+        {
+          "type": "container_item",
+          "id": "p02nrsl2",
+          "urn": "urn:bbc:radio:series:p02nrsl2",
+          "tlec_urn": "urn:bbc:radio:series:p02nrsl2",
+          "network": {
+            "id": "bbc_radio_five_live",
+            "key": "5live",
+            "short_title": "Radio 5 Live",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_five_live/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Test Match Special",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Insight, interviews and analysis from the Test Match Special team.",
+            "medium": "Insight and analysis from the Test Match Special team – including interviews with some of the biggest names in the game, PLUS Alex Hartley and Kate Cross’ ‘No Balls’.",
+            "long": "Insight and analysis from the Test Match Special team – including interviews with some of the biggest names in the game, PLUS Alex Hartley and Kate Cross’ ‘No Balls’."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0g4m0v3.jpg",
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=p02nrsl2&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "playable_count": null
+        },
+        {
+          "type": "container_item",
+          "id": "p01029mq",
+          "urn": "urn:bbc:radio:brand:p01029mq",
+          "tlec_urn": "urn:bbc:radio:brand:p01029mq",
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_one/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Radio 1's Live Lounge",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Amazing performances from Radio 1's world famous Live Lounge!",
+            "medium": "Amazing performances from Radio 1's world famous Live Lounge!",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0dmtyhl.jpg",
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=p01029mq&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "playable_count": null
+        },
+        {
+          "type": "container_item",
+          "id": "m001mssm",
+          "urn": "urn:bbc:radio:brand:m001mssm",
+          "tlec_urn": "urn:bbc:radio:brand:m001mssm",
+          "network": {
+            "id": "bbc_radio_four",
+            "key": "radio4",
+            "short_title": "Radio 4",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_four/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Marianna in Conspiracyland",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "What happened to the people who fell into the world of conspiracy theories?",
+            "medium": "What happened to the people who fell down the rabbit hole into a world of conspiracy theories during the pandemic?",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0g5bb61.jpg",
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=m001mssm&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "playable_count": null
+        },
+        {
+          "type": "container_item",
+          "id": "b006qnmr",
+          "urn": "urn:bbc:radio:brand:b006qnmr",
+          "tlec_urn": "urn:bbc:radio:brand:b006qnmr",
+          "network": {
+            "id": "bbc_radio_four",
+            "key": "radio4",
+            "short_title": "Radio 4",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_four/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Desert Island Discs",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Castaway guests share the soundtrack of their lives.",
+            "medium": "Eight tracks, a book and a luxury: what would you take to a desert island? Guests share the soundtrack of their lives.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0f7zpfz.jpg",
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=b006qnmr&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "playable_count": null
+        },
+        {
+          "type": "container_item",
+          "id": "b007v097",
+          "urn": "urn:bbc:radio:brand:b007v097",
+          "tlec_urn": "urn:bbc:radio:brand:b007v097",
+          "network": {
+            "id": "bbc_radio_three",
+            "key": "radio3",
+            "short_title": "Radio 3",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_three/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "BBC Proms",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "The world's greatest classical music festival - stunning performances and collaborations.",
+            "medium": "The world's greatest classical music festival - live from the Royal Albert Hall. Stunning performances, unique collaborations and the sheer joy of music bringing people together.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0g0wxd3.jpg",
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=b007v097&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "playable_count": null
+        },
+        {
+          "type": "container_item",
+          "id": "b006qykl",
+          "urn": "urn:bbc:radio:brand:b006qykl",
+          "tlec_urn": "urn:bbc:radio:brand:b006qykl",
+          "network": {
+            "id": "bbc_radio_four",
+            "key": "radio4",
+            "short_title": "Radio 4",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_four/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "In Our Time",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Melvyn Bragg and guests discuss the ideas, people and events that have shaped our world.",
+            "medium": "Melvyn Bragg and guests discuss the ideas, people and events that have shaped our world.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0bzj9nr.jpg",
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=b006qykl&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "playable_count": null
+        }
+      ],
+      "image_url": null
+    },
+    {
+      "type": "inline_display_module",
+      "id": "music_mixes",
+      "style": null,
+      "title": "Music Mixes",
+      "description": null,
+      "state": "ok",
+      "uris": null,
+      "controls": null,
+      "total": 14,
+      "data": [
+        {
+          "type": "playable_item",
+          "id": "p0g58dp4",
+          "urn": "urn:bbc:radio:episode:m001pfvh",
+          "network": {
+            "id": "bbc_radio_two",
+            "key": "radio2",
+            "short_title": "Radio 2",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_two/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Sounds of the 90s with Fearne Cotton",
+            "secondary": "90s Sounds of Hollywood",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Grab your sweet or salty popcorn as Edith Bowman brings you a 90s Hollywood spectacular!",
+            "medium": "Edith Bowman brings you a 90s Hollywood spectacular! From Disney and Tarantino to Titanic and the filmography of Robin Williams... we're remembering and celebrating it all.",
+            "long": "Edith Bowman brings you a 90s Hollywood spectacular! Edith's paying tribute to everything that made the 90s such an incredible decade for cinema. From Disney and Tarantino to Titanic and the filmography of Robin Williams... we're remembering and celebrating it all."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0fmp09b.jpg",
+          "duration": {
+            "value": 3600,
+            "label": "60 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "m000gkf5",
+            "urn": "urn:bbc:radio:brand:m000gkf5",
+            "title": "Sounds of the 90s with Fearne Cotton",
+            "synopses": {
+              "short": "Join Fearne for a nostalgia drenched celebration of the best music and pop culture.",
+              "medium": "Join Fearne for a nostalgia drenched celebration of the best music and pop culture from the 90s.",
+              "long": "Join Fearne for a nostalgia drenched celebration of the best music and pop culture from the 90s."
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 49000000,
+                "label": "49 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 65000000,
+                "label": "65 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 160000000,
+                "label": "160 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2023-08-07T20:00:00Z",
+            "to": "2023-09-06T20:00:00Z",
+            "label": "Available for 29 days"
+          },
+          "release": {
+            "date": "2023-08-07T00:00:00Z",
+            "label": "07 Aug 2023"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=m000gkf5&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "p0g36bc8",
+          "urn": "urn:bbc:radio:episode:p0g36bg5",
+          "network": {
+            "id": "bbc_sounds_mixes",
+            "key": "sounds",
+            "short_title": "Sounds Mixes",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_sounds_mixes/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Mindful Mix",
+            "secondary": "Sweet and mellow classical sounds for those rainy summer days",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Gaze out at summer showers with reflective and soothing classical music.",
+            "medium": "Sweet and mellow classical sounds for those rainy summer days, with wistful shades of light and dark.",
+            "long": "Sweet and mellow classical sounds for those rainy summer days, with wistful shades of light and dark.\n\nFeaturing rich and warming harmonies from Massenet, John Field and Clara Schumann, plus gentle string textures from Florence Price, William Grant Still and Max Richter.\n\nYou can experience the Mindful Mix LIVE at the BBC Proms on the 9th August - featuring soothing music performances and beautiful soundscapes. For further information and tickets, search online for \"Mindful Mix Prom\".\n\nProduced by Steven Rajam\nAn Overcoat Media production for BBC Sounds"
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0dvnpmx.jpg",
+          "duration": {
+            "value": 7044,
+            "label": "117 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "p06mtsqy",
+            "urn": "urn:bbc:radio:brand:p06mtsqy",
+            "title": "Mindful Mix",
+            "synopses": {
+              "short": "Soothing classical music to help you unwind, relax and see things more clearly.",
+              "medium": "Soothing classical music to help you unwind, relax and see things more clearly.",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 95000000,
+                "label": "95 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 126000000,
+                "label": "126 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 311000000,
+                "label": "311 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2023-07-31T07:00:00Z",
+            "to": "2023-08-30T10:59:00Z",
+            "label": "Available for 22 days"
+          },
+          "release": {
+            "date": "2023-07-31T00:00:00Z",
+            "label": "31 Jul 2023"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=p06mtsqy&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m001p522",
+          "urn": "urn:bbc:radio:episode:m001p526",
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_one/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Radio 1 Anthems",
+            "secondary": "with Dean and Vicky",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Big anthems and tunes you haven't heard in ages.",
+            "medium": "Big anthems and tunes you haven't heard in ages.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0fdt1b1.jpg",
+          "duration": {
+            "value": 1800,
+            "label": "30 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "b094db4n",
+            "urn": "urn:bbc:radio:brand:b094db4n",
+            "title": "Radio 1 Anthems",
+            "synopses": {
+              "short": "Big summer anthems and tunes you haven't heard in ages.",
+              "medium": "Big summer anthems and tunes you haven't heard in ages.",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 25000000,
+                "label": "25 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 33000000,
+                "label": "33 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 81000000,
+                "label": "81 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2023-08-07T14:30:00Z",
+            "to": "2023-09-06T14:30:00Z",
+            "label": "Available for 29 days"
+          },
+          "release": {
+            "date": "2023-08-07T00:00:00Z",
+            "label": "07 Aug 2023"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=b094db4n&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m001p1d6",
+          "urn": "urn:bbc:radio:episode:m001p1d8",
+          "network": {
+            "id": "bbc_6music",
+            "key": "6music",
+            "short_title": "Radio 6 Music",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_6music/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "6 Music's Indie Forever",
+            "secondary": "Miles Kane takes over the playlist!",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Miles Kane shares his fave Liverpudlian indie music!",
+            "medium": "Miles Kane shares his fave Liverpudlian indie music!",
+            "long": "Last Shadow Puppets frontman Miles Kane shares his Something In The Water playlist. Featuring his favourite indie tunes from The Wirral and Liverpool, bands who made him pick up a guitar, huge classics, and new acts who are emerging from the banks of the Mersey. Expect music from The Coral, Cast, The Zutons, Space, The La's, Echo and the Bunnymen and Jamie Webster."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0g2tt2j.jpg",
+          "duration": {
+            "value": 3600,
+            "label": "60 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "m0012v02",
+            "urn": "urn:bbc:radio:brand:m0012v02",
+            "title": "6 Music's Indie Forever",
+            "synopses": {
+              "short": "Nothing but upbeat indie tunes you know and love with a sprinkling of future hits.",
+              "medium": "Nothing but solid gold upbeat indie bangers; a throwback to the indie tunes you love with a sprinkling of the finest future hits. New episodes of Indie Forever are available weekly",
+              "long": "Nothing but solid gold upbeat indie bangers; a throwback to the indie tunes you love with a sprinkling of the finest future hits. New episodes of Indie Forever are available weekly, subscribe for more!"
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 49000000,
+                "label": "49 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 65000000,
+                "label": "65 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 160000000,
+                "label": "160 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2023-08-04T22:00:00Z",
+            "to": "2023-09-03T22:00:00Z",
+            "label": "Available for 26 days"
+          },
+          "release": {
+            "date": "2023-08-04T00:00:00Z",
+            "label": "04 Aug 2023"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=m0012v02&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m001p1gs",
+          "urn": "urn:bbc:radio:episode:m001p1gt",
+          "network": {
+            "id": "bbc_radio_two",
+            "key": "radio2",
+            "short_title": "Radio 2",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_two/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Sophie Ellis-Bextor's Kitchen Disco",
+            "secondary": "Sophie at the Movies - The Sequel!",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Another hour of huge hits from the silver screen: Beyoncé, Madonna and loads more!",
+            "medium": "Another hour of huge hits from the silver screen: Beyoncé, Madonna, Pharrell, Bond, Disney - all your faves!",
+            "long": "Another hour of huge hits from the silver screen: Beyoncé, Madonna, Pharrell, Bond, Disney - all your faves!\n\nCheck out the Kitchen Disco episode feed in BBC Sounds for plenty more party playlists from Sophie, including her first Movies Special!"
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0g40hqy.jpg",
+          "duration": {
+            "value": 3420,
+            "label": "57 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "m000tsg9",
+            "urn": "urn:bbc:radio:brand:m000tsg9",
+            "title": "Sophie Ellis-Bextor's Kitchen Disco",
+            "synopses": {
+              "short": "Sophie Ellis-Bextor's weekly Kitchen Disco, nothing but non-stop feel-good tunes!",
+              "medium": "Sophie Ellis-Bextor's weekly Kitchen Disco, nothing but non-stop feel-good tunes!",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 47000000,
+                "label": "47 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 62000000,
+                "label": "62 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 152000000,
+                "label": "152 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2023-08-05T04:00:00Z",
+            "to": "2023-09-04T04:00:00Z",
+            "label": "Available for 26 days"
+          },
+          "release": {
+            "date": "2023-08-05T00:00:00Z",
+            "label": "05 Aug 2023"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=m000tsg9&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m001p4wd",
+          "urn": "urn:bbc:radio:episode:m001p4wf",
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_one/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Radio 1 Happy",
+            "secondary": "Little Mix, Miley Cyrus and Drake",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Nothing but non-stop happy hits to put a smile on your face.",
+            "medium": null,
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0c05ksh.jpg",
+          "duration": {
+            "value": 3600,
+            "label": "60 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "p06mtsjm",
+            "urn": "urn:bbc:radio:brand:p06mtsjm",
+            "title": "Radio 1 Happy",
+            "synopses": {
+              "short": "Nothing but feel-good hits to put a smile on your face.",
+              "medium": null,
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 49000000,
+                "label": "49 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 65000000,
+                "label": "65 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 160000000,
+                "label": "160 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2023-08-05T06:00:00Z",
+            "to": "2023-09-27T06:00:00Z",
+            "label": "Available for 49 days"
+          },
+          "release": {
+            "date": "2023-08-05T00:00:00Z",
+            "label": "05 Aug 2023"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=p06mtsjm&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m001dg0p",
+          "urn": "urn:bbc:radio:episode:m001dg0r",
+          "network": {
+            "id": "bbc_1xtra",
+            "key": "1xtra",
+            "short_title": "Radio 1Xtra",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_1xtra/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "1Xtra Salutes...",
+            "secondary": "Eve",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "1Xtra celebrates the one and only Eve!",
+            "medium": "1Xtra celebrates the one and only Eve! Featuring an hour of her greatest tunes and her best moments at the BBC.",
+            "long": "1Xtra celebrates the one and only Eve! Featuring an hour of her greatest tunes and her best moments at the BBC.\n\nWho's that girl? Eve's that girl! A trailblazer that many of those around today will see as a huge influence Eve has a body of work to die for. Three top 10 billboard albums, collaborations with Gwen Stefani, Jill Scott and Alicia Key, plus a back catalogue of films and TV just as impressive has her music, Eve is one of the best to do it!"
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0flpzrc.jpg",
+          "duration": {
+            "value": 60,
+            "label": "1 min"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "m0010tst",
+            "urn": "urn:bbc:radio:brand:m0010tst",
+            "title": "1Xtra Salutes...",
+            "synopses": {
+              "short": "A shout-out to some of the biggest names in hip-hop, R&B, reggae, dancehall and Afrobeats.",
+              "medium": "A shout-out to some of the biggest names in hip-hop, R&B, reggae, dancehall and Afrobeats, captured in epic music mixes.",
+              "long": "A shout-out to some of the biggest names in hip-hop, R&B, reggae, dancehall and Afrobeats, captured in epic music mixes.\n\nFeaturing only the best tracks with archived commentary from artists including Wizkid, Stormzy and Beyonce."
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 2000000,
+                "label": "2 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 3000000,
+                "label": "3 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 4000000,
+                "label": "4 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2023-08-08T04:00:00Z",
+            "to": "2023-09-07T04:00:00Z",
+            "label": "Available for 29 days"
+          },
+          "release": {
+            "date": "2022-11-05T00:00:00Z",
+            "label": "05 Nov 2022"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=m0010tst&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "p0g43wt5",
+          "urn": "urn:bbc:radio:episode:p0g43wvz",
+          "network": {
+            "id": "bbc_sounds_mixes",
+            "key": "sounds",
+            "short_title": "Sounds Mixes",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_sounds_mixes/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "The Sleeping Forecast",
+            "secondary": "Fall asleep serenaded by strings",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Peacefully drift off with serene strings from BBC Introducing and the Shipping Forecast.",
+            "medium": "Peacefully drift off with serene strings from BBC Introducing and the Shipping Forecast.",
+            "long": "Peacefully drift off with serene strings from BBC Introducing and the Shipping Forecast.\n\nProduced by Gabriel Francis\nA Reduced Listening production for BBC Sounds"
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0g1l1t7.jpg",
+          "duration": {
+            "value": 3600,
+            "label": "60 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "p0cjyk2w",
+            "urn": "urn:bbc:radio:brand:p0cjyk2w",
+            "title": "The Sleeping Forecast",
+            "synopses": {
+              "short": "A unique journey to dreamland, mixing instrumental music and Radio 4's Shipping Forecast.",
+              "medium": "A unique journey to dreamland, mixing instrumental music and Radio 4's Shipping Forecast.",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 49000000,
+                "label": "49 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 65000000,
+                "label": "65 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 160000000,
+                "label": "160 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2023-08-02T07:00:00Z",
+            "to": null,
+            "label": "Available for over a year"
+          },
+          "release": {
+            "date": "2023-08-01T00:00:00Z",
+            "label": "01 Aug 2023"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=p0cjyk2w&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m001nyzv",
+          "urn": "urn:bbc:radio:episode:m001nyzx",
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_one/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Radio 1's Best New Pop",
+            "secondary": "with Yinka Bokinni",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Radio 1's weekly guide to the freshest and finest pop.",
+            "medium": null,
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0ck516q.jpg",
+          "duration": {
+            "value": 1440,
+            "label": "24 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "b07zc3js",
+            "urn": "urn:bbc:radio:brand:b07zc3js",
+            "title": "Radio 1's Best New Pop",
+            "synopses": {
+              "short": "Radio 1's weekly guide to the freshest and finest pop.",
+              "medium": "Radio 1's weekly guide to the freshest and finest pop.",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 21000000,
+                "label": "21 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 27000000,
+                "label": "27 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 65000000,
+                "label": "65 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2023-08-04T05:57:00Z",
+            "to": "2023-09-03T05:57:00Z",
+            "label": "Available for 25 days"
+          },
+          "release": {
+            "date": "2023-08-04T00:00:00Z",
+            "label": "04 Aug 2023"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=b07zc3js&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "p0g58y3w",
+          "urn": "urn:bbc:radio:episode:p0g58y64",
+          "network": {
+            "id": "bbc_sounds_mixes",
+            "key": "sounds",
+            "short_title": "Sounds Mixes",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_sounds_mixes/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Pace Setter",
+            "secondary": "Feel-good throwback tunes to energise you on your workout!",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "The biggest 00s hits that’ll keep you moving all the way through to the finish line.",
+            "medium": "2 hours of the biggest 00s hits that’ll keep you moving all the way through to the finish line. Music from Justin Timberlake, Missy Elliott, The Pussycat Dolls and more.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0fh4y0k.jpg",
+          "duration": {
+            "value": 7200,
+            "label": "120 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "p06n9m6v",
+            "urn": "urn:bbc:radio:brand:p06n9m6v",
+            "title": "Pace Setter",
+            "synopses": {
+              "short": "Hours of massive pop, dance, rock or rap hits to soundtrack your daily workout.",
+              "medium": null,
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 97000000,
+                "label": "97 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 128000000,
+                "label": "128 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 318000000,
+                "label": "318 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2023-08-08T07:05:00Z",
+            "to": "2023-09-07T09:59:00Z",
+            "label": "Available for 29 days"
+          },
+          "release": {
+            "date": "2023-08-07T00:00:00Z",
+            "label": "07 Aug 2023"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=p06n9m6v&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m001p1dl",
+          "urn": "urn:bbc:radio:episode:m001p1dn",
+          "network": {
+            "id": "bbc_6music",
+            "key": "6music",
+            "short_title": "Radio 6 Music",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_6music/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Focus Beats",
+            "secondary": "2000s hip hop instrumentals to help you focus",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Throw it back to the 00s as we look back at 50 years since the birth of hip hop.",
+            "medium": "Throw it back to the 00s as we look back at 50 years since the birth of hip hop. Expect tracks from Erykah Badu, Outkast, MF Doom, Destiny's Child and more.",
+            "long": "Throw it back to the 00s as we look back at 50 years since the birth of hip hop. Expect tracks from Erykah Badu, Outkast, MF Doom, Destiny's Child and more.\n\nWith new mixes landing every week, you will never be short of focus time soundtracks. Whether you’re working, studying, or concentrating on a hobby, rest assured you can block out distraction with this mix of beautifully curated beats."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0g4wx01.jpg",
+          "duration": {
+            "value": 7200,
+            "label": "120 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "p06lkldv",
+            "urn": "urn:bbc:radio:brand:p06lkldv",
+            "title": "Focus Beats",
+            "synopses": {
+              "short": "Handpicked beats and instrumentals to help block out distraction.",
+              "medium": "Handpicked beats and instrumentals to help block out distraction.",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 97000000,
+                "label": "97 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 128000000,
+                "label": "128 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 318000000,
+                "label": "318 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2023-08-05T03:00:00Z",
+            "to": "2023-09-24T05:00:00Z",
+            "label": "Available for 46 days"
+          },
+          "release": {
+            "date": "2023-08-05T00:00:00Z",
+            "label": "05 Aug 2023"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=p06lkldv&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "p0g37w25",
+          "urn": "urn:bbc:radio:episode:p0g37w5n",
+          "network": {
+            "id": "bbc_radio_mixes",
+            "key": "bbcradiomixes",
+            "short_title": "Radio Mixes",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_mixes/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "TV Soundtracks",
+            "secondary": "The Power of Parker",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Enjoy all the tunes from this brilliant new comedy drama!",
+            "medium": "Enjoy all the tunes from this brilliant new comedy drama with classics from Spandau Ballet, The Human League and Bros!",
+            "long": "Enjoy all the tunes from this brilliant new comedy drama with classics from Spandau Ballet, The Human League, Bros and loads more!\n\nIt’s Stockport 1990 and Martin Parker, a man with the ambition of Alan Sugar and the looks of Robert Kilroy-Silk, is slowly waking up to the fact that things are changing. With a chain of electrical stores, a wife, kids and a flash car, he has the perfect life. But in reality he’s swimming in a sea of debt and lies, and it falls to the two women in his life, Kath and Diane, to plot his downfall.\n\nWatch The Power of Parker on BBC One and BBC iPlayer."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0g2rn3b.jpg",
+          "duration": {
+            "value": 4967,
+            "label": "82 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "p093c349",
+            "urn": "urn:bbc:radio:brand:p093c349",
+            "title": "TV Soundtracks",
+            "synopses": {
+              "short": "Music from all your favourite BBC shows.",
+              "medium": null,
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 67000000,
+                "label": "67 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 89000000,
+                "label": "89 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 220000000,
+                "label": "220 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2023-07-28T07:00:00Z",
+            "to": "2023-08-27T13:09:00Z",
+            "label": "Available for 19 days"
+          },
+          "release": {
+            "date": "2023-07-27T00:00:00Z",
+            "label": "27 Jul 2023"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=p0g36gsf&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m001p833",
+          "urn": "urn:bbc:radio:episode:m001p836",
+          "network": {
+            "id": "bbc_6music",
+            "key": "6music",
+            "short_title": "Radio 6 Music",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_6music/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "The Morning After Mix",
+            "secondary": "Amazing music to help you reset",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Get back on track for the day ahead, with tunes from Erykah Badu, SAULT and Nick Drake",
+            "medium": "Get back on track for the day ahead, with tunes from Erykah Badu, SAULT and Nick Drake",
+            "long": "Get back on track for the day ahead, with tunes from Erykah Badu, SAULT and Nick Drake. Hit subscribe to make sure you get freshly curated playlists every single week"
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0fdkqjq.jpg",
+          "duration": {
+            "value": 7200,
+            "label": "120 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "p071z8z5",
+            "urn": "urn:bbc:radio:brand:p071z8z5",
+            "title": "The Morning After Mix",
+            "synopses": {
+              "short": "Blissful handpicked music for the morning. Subscribe for new playlists every Sunday.",
+              "medium": "Blissful handpicked music for the morning. Subscribe for new playlists every Sunday.",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 97000000,
+                "label": "97 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 128000000,
+                "label": "128 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 318000000,
+                "label": "318 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2023-08-06T05:00:00Z",
+            "to": "2023-09-05T05:00:00Z",
+            "label": "Available for 27 days"
+          },
+          "release": {
+            "date": "2023-08-06T00:00:00Z",
+            "label": "06 Aug 2023"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": {
+              "short": "Contains adult themes.",
+              "long": "Deals with adult themes."
+            }
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=p071z8z5&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m001nz3p",
+          "urn": "urn:bbc:radio:episode:m001nz3t",
+          "network": {
+            "id": "bbc_1xtra",
+            "key": "1xtra",
+            "short_title": "Radio 1Xtra",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_1xtra/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "1Xtra's Throwback Thursday",
+            "secondary": "Summer Mixtape",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "The ultimate mixtape of summer bangers of throwback tracks from across Black music!",
+            "medium": "1Xtra brings you the ultimate mixtape of summer bangers of throwback tracks and classics from across Black music!",
+            "long": "1Xtra brings you the ultimate mixtape of summer bangers of throwback tracks and classics from across Black music!  Featuring music from Ice Cube, Janet Jackson, Cameo & Missy Elliot."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0fcd3sh.jpg",
+          "duration": {
+            "value": 3600,
+            "label": "60 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "p06mv2p1",
+            "urn": "urn:bbc:radio:brand:p06mv2p1",
+            "title": "1Xtra's Throwback Thursday",
+            "synopses": {
+              "short": "The ultimate mixtape of throwback tracks and classics from across Black music!",
+              "medium": "1Xtra brings you the ultimate mixtape of throwback tracks and classics from across Black music!",
+              "long": "1Xtra brings you the ultimate mixtape of throwback tracks and classics from across Black music! Press play for an hour of nostalgia with the biggest tunes from hip hop, R&B, garage, dancehall and more from recent memory."
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 49000000,
+                "label": "49 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 65000000,
+                "label": "65 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 160000000,
+                "label": "160 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2023-08-03T01:00:00Z",
+            "to": "2023-09-30T23:00:00Z",
+            "label": "Available for 53 days"
+          },
+          "release": {
+            "date": "2023-08-03T00:00:00Z",
+            "label": "03 Aug 2023"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=p06mv2p1&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        }
+      ],
+      "image_url": null
+    },
+    {
+      "type": "inline_display_module",
+      "id": "editorial_collection",
+      "style": null,
+      "title": "Moments In Music",
+      "description": null,
+      "state": "ok",
+      "uris": {
+        "pagination": {
+          "uri": "/v2/collections/p07fz59r/members/playable?experience=domestic&offset={offset}&limit={limit}",
+          "offset": 0,
+          "limit": 8,
+          "total": 8
+        },
+        "polling": null
+      },
+      "controls": null,
+      "total": 8,
+      "data": [
+        {
+          "type": "playable_item",
+          "id": "p0g3418b",
+          "urn": "urn:bbc:radio:episode:b01kv7c7",
+          "network": {
+            "id": "bbc_6music",
+            "key": "6music",
+            "short_title": "Radio 6 Music",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_6music/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "The First Time With...",
+            "secondary": "Sinéad O'Connor - a tribute",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Another chance to hear Sinéad O'Connor discussing her musical milestones in 2012.",
+            "medium": "Another chance to hear Sinéad O'Connor discussing the musical milestones of her life. First broadcast in 2012.",
+            "long": "In memory of Sinead O’Connor, who has sadly passed away. Another chance to hear Sinéad O'Connor discussing her key musical moments with Matt Everitt. \n\nShe also talks about her issues with mental health, how, when she tore up the photo of the pope on US television, she was wearing the dress Sade wore at Live Aid, and living with success after Nothing Compares 2 U became a hit. First broadcast in 2012."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0g37xrf.jpg",
+          "duration": {
+            "value": 3600,
+            "label": "60 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "b00t3nsw",
+            "urn": "urn:bbc:radio:brand:b00t3nsw",
+            "title": "The First Time With...",
+            "synopses": {
+              "short": "Interviews with major artists revealing the moments and songs that shaped their careers.",
+              "medium": "6 Music's Matt Everitt presents in-depth, exclusive and revealing interviews with major artists revealing the pivotal moments and songs that shaped their lives and their careers.",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 49000000,
+                "label": "49 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 65000000,
+                "label": "65 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 160000000,
+                "label": "160 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2023-07-26T22:55:00Z",
+            "to": "2023-08-25T22:55:00Z",
+            "label": "Available for 17 days"
+          },
+          "release": {
+            "date": "2012-07-15T00:00:00Z",
+            "label": "15 Jul 2012"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=b00t3nsw&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "p0g07g38",
+          "urn": "urn:bbc:radio:episode:m001p2pg",
+          "network": {
+            "id": "bbc_6music",
+            "key": "6music",
+            "short_title": "Radio 6 Music",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_6music/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "The Huey Show presents The Hip Hop Mixtape",
+            "secondary": "The MC Tape",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "This episode is dedicated to the MC and features a mix from BobaFatt.",
+            "medium": "This episode is dedicated to the MC and features a mix from BobaFatt.",
+            "long": "Huey returns with the Hip Hop Mixtape Season 2. This time out Huey is celebrating the 50th anniversary of the birth of the genre with 6 tapes, each dedicated to an official, or unofficial, pillar of Hip Hop. You’ll hear joints from the past 50 years, put together with love, and featuring mixes from BobaFatt, DJ Prime Cuts, DJ Format, Sarah Love, Chris Read, Khan Fu and Battlestar Mancunia. \n\nEach tape is cut together with liners from the likes of KRS-One, Paradise Gray, Mr Freeze, Goldie, B Girl Ayumi, Pete Rock, Speech (Arrested Development), DJ Nu-Mark, Havoc (Mobb Deep), Ice-T, Navy Blue, Apollo Brown, and more.\n\nThis episode is dedicated to the MC."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0djlgkp.jpg",
+          "duration": {
+            "value": 3600,
+            "label": "60 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "m001fb3z",
+            "urn": "urn:bbc:radio:brand:m001fb3z",
+            "title": "The Huey Show presents The Hip Hop Mixtape",
+            "synopses": {
+              "short": "The latest underground Hip Hop, rap classics from the last 40 years, and rarely heard jams",
+              "medium": "The latest underground Hip Hop, rap classics from the last 40 years, and rarely heard jams from the genre's finest.",
+              "long": "The latest underground Hip Hop, rap classics from the last 40 years, and rarely heard jams from the genre's finest."
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 49000000,
+                "label": "49 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 65000000,
+                "label": "65 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 160000000,
+                "label": "160 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2023-07-15T06:00:00Z",
+            "to": "2023-08-14T06:00:00Z",
+            "label": "Available for 5 days"
+          },
+          "release": {
+            "date": "2023-07-27T00:00:00Z",
+            "label": "27 Jul 2023"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=m001fb3z&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m001nwbp",
+          "urn": "urn:bbc:radio:episode:m001nwbr",
+          "network": {
+            "id": "bbc_radio_three",
+            "key": "radio3",
+            "short_title": "Radio 3",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_three/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "BBC Proms",
+            "secondary": "2023",
+            "tertiary": "Prom 15: Late Night: Moon and Stars"
+          },
+          "synopses": {
+            "short": "Live at the BBC Proms: Anna Lapwood performs on the historic Royal Albert Hall organ",
+            "medium": "Live at the BBC Proms: music by Kristina Arakelyan, Claude Debussy & Hans Zimmer performed by celebrated organist Anna Lapwood",
+            "long": "Live at the BBC Proms: music by Kristina Arakelyan, Claude Debussy & Hans Zimmer performed by celebrated organist Anna Lapwood.\n\nPresented by Andrew McGregor, live from the Royal Albert Hall, London. \n\nKristina Arakelyan: Star Fantasy\nGhislaine Reece-Trapp: In Paradisum\nOlivia Belli: Limina Luminis (BBC commission: world premiere)\nHans Zimmer trans. Anna Lapwood: Interstellar Suite, Part 1 — Stay\nFlorence Price: Retrospection (An Elf on a Moonbeam)\nPhilip Glass: Mad Rush\nHans Zimmer trans. Anna Lapwood: Interstellar Suite, Part 2 — Cornfield Chase\nDebussy arr. Guilmant: Andantino doucement expressif (3rd movement of String Quartet in G minor)\nDebussy arr. Anna Lapwood: Clair de Lune (from Suite bergamasque) \nHans Zimmer trans. Anna Lapwood: Interstellar Suite, Part 3 — No Time for Caution\n\nAnna Lapwood, organ\n\nA chance to hear the 9,999 pipes of the Royal Albert Hall’s organ put through their paces by organist and TikTok star Anna Lapwood in her solo Proms debut. Stars shine and moonlight gleams in a late-night programme that gazes on the heavens through the eyes of Philip Glass, Claude Debussy, Kristina Arakelyan and Ghislaine Reece-Trapp. We’ll travel on out into the universe with Anna’s own organ version of music by film composer Hans Zimmer, all in cinematic close-up."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0g2yx5d.jpg",
+          "duration": {
+            "value": 6240,
+            "label": "104 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "b007v097",
+            "urn": "urn:bbc:radio:brand:b007v097",
+            "title": "BBC Proms",
+            "synopses": {
+              "short": "The world's greatest classical music festival - stunning performances and collaborations.",
+              "medium": "The world's greatest classical music festival - live from the Royal Albert Hall. Stunning performances, unique collaborations and the sheer joy of music bringing people together.",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 84000000,
+                "label": "84 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 111000000,
+                "label": "111 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 276000000,
+                "label": "276 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2023-07-19T15:47:26Z",
+            "to": "2023-10-09T22:59:00Z",
+            "label": "Available for 62 days"
+          },
+          "release": {
+            "date": "2023-07-25T00:00:00Z",
+            "label": "25 Jul 2023"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=m001nh6k&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m001p1d4",
+          "urn": "urn:bbc:radio:episode:m001p1d7",
+          "network": {
+            "id": "bbc_radio_two",
+            "key": "radio2",
+            "short_title": "Radio 2",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_two/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "The Folk Show with Mark Radcliffe",
+            "secondary": "Cambridge Folk Festival 2023",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Mark shares live highlights from last weekend's Cambridge Folk Festival.",
+            "medium": "Mark shares live highlights from last weekend's Cambridge Folk Festival.",
+            "long": "The best folk and acoustic music from Britain and beyond.\n\nThis week, Mark shares a selection of live highlights from last weekend's Cambridge Folk Festival - one of Europe's outstanding celebrations of roots music.\n\nArtists on this year's bill include Eliza Carthy and the Restitution, Angeline Morrison and the Sorrow Songs Band and Rufus Wainwright.\n\nFrom Wednesday 2 August, a dedicated two-hour programme of highlights will also be available on the BBC Sounds app."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0g48z6j.jpg",
+          "duration": {
+            "value": 3420,
+            "label": "57 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "b01phglj",
+            "urn": "urn:bbc:radio:brand:b01phglj",
+            "title": "The Folk Show with Mark Radcliffe",
+            "synopses": {
+              "short": "Mark Radcliffe explores the wide range of folk and acoustic music from around the world.",
+              "medium": "Mark Radcliffe explores the wide range of traditional and contemporary folk and acoustic music from around the UK and the world, with regular interviews and live sessions.",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 47000000,
+                "label": "47 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 62000000,
+                "label": "62 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 152000000,
+                "label": "152 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2023-08-02T21:00:00Z",
+            "to": "2023-09-01T21:00:00Z",
+            "label": "Available for 24 days"
+          },
+          "release": {
+            "date": "2023-08-02T00:00:00Z",
+            "label": "02 Aug 2023"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=b01phglj&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m001nmm6",
+          "urn": "urn:bbc:radio:episode:m001nmm7",
+          "network": {
+            "id": "bbc_radio_two",
+            "key": "radio2",
+            "short_title": "Radio 2",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_two/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Sounds of the 90s with Fearne Cotton",
+            "secondary": "90s Women's World Cup Mixtape",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Football classics, and girl power anthems! Featuring Gala, Spice Girls and Fat Les.",
+            "medium": "Fearne's got all the football classics and girl power anthems to pump you up for the tournament! Featuring Gala, Spice Girls and Fat Les.",
+            "long": "Fearne's got all the football classics and girl power anthems to pump you up for the tournament! Featuring Gala, Spice Girls and Fat Les."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0g0z8qx.jpg",
+          "duration": {
+            "value": 3600,
+            "label": "60 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "m000gkf5",
+            "urn": "urn:bbc:radio:brand:m000gkf5",
+            "title": "Sounds of the 90s with Fearne Cotton",
+            "synopses": {
+              "short": "Join Fearne for a nostalgia drenched celebration of the best music and pop culture.",
+              "medium": "Join Fearne for a nostalgia drenched celebration of the best music and pop culture from the 90s.",
+              "long": "Join Fearne for a nostalgia drenched celebration of the best music and pop culture from the 90s."
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 49000000,
+                "label": "49 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 65000000,
+                "label": "65 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 160000000,
+                "label": "160 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2023-07-15T23:00:00Z",
+            "to": "2023-08-14T23:00:00Z",
+            "label": "Available for 6 days"
+          },
+          "release": {
+            "date": "2023-07-15T00:00:00Z",
+            "label": "15 Jul 2023"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=m000gkf5&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m001p2m0",
+          "urn": "urn:bbc:radio:episode:m001p2m1",
+          "network": {
+            "id": "bbc_6music",
+            "key": "6music",
+            "short_title": "Radio 6 Music",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_6music/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "6 Music's Rave Forever",
+            "secondary": "Lily Allen 00s Mix",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Lily Allen spins 30 minutes of her favourite 00s dance records.",
+            "medium": "Lily Allen spins 30 minutes of her favourite 00s dance records.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0d820zg.jpg",
+          "duration": {
+            "value": 1620,
+            "label": "27 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "m001dkv1",
+            "urn": "urn:bbc:radio:brand:m001dkv1",
+            "title": "6 Music's Rave Forever",
+            "synopses": {
+              "short": "A wall-to-wall celebration of dance music from across the decades.",
+              "medium": "Nothing but rave bangers you know and love and a sprinkling of the finest new club sounds. A wall-to-wall celebration of dance music from across the decades.",
+              "long": "Nothing but rave bangers you know and love and a sprinkling of the finest new club sounds. A wall-to-wall celebration of dance music from across the decades. New episodes of Rave Forever are available weekly, subscribe for more!"
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 23000000,
+                "label": "23 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 30000000,
+                "label": "30 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 73000000,
+                "label": "73 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2023-08-04T18:00:00Z",
+            "to": "2023-09-03T18:00:00Z",
+            "label": "Available for 26 days"
+          },
+          "release": {
+            "date": "2023-08-04T00:00:00Z",
+            "label": "04 Aug 2023"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=m001dkv1&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m001ntyr",
+          "urn": "urn:bbc:radio:episode:m001ntys",
+          "network": {
+            "id": "bbc_radio_two",
+            "key": "radio2",
+            "short_title": "Radio 2",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_two/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "Michelle Visage",
+            "secondary": "Michelle Visage's Handbag Hits",
+            "tertiary": "Michelle's Mood is...LADIES OF HIP-HOP! Expect Betty Boo, Salt-n-Pepa, Eve and more"
+          },
+          "synopses": {
+            "short": "Michelle's Mood is...LADIES OF HIP-HOP! Expect Betty Boo, Salt-n-Pepa, Eve and more",
+            "medium": "Michelle's Mood is...LADIES OF HIP-HOP! Expect Betty Boo, Salt-n-Pepa, Eve and more. Non-stop party classics handpicked my Michelle guaranteed to make your Friday fabulous",
+            "long": "Michelle's Mood is...LADIES OF HIP-HOP! Expect Betty Boo, Salt-n-Pepa, Eve and more. Non-stop party classics handpicked my Michelle guaranteed to make your Friday fabulous. What will the final song be? The Lip Sync Anthem? Michelle will reveal \"that thing\", so tune in. Remember: wherever you lay your handbag, that is your dancefloor!"
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0g3bdzm.jpg",
+          "duration": {
+            "value": 1800,
+            "label": "30 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "m001955m",
+            "urn": "urn:bbc:radio:brand:m001955m",
+            "title": "Michelle Visage",
+            "synopses": {
+              "short": "A handpicked playlist of Michelle's favourite disco, dance, pop and R'n'B bangers!",
+              "medium": "Michelle is bringing the party to you with a handpicked playlist of her favourite disco, dance, pop and R'n'B bangers.",
+              "long": "There's a new party across the UK and everyone is invited! There's no queue to get in, no dress code, no need to even leave your front door: wherever you are and whatever you are doing, Michelle is bringing the party to you with a handpicked playlist of her favourite disco, dance, pop and R'n'B bangers. Lip-synch into your hairbrush and apply glitter, your Friday night is all set to be FAB-U-LOUS!"
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 25000000,
+                "label": "25 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 33000000,
+                "label": "33 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 81000000,
+                "label": "81 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2023-07-28T20:00:00Z",
+            "to": "2023-08-27T20:00:00Z",
+            "label": "Available for 19 days"
+          },
+          "release": {
+            "date": "2023-07-28T00:00:00Z",
+            "label": "28 Jul 2023"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=m001hqls&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m001nw84",
+          "urn": "urn:bbc:radio:episode:m001nw88",
+          "network": {
+            "id": "bbc_radio_three",
+            "key": "radio3",
+            "short_title": "Radio 3",
+            "logo_url": "https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_three/{type}_{size}.{format}",
+            "network_type": "master_brand"
+          },
+          "titles": {
+            "primary": "BBC Proms",
+            "secondary": "2023",
+            "tertiary": "Proms at Sage Gateshead: Self Esteem and the Royal Northern Sinfonia"
+          },
+          "synopses": {
+            "short": "An exciting collaboration between Self Esteem and Royal Northern Sinfonia.",
+            "medium": "An exciting collaboration between Self Esteem and Royal Northern Sinfonia. Recorded at the weekend-long Proms festival at Sage Gateshead.",
+            "long": "An exciting collaboration between Self Esteem, Royal Northern Sinfonia and conductor Robert Ames, featuring new arrangements of songs from Self Esteem's hit albums \"Prioritise Pleasure\" and \"Compliments Please\".  \n\n* THIS PROGRAMME CONTAINS SOME STRONG LANGUAGE *\n\nRecorded at the weekend-long Proms festival at Sage Gateshead.\n\nPresented by Elizabeth Alker.\n\nSong list:\n\nI'm Fine\nFavourite Problem\nIn Time\nPrioritise Pleasure\nJust Kids\nThe 345\nStill Reigning\nWizardry\nYou Forever\nJohn Elton\nThe Best\nPraying for Time\nI do this all the time"
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0g2d1t6.jpg",
+          "duration": {
+            "value": 8040,
+            "label": "134 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "b007v097",
+            "urn": "urn:bbc:radio:brand:b007v097",
+            "title": "BBC Proms",
+            "synopses": {
+              "short": "The world's greatest classical music festival - stunning performances and collaborations.",
+              "medium": "The world's greatest classical music festival - live from the Royal Albert Hall. Stunning performances, unique collaborations and the sheer joy of music bringing people together.",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 108000000,
+                "label": "108 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 143000000,
+                "label": "143 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 355000000,
+                "label": "355 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2023-07-19T15:47:26Z",
+            "to": "2023-10-09T22:59:00Z",
+            "label": "Available for 62 days"
+          },
+          "release": {
+            "date": "2023-07-23T00:00:00Z",
+            "label": "23 Jul 2023"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": {
+              "short": "Contains some strong language.",
+              "long": "Contains some strong language."
+            }
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=m001nh6k&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null,
+          "recommendation": null
+        }
+      ],
+      "image_url": null
+    },
+    {
+      "type": "inline_display_module",
+      "id": "categories",
+      "style": null,
+      "title": "Categories",
+      "description": null,
+      "state": "ok",
+      "uris": null,
+      "controls": null,
+      "total": 12,
+      "data": [
+        {
+          "type": "container_item",
+          "id": "comedy",
+          "urn": "urn:bbc:radio:category:comedy",
+          "tlec_urn": null,
+          "network": null,
+          "titles": {
+            "primary": "Comedy",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p07b7c0b.jpg",
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?category=comedy&sort=-release_date&experience=domestic"
+            },
+            {
+              "type": "popular",
+              "id": null,
+              "label": "Popular",
+              "uri": "/v2/programmes/playable?category=comedy&sort=popular&experience=domestic"
+            }
+          ],
+          "playable_count": null
+        },
+        {
+          "type": "container_item",
+          "id": "drama",
+          "urn": "urn:bbc:radio:category:drama",
+          "tlec_urn": null,
+          "network": null,
+          "titles": {
+            "primary": "Drama",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p07b7cd0.jpg",
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?category=drama&sort=-release_date&experience=domestic"
+            },
+            {
+              "type": "popular",
+              "id": null,
+              "label": "Popular",
+              "uri": "/v2/programmes/playable?category=drama&sort=popular&experience=domestic"
+            }
+          ],
+          "playable_count": null
+        },
+        {
+          "type": "container_item",
+          "id": "documentaries",
+          "urn": "urn:bbc:radio:category:documentaries",
+          "tlec_urn": null,
+          "network": null,
+          "titles": {
+            "primary": "Documentaries",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p07b7c5x.jpg",
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?category=documentaries&sort=-release_date&experience=domestic"
+            },
+            {
+              "type": "popular",
+              "id": null,
+              "label": "Popular",
+              "uri": "/v2/programmes/playable?category=documentaries&sort=popular&experience=domestic"
+            }
+          ],
+          "playable_count": null
+        },
+        {
+          "type": "container_item",
+          "id": "sport",
+          "urn": "urn:bbc:radio:category:sport",
+          "tlec_urn": null,
+          "network": null,
+          "titles": {
+            "primary": "Sport",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p07b7dn3.jpg",
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?category=sport&sort=-release_date&experience=domestic"
+            },
+            {
+              "type": "popular",
+              "id": null,
+              "label": "Popular",
+              "uri": "/v2/programmes/playable?category=sport&sort=popular&experience=domestic"
+            }
+          ],
+          "playable_count": null
+        },
+        {
+          "type": "container_item",
+          "id": "factual-scienceandnature-scienceandtechnology",
+          "urn": "urn:bbc:radio:category:factual-scienceandnature-scienceandtechnology",
+          "tlec_urn": null,
+          "network": null,
+          "titles": {
+            "primary": "Science & Technology",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p07b7drg.jpg",
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?category=factual-scienceandnature-scienceandtechnology&sort=-release_date&experience=domestic"
+            },
+            {
+              "type": "popular",
+              "id": null,
+              "label": "Popular",
+              "uri": "/v2/programmes/playable?category=factual-scienceandnature-scienceandtechnology&sort=popular&experience=domestic"
+            }
+          ],
+          "playable_count": null
+        },
+        {
+          "type": "container_item",
+          "id": "factual-crimeandjustice-truecrime",
+          "urn": "urn:bbc:radio:category:factual-crimeandjustice-truecrime",
+          "tlec_urn": null,
+          "network": null,
+          "titles": {
+            "primary": "True Crime",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p080nvvg.jpg",
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?category=factual-crimeandjustice-truecrime&sort=-release_date&experience=domestic"
+            },
+            {
+              "type": "popular",
+              "id": null,
+              "label": "Popular",
+              "uri": "/v2/programmes/playable?category=factual-crimeandjustice-truecrime&sort=popular&experience=domestic"
+            }
+          ],
+          "playable_count": null
+        },
+        {
+          "type": "container_item",
+          "id": "podcasts",
+          "urn": "urn:bbc:radio:category:podcasts",
+          "tlec_urn": null,
+          "network": null,
+          "titles": {
+            "primary": "Podcasts",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p07b7d5n.jpg",
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?category=podcasts&sort=-release_date&experience=domestic"
+            },
+            {
+              "type": "popular",
+              "id": null,
+              "label": "Popular",
+              "uri": "/v2/programmes/playable?category=podcasts&sort=popular&experience=domestic"
+            }
+          ],
+          "playable_count": null
+        },
+        {
+          "type": "container_item",
+          "id": "music-popandchart",
+          "urn": "urn:bbc:radio:category:music-popandchart",
+          "tlec_urn": null,
+          "network": null,
+          "titles": {
+            "primary": "Pop & Chart",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p07b7bbp.jpg",
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?category=music-popandchart&sort=-release_date&experience=domestic"
+            },
+            {
+              "type": "popular",
+              "id": null,
+              "label": "Popular",
+              "uri": "/v2/programmes/playable?category=music-popandchart&sort=popular&experience=domestic"
+            }
+          ],
+          "playable_count": null
+        },
+        {
+          "type": "container_item",
+          "id": "music-danceandelectronica",
+          "urn": "urn:bbc:radio:category:music-danceandelectronica",
+          "tlec_urn": null,
+          "network": null,
+          "titles": {
+            "primary": "Dance & Electronica",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p07b7b13.jpg",
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?category=music-danceandelectronica&sort=-release_date&experience=domestic"
+            },
+            {
+              "type": "popular",
+              "id": null,
+              "label": "Popular",
+              "uri": "/v2/programmes/playable?category=music-danceandelectronica&sort=popular&experience=domestic"
+            }
+          ],
+          "playable_count": null
+        },
+        {
+          "type": "container_item",
+          "id": "music-rockandindie",
+          "urn": "urn:bbc:radio:category:music-rockandindie",
+          "tlec_urn": null,
+          "network": null,
+          "titles": {
+            "primary": "Rock & Indie",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p07b7bfk.jpg",
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?category=music-rockandindie&sort=-release_date&experience=domestic"
+            },
+            {
+              "type": "popular",
+              "id": null,
+              "label": "Popular",
+              "uri": "/v2/programmes/playable?category=music-rockandindie&sort=popular&experience=domestic"
+            }
+          ],
+          "playable_count": null
+        },
+        {
+          "type": "container_item",
+          "id": "music-hiphoprnbanddancehall",
+          "urn": "urn:bbc:radio:category:music-hiphoprnbanddancehall",
+          "tlec_urn": null,
+          "network": null,
+          "titles": {
+            "primary": "Hip Hop, RnB & Dancehall",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p07b7b68.jpg",
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?category=music-hiphoprnbanddancehall&sort=-release_date&experience=domestic"
+            },
+            {
+              "type": "popular",
+              "id": null,
+              "label": "Popular",
+              "uri": "/v2/programmes/playable?category=music-hiphoprnbanddancehall&sort=popular&experience=domestic"
+            }
+          ],
+          "playable_count": null
+        },
+        {
+          "type": "container_item",
+          "id": "music-classical",
+          "urn": "urn:bbc:radio:category:music-classical",
+          "tlec_urn": null,
+          "network": null,
+          "titles": {
+            "primary": "Classical",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p07b79yx.jpg",
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?category=music-classical&sort=-release_date&experience=domestic"
+            },
+            {
+              "type": "popular",
+              "id": null,
+              "label": "Popular",
+              "uri": "/v2/programmes/playable?category=music-classical&sort=popular&experience=domestic"
+            }
+          ],
+          "playable_count": null
+        }
+      ],
+      "image_url": null
+    }
+  ]
+}

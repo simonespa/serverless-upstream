@@ -1,0 +1,2018 @@
+{
+  "$schema": "https://rms.api.bbc.co.uk/docs/swagger.json#/definitions/ExperienceResponse",
+  "data": [
+    {
+      "type": "inline_display_module",
+      "id": "live_play_area",
+      "style": null,
+      "title": "Player",
+      "description": null,
+      "state": "ok",
+      "uris": {
+        "pagination": {
+          "uri": "/v2/my/broadcasts/poll/bbc_radio_one?experience=domestic&offset={offset}&limit={limit}",
+          "offset": 0,
+          "limit": 5,
+          "total": 25
+        },
+        "polling": {
+          "uri": "/v2/my/broadcasts/poll/bbc_radio_one?experience=domestic&offset={offset}&limit={limit}",
+          "wait_before_poll_sec": 1800
+        }
+      },
+      "controls": null,
+      "total": 25,
+      "data": [
+        {
+          "type": "broadcast_summary",
+          "id": "p08txjnm",
+          "urn": "urn:bbc:radio:episode:m000ntfz",
+          "start": "2020-10-28T10:32:00Z",
+          "end": "2020-10-28T12:45:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 7980,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.2.8/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Clara Amfo",
+            "secondary": "28/10/2020",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "The home of Radio 1's Live Lounge.",
+            "medium": "The home of Radio 1's Live Lounge.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p074608w.jpg",
+          "container": {
+            "type": "brand",
+            "id": "b039rx03",
+            "urn": "urn:bbc:radio:brand:b039rx03",
+            "title": "Clara Amfo",
+            "activities": []
+          },
+          "playable_item": null
+        },
+        {
+          "type": "broadcast_summary",
+          "id": "p08txjnn",
+          "urn": "urn:bbc:radio:episode:m000ntg1",
+          "start": "2020-10-28T12:45:00Z",
+          "end": "2020-10-28T13:00:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 900,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.2.8/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Newsbeat",
+            "secondary": "28/10/2020",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "The latest news from around the UK and around the world.",
+            "medium": "The latest news from around the UK and around the world.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p06s6rc4.jpg",
+          "container": {
+            "type": "brand",
+            "id": "b006wkry",
+            "urn": "urn:bbc:radio:brand:b006wkry",
+            "title": "Newsbeat",
+            "activities": []
+          },
+          "playable_item": null
+        },
+        {
+          "type": "broadcast_summary",
+          "id": "p08txjnp",
+          "urn": "urn:bbc:radio:episode:m000ntg3",
+          "start": "2020-10-28T13:00:00Z",
+          "end": "2020-10-28T15:32:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 9120,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.2.8/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Scott Mills",
+            "secondary": "Bambaleo",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "Hump Day calls for one thing and one thing only, Bambaleo…",
+            "medium": "Hump Day calls for one thing and one thing only, Bambaleo…",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p078qzgy.jpg",
+          "container": {
+            "type": "brand",
+            "id": "b006wkt4",
+            "urn": "urn:bbc:radio:brand:b006wkt4",
+            "title": "Scott Mills",
+            "activities": []
+          },
+          "playable_item": null
+        },
+        {
+          "type": "broadcast_summary",
+          "id": "p08txjnr",
+          "urn": "urn:bbc:radio:episode:m000ntg5",
+          "start": "2020-10-28T15:32:00Z",
+          "end": "2020-10-28T17:45:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 7980,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.2.8/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Nick Grimshaw",
+            "secondary": "Overthinkers with Arielle Free",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "Star of Radio 1's Weekend Early Breakfast Arielle Free opens up the Overthinkers Helpline.",
+            "medium": "Star of Radio 1's Weekend Early Breakfast Arielle Free opens up the Overthinkers Helpline.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p06h33jj.jpg",
+          "container": {
+            "type": "brand",
+            "id": "b01mrh21",
+            "urn": "urn:bbc:radio:brand:b01mrh21",
+            "title": "Nick Grimshaw",
+            "activities": []
+          },
+          "playable_item": null
+        },
+        {
+          "type": "broadcast_summary",
+          "id": "p08txjns",
+          "urn": "urn:bbc:radio:episode:m000ntg7",
+          "start": "2020-10-28T17:45:00Z",
+          "end": "2020-10-28T18:00:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 900,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.2.8/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Newsbeat",
+            "secondary": "28/10/2020",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "The latest news from around the UK and around the world.",
+            "medium": "The latest news from around the UK and around the world.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p06s6rc4.jpg",
+          "container": {
+            "type": "brand",
+            "id": "b006wkry",
+            "urn": "urn:bbc:radio:brand:b006wkry",
+            "title": "Newsbeat",
+            "activities": []
+          },
+          "playable_item": null
+        }
+      ]
+    },
+    {
+      "type": "inline_display_module",
+      "id": "recent_tracks",
+      "style": null,
+      "title": "Recent Tracks",
+      "description": null,
+      "state": "ok",
+      "uris": {
+        "pagination": {
+          "uri": "/v2/services/bbc_radio_one/segments/latest?experience=domestic&offset={offset}&limit={limit}",
+          "offset": 0,
+          "limit": 4,
+          "total": 4
+        },
+        "polling": {
+          "uri": "/v2/services/bbc_radio_one/segments/latest?experience=domestic&offset={offset}&limit={limit}",
+          "wait_before_poll_sec": 30
+        }
+      },
+      "controls": null,
+      "total": 4,
+      "data": [
+        {
+          "type": "segment_item",
+          "id": "p08wp49c",
+          "urn": "urn:bbc:radio:segment:music:n6bg59",
+          "segment_type": "music",
+          "titles": {
+            "primary": "Empress Of",
+            "secondary": "You've Got To Feel (feat. Amber Mark)",
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p02n5rct.jpg",
+          "offset": {
+            "start": 4213,
+            "end": 4379,
+            "label": "Now Playing",
+            "now_playing": true
+          },
+          "uris": []
+        },
+        {
+          "type": "segment_item",
+          "id": "p08wp3vj",
+          "urn": "urn:bbc:radio:segment:music:n6npfm",
+          "segment_type": "music",
+          "titles": {
+            "primary": "Fontaines D.C.",
+            "secondary": "A Lucid Dream",
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08vhdbb.jpg",
+          "offset": {
+            "start": 3960,
+            "end": 4175,
+            "label": "2 Minutes Ago",
+            "now_playing": false
+          },
+          "uris": []
+        },
+        {
+          "type": "segment_item",
+          "id": "p08wp3nd",
+          "urn": "urn:bbc:radio:segment:music:n4mb9f",
+          "segment_type": "music",
+          "titles": {
+            "primary": "Khalid & Normani",
+            "secondary": "Love Lies",
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p060m9r7.jpg",
+          "offset": {
+            "start": 3774,
+            "end": 3963,
+            "label": "5 Minutes Ago",
+            "now_playing": false
+          },
+          "uris": []
+        },
+        {
+          "type": "segment_item",
+          "id": "p08wp3cg",
+          "urn": "urn:bbc:radio:segment:music:n6962b",
+          "segment_type": "music",
+          "titles": {
+            "primary": "London Grammar",
+            "secondary": "Baby It's You",
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08qjqkz.jpg",
+          "offset": {
+            "start": 3610,
+            "end": 3776,
+            "label": "8 Minutes Ago",
+            "now_playing": false
+          },
+          "uris": []
+        }
+      ]
+    },
+    {
+      "type": "inline_display_module",
+      "id": "display_promos",
+      "style": null,
+      "title": "More from Radio 1",
+      "description": null,
+      "state": "ok",
+      "uris": null,
+      "controls": null,
+      "total": null,
+      "data": [
+        {
+          "type": "display_item",
+          "id": "p08v5q3g",
+          "urn": "urn:bbc:radio:promotion:p08v5q3g",
+          "network": null,
+          "titles": {
+            "primary": "Radio 1's Minute Of Me",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Tell us your story and you could take over the Radio 1 airwaves",
+            "medium": null,
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08v5q3f.jpg",
+          "uris": [
+            {
+              "type": "link",
+              "id": null,
+              "label": "Link",
+              "uri": "https://www.bbc.co.uk/send/u61217247"
+            }
+          ],
+          "cta_text": null,
+          "item": null
+        },
+        {
+          "type": "display_item",
+          "id": "p08vh814",
+          "urn": "urn:bbc:radio:promotion:p08vh814",
+          "network": null,
+          "titles": {
+            "primary": "1Xtra Live 2020 – Experience it online",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Featuring sets from Headie One, Shenseea + more",
+            "medium": null,
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08vh80w.jpg",
+          "uris": [
+            {
+              "type": "link",
+              "id": null,
+              "label": "Link",
+              "uri": "https://www.bbc.co.uk/1xtralive"
+            }
+          ],
+          "cta_text": null,
+          "item": null
+        },
+        {
+          "type": "display_item",
+          "id": "p08v2r2k",
+          "urn": "urn:bbc:radio:promotion:p08v2r2k",
+          "network": null,
+          "titles": {
+            "primary": "Radio 1 Dance – listen now",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "24 hours of dance, everyday",
+            "medium": null,
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08rq8hh.jpg",
+          "uris": [
+            {
+              "type": "link",
+              "id": null,
+              "label": "Link",
+              "uri": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_one_dance"
+            }
+          ],
+          "cta_text": null,
+          "item": null
+        },
+        {
+          "type": "display_item",
+          "id": "p08vsl8k",
+          "urn": "urn:bbc:radio:promotion:p08vsl8k",
+          "network": null,
+          "titles": {
+            "primary": "Greg James: My favourite Breakfast moments so far",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Greg picks his best bits so far in an Archive Takeover.",
+            "medium": null,
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08vsl83.jpg",
+          "uris": [
+            {
+              "type": "link",
+              "id": null,
+              "label": "Link",
+              "uri": "https://canvas-story.bbcrewind.co.uk/gregjames/"
+            }
+          ],
+          "cta_text": null,
+          "item": null
+        },
+        {
+          "type": "display_item",
+          "id": "p08qxr9v",
+          "urn": "urn:bbc:radio:promotion:p08qxr9v",
+          "network": null,
+          "titles": {
+            "primary": "Subscribe to the Live Lounge",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "And get all the latest performances",
+            "medium": null,
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08q5pzt.jpg",
+          "uris": [
+            {
+              "type": "link",
+              "id": null,
+              "label": "Link",
+              "uri": "https://www.bbc.co.uk/sounds/brand/p01029mq"
+            }
+          ],
+          "cta_text": null,
+          "item": null
+        },
+        {
+          "type": "display_item",
+          "id": "p084qcqw",
+          "urn": "urn:bbc:radio:promotion:p084qcqw",
+          "network": null,
+          "titles": {
+            "primary": "The Playlist",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Listen to the mix",
+            "medium": null,
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p06w6mqb.jpg",
+          "uris": [
+            {
+              "type": "link",
+              "id": null,
+              "label": "Link",
+              "uri": "https://www.bbc.co.uk/programmes/articles/3tqPdBWF9yMbTrfjWvfKV8t/radio-1-playlist"
+            }
+          ],
+          "cta_text": null,
+          "item": null
+        }
+      ]
+    },
+    {
+      "type": "inline_display_module",
+      "id": "playable_promos",
+      "style": null,
+      "title": "Highlights",
+      "description": null,
+      "state": "ok",
+      "uris": null,
+      "controls": null,
+      "total": null,
+      "data": [
+        {
+          "type": "playable_item",
+          "id": "p08w4ds8",
+          "urn": "urn:bbc:radio:episode:p08w4dnl",
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.2.8/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Radio 1's Live Lounge",
+            "secondary": "Sam Smith",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Hear Sam Smith's first Live Lounge in three years, including a Joel Corry x MNEK cover",
+            "medium": null,
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08wk5b5.jpg",
+          "duration": {
+            "value": 610,
+            "label": "10 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "p01029mq",
+            "urn": "urn:bbc:radio:brand:p01029mq",
+            "title": "Radio 1's Live Lounge",
+            "synopses": {
+              "short": "Exclusive and new performances from Radio 1's Live Lounge, featuring Sam Smith & many more",
+              "medium": "Exclusive and new performances from Radio 1's Live Lounge, featuring Sam Smith & many more.",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": null,
+          "availability": {
+            "from": "2020-10-27T13:10:21Z",
+            "to": "2020-11-26T12:00:00Z",
+            "label": "Available for 29 days"
+          },
+          "release": {
+            "date": "2020-10-27T00:00:00Z",
+            "label": "27 Oct 2020"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=p01029mq&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m000nn7f",
+          "urn": "urn:bbc:radio:episode:m000nn7g",
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.2.8/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Europe's Biggest Dance Show",
+            "secondary": "Annie Mac from London!",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Europe's Biggest Dance Show is back as Radio 1 joins forces with stations around Europe!",
+            "medium": "Annie Mac kicks off Europe's Biggest Dance Show in style with an Eric Prydz Hottest Record and a mix from our own Danny Howard!",
+            "long": "Annie Mac kicks off Europe's Biggest Dance Show in style with an Eric Prydz Hottest Record and a mix from our own Danny Howard!"
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08w0m7k.jpg",
+          "duration": {
+            "value": 3600,
+            "label": "60 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "m00094z3",
+            "urn": "urn:bbc:radio:brand:m00094z3",
+            "title": "Europe's Biggest Dance Show",
+            "synopses": {
+              "short": "Radio 1 joins forces with stations across Europe for one massive Stay Home dance party.",
+              "medium": "Radio 1 joins forces with stations across Europe for one massive Stay Home dance party.",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 49000000,
+                "label": "49 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 65000000,
+                "label": "65 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 160000000,
+                "label": "160 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2020-10-23T18:03:06Z",
+            "to": "2020-11-22T18:00:00Z",
+            "label": "Available for 25 days"
+          },
+          "release": {
+            "date": "2020-10-23T00:00:00Z",
+            "label": "23 Oct 2020"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=m00094z3&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m000ltj1",
+          "urn": "urn:bbc:radio:episode:m000ltj2",
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.2.8/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Pete Tong",
+            "secondary": "Paul Woolford",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Step into Club Paradise with Paul Woolford...",
+            "medium": "The man behind one of the songs of the summer, Paul Woolford, takes us to Club Paradise. Plus two mixes from Pete and an Eclectic Selection.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08tpttn.jpg",
+          "duration": {
+            "value": 7200,
+            "label": "120 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "b006ww0v",
+            "urn": "urn:bbc:radio:brand:b006ww0v",
+            "title": "Pete Tong",
+            "synopses": {
+              "short": "Welcome to global dance HQ.",
+              "medium": "Welcome to global dance HQ.",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 97000000,
+                "label": "97 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 128000000,
+                "label": "128 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 318000000,
+                "label": "318 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2020-10-28T02:02:52Z",
+            "to": "2020-11-27T03:00:00Z",
+            "label": "Available for 29 days"
+          },
+          "release": {
+            "date": "2020-08-21T00:00:00Z",
+            "label": "21 Aug 2020"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=b006ww0v&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m000p2yq",
+          "urn": "urn:bbc:radio:episode:m000p2yr",
+          "network": {
+            "id": "bbc_sounds_podcasts",
+            "key": "podcasts",
+            "short_title": "Sounds",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.2.8/networks/bbc_sounds_podcasts/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "The YUNGBLUD Podcast",
+            "secondary": "Ashley",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Yungblud and Ashley chat about their fluid and evolving sexualities.",
+            "medium": null,
+            "long": "At age 14, Ashley realised she was lesbian, telling her friends and family at the time. But as she’s grown older, her sexuality has evolved, and at 21 she began being attracted to men as well. Today she doesn’t identify with any label.\n\nYungblud and Ashley chat about their fluid and evolving sexualities and fighting against the boxes that society tries to put them in."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08svpcd.jpg",
+          "duration": {
+            "value": 1020,
+            "label": "17 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "p08stzr6",
+            "urn": "urn:bbc:radio:brand:p08stzr6",
+            "title": "The YUNGBLUD Podcast",
+            "synopses": {
+              "short": "Yungblud talks to friends and fans about the big stuff going on in their lives.",
+              "medium": "Singer, songwriter and all-round musician Yungblud talks to friends and fans about the big stuff going on in their lives. Expect lots of fun, chaos and mischief.",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 15000000,
+                "label": "15 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 20000000,
+                "label": "20 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 46000000,
+                "label": "46 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2020-10-28T09:45:59Z",
+            "to": "2020-12-03T02:00:00Z",
+            "label": "Available for 35 days"
+          },
+          "release": {
+            "date": "2020-10-22T00:00:00Z",
+            "label": "22 Oct 2020"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": {
+              "short": "Contains some strong language and some sexual content.",
+              "long": "Contains some strong language and some scenes of a sexual nature."
+            }
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=p08stzr6&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m000nytn",
+          "urn": "urn:bbc:radio:episode:m000nytp",
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.2.8/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Radio 1's Dance Anthems",
+            "secondary": "Classic Dance Anthems with Charlie Hedges",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Non-stop Classic Dance Anthems with Charlie!",
+            "medium": "Non-stop Classic Dance Anthems with Charlie!",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08tptnd.jpg",
+          "duration": {
+            "value": 3600,
+            "label": "60 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "b01dmw9x",
+            "urn": "urn:bbc:radio:brand:b01dmw9x",
+            "title": "Radio 1's Dance Anthems",
+            "synopses": {
+              "short": "The biggest dance anthems on the planet!",
+              "medium": "The biggest dance anthems on the planet!",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 49000000,
+                "label": "49 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 65000000,
+                "label": "65 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 160000000,
+                "label": "160 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2020-10-24T19:11:04Z",
+            "to": "2020-11-24T13:00:00Z",
+            "label": "Available for 27 days"
+          },
+          "release": {
+            "date": "2020-10-24T00:00:00Z",
+            "label": "24 Oct 2020"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=b01dmw9x&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m000nl6c",
+          "urn": "urn:bbc:radio:episode:m000nl6f",
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.2.8/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Radio 1's Power Down Playlist with Annie Mac",
+            "secondary": "Lana Del Rey + Mustafa + Tourist",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Blissed-out warm sounds to relax to.",
+            "medium": "Blissed-out warm sounds to relax to.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p07f3jn8.jpg",
+          "duration": {
+            "value": 3600,
+            "label": "60 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "p04m6srg",
+            "urn": "urn:bbc:radio:brand:p04m6srg",
+            "title": "Radio 1's Power Down Playlist with Annie Mac",
+            "synopses": {
+              "short": "Blissed-out warm sounds to relax to.",
+              "medium": "Blissed-out warm sounds to relax to.",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 49000000,
+                "label": "49 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 65000000,
+                "label": "65 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 160000000,
+                "label": "160 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2020-10-19T19:02:25Z",
+            "to": "2020-11-18T19:00:00Z",
+            "label": "Available for 21 days"
+          },
+          "release": {
+            "date": "2020-10-19T00:00:00Z",
+            "label": "19 Oct 2020"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/programmes/playable?container=p04m6srg&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null
+        }
+      ]
+    },
+    {
+      "type": "inline_display_module",
+      "id": "recommendations",
+      "style": null,
+      "title": "Recommended For You",
+      "description": "Latest episodes recommended for you",
+      "state": "ok",
+      "uris": null,
+      "controls": null,
+      "total": 12,
+      "data": [
+        {
+          "type": "playable_item",
+          "id": "w4hqwf9j",
+          "urn": "urn:bbc:radio:episode:w3ct0sp7",
+          "network": {
+            "id": "bbc_world_service",
+            "key": "worldserviceradio",
+            "short_title": "World Service",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.2.8/networks/bbc_world_service/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Business Weekly",
+            "secondary": "Has President Trump been good for trade?",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "America First: Has Donald Trump’s overarching theme worked?",
+            "medium": "How successful has President Trump's America First policy been? We assess the legacy of his first term and ask what the world wants from the next resident of the White House.",
+            "long": "How successful has President Trump's America First policy been? On Business Weekly we assess the legacy of his first term and ask what the world wants from the next resident of the White House. We take a look at how effective Covid-19 tracing apps are in tracking and stopping the spread of the disease. Could technology like this be the silver bullet the world is waiting for? As the Hindu festival of Durga Puja begins, we consider how those businesses that rely on the celebrations for the income will cope this year. And we examine the sharp rise in the price of pets during lockdown. Presented by Lucy Burton and produced by Matthew Davies.\n\n(Image: Made in USA barcode image, Getty Images)"
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08w52ym.jpg",
+          "duration": {
+            "value": 3180,
+            "label": "53 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "w13xtv62",
+            "urn": "urn:bbc:radio:brand:w13xtv62",
+            "title": "Business Weekly",
+            "synopses": {
+              "short": "The most compelling reports from BBC business programmes over the past week",
+              "medium": "The most compelling reports from BBC business programmes over the past week",
+              "long": "The most compelling reports and interviews from the BBC's business programmes over the past week, examining the huge issues facing policymakers and asking what the future holds for our working lives."
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 44000000,
+                "label": "44 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 58000000,
+                "label": "58 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 141000000,
+                "label": "141 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2020-10-24T15:01:15Z",
+            "to": null,
+            "label": "Available for over a year"
+          },
+          "release": {
+            "date": "2020-10-24T00:00:00Z",
+            "label": "24 Oct 2020"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/my/programmes/playable?container=w13xtv62&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null
+        },
+        {
+          "type": "playable_item",
+          "id": "p08w1ytp",
+          "urn": "urn:bbc:radio:episode:p08w1zth",
+          "network": {
+            "id": "bbc_radio_four",
+            "key": "radio4",
+            "short_title": "Radio 4",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.2.8/networks/bbc_radio_four/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Seriously…",
+            "secondary": "The Karen Meme",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Is the Karen meme being misused?",
+            "medium": "Drag artist Vanity Von Glow, poet Iona Lee, relationship educator Esther De La Ford and actor Karen Bartke discuss the 'Karen' meme.",
+            "long": "Tricky is the place to discuss difficult questions away from the bear pit of social media.\n\nDrag artist Vanity Von Glow, poet Iona Lee, relationship & sex educator, Esther De La Ford and actor Karen Bartke discuss the 'Karen' meme.\n\nKaren is a slang term for an obnoxious, angry, entitled, and often racist middle-aged white woman, who uses her privilege to get her way or police other people's behaviours. It’s similar to the male term 'Gammon' in that they both refer to furious opinionated white people. ‘Karen’ began as shorthand in the US's black community but was popularised right across all sorts of service industries.\n\nFor the Karen on our panel it puts her off complaining about anything, in case she's accused of ‘being such a Karen' especially because that's her name! But is it now being used simply as a means to shut women down when they express an opinion that usually a man doesn't like? Who is the arbiter of when the meme is being correctly used or is that simply the nature of these things that once they're out they take on a life of their own?\n\nProducers: Myles Bonnar and Peter McManus\nEditor: Anthony Browne\nA BBC Scotland production for Radio 4"
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08tqqbh.jpg",
+          "duration": {
+            "value": 1818,
+            "label": "30 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "series",
+            "id": "p02pc9qx",
+            "urn": "urn:bbc:radio:series:p02pc9qx",
+            "title": "Seriously…",
+            "synopses": {
+              "short": "A rich selection of documentaries aimed at relentlessly curious minds.",
+              "medium": "A rich selection of documentaries aimed at relentlessly curious minds, introduced by Rhianna Dhillon.",
+              "long": "A rich selection of documentaries aimed at relentlessly curious minds. No subject is too strange, no idea too weird. Released twice a week, this podcast is introduced by Rhianna Dhillon."
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "non_drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 128,
+                "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p08w1ytp.mp3",
+                "file_size": 30000000,
+                "label": "30 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p08w1ytp.mp3",
+                "file_size": 30000000,
+                "label": "30 MB"
+              },
+              "high": {
+                "bitrate": 128,
+                "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p08w1ytp.mp3",
+                "file_size": 30000000,
+                "label": "30 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2020-10-23T04:00:00Z",
+            "to": null,
+            "label": "Available for over a year"
+          },
+          "release": {
+            "date": "2020-10-23T00:00:00Z",
+            "label": "23 Oct 2020"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": {
+              "short": "Contains strong language.",
+              "long": "Contains strong language."
+            }
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/my/programmes/playable?container=p02pc9qx&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null
+        },
+        {
+          "type": "playable_item",
+          "id": "p08w4tgl",
+          "urn": "urn:bbc:radio:episode:p08w4vjk",
+          "network": {
+            "id": "bbc_world_service",
+            "key": "worldserviceradio",
+            "short_title": "World Service",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.2.8/networks/bbc_world_service/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Business Daily",
+            "secondary": "Business Weekly",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "America First: Has President Trump’s policy worked?",
+            "medium": "How successful has President Trump's America First policy been? On Business Weekly we assess the legacy of his first term and asking what the world wants next.",
+            "long": "How successful has President Trump's America First policy been? On Business Weekly we assess the legacy of his first term and ask what the world wants from the next resident of the White House. We take a look at how effective Covid-19 tracing apps are in tracking and stopping the spread of the disease. Could technology like this be the silver bullet the world is waiting for? As the Hindu festival of Durga Puja begins, we consider how those businesses that rely on the celebrations for the income will cope this year. And we examine the sharp rise in the price of pets during lockdown. Presented by Lucy Burton and produced by Matthew Davies."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08ps97y.jpg",
+          "duration": {
+            "value": 2990,
+            "label": "49 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "p002vsxs",
+            "urn": "urn:bbc:radio:brand:p002vsxs",
+            "title": "Business Daily",
+            "synopses": {
+              "short": "The daily drama of money and work from the BBC.",
+              "medium": "The daily drama of money and work from the BBC.",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "non_drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 128,
+                "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p08w4tgl.mp3",
+                "file_size": 48000000,
+                "label": "48 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p08w4tgl.mp3",
+                "file_size": 48000000,
+                "label": "48 MB"
+              },
+              "high": {
+                "bitrate": 128,
+                "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p08w4tgl.mp3",
+                "file_size": 48000000,
+                "label": "48 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2020-10-24T00:00:00Z",
+            "to": null,
+            "label": "Available for over a year"
+          },
+          "release": {
+            "date": "2020-10-24T00:00:00Z",
+            "label": "24 Oct 2020"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/my/programmes/playable?container=p002vsxs&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null
+        },
+        {
+          "type": "playable_item",
+          "id": "w4hqv5vh",
+          "urn": "urn:bbc:radio:episode:w3cszmsj",
+          "network": {
+            "id": "bbc_world_service",
+            "key": "worldserviceradio",
+            "short_title": "World Service",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.2.8/networks/bbc_world_service/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Witness History",
+            "secondary": "The Watergate scandal",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "The investigation that led to the resignation of US President Richard Nixon in 1974.",
+            "medium": "The investigation that led to the resignation of US President Richard Nixon in 1974.",
+            "long": "In 1973, the US Senate began an investigation which would eventually lead to Richard Nixon standing down as President a year later. Senator Howard Baker was on the Watergate committee. In 2013, he spoke to Louise Hidalgo.\n\n(Photo: Senator Howard Baker (left), Senator Sam Irvin, Sam Dash, Senator Herman Talmadge. Credit: Gene Forte/Getty Images.)"
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08wjqpb.jpg",
+          "duration": {
+            "value": 540,
+            "label": "9 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "p004t1hd",
+            "urn": "urn:bbc:radio:brand:p004t1hd",
+            "title": "Witness History",
+            "synopses": {
+              "short": "History as told by the people who were there",
+              "medium": "History as told by the people who were there.",
+              "long": "History as told by the people who were there."
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 9000000,
+                "label": "9 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 11000000,
+                "label": "11 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 25000000,
+                "label": "25 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2020-10-28T09:00:56Z",
+            "to": null,
+            "label": "Available for over a year"
+          },
+          "release": {
+            "date": "2020-10-28T00:00:00Z",
+            "label": "28 Oct 2020"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/my/programmes/playable?container=p004t1hd&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m000n5qf",
+          "urn": "urn:bbc:radio:episode:m000n5qg",
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.2.8/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Radio 1's Dance Anthems",
+            "secondary": "Classic Dance Anthems with Charlie Hedges",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Charlie mixes up the biggest Dance Anthems.",
+            "medium": "Charlie mixes up the biggest Dance Anthems.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08sy0q7.jpg",
+          "duration": {
+            "value": 3600,
+            "label": "60 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "b01dmw9x",
+            "urn": "urn:bbc:radio:brand:b01dmw9x",
+            "title": "Radio 1's Dance Anthems",
+            "synopses": {
+              "short": "The biggest dance anthems on the planet!",
+              "medium": "The biggest dance anthems on the planet!",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 49000000,
+                "label": "49 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 65000000,
+                "label": "65 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 160000000,
+                "label": "160 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2020-10-03T16:02:42Z",
+            "to": "2020-11-02T16:00:00Z",
+            "label": "Available for 5 days"
+          },
+          "release": {
+            "date": "2020-10-03T00:00:00Z",
+            "label": "03 Oct 2020"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/my/programmes/playable?container=b01dmw9x&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null
+        },
+        {
+          "type": "playable_item",
+          "id": "p08vh00t",
+          "urn": "urn:bbc:radio:episode:p08vh0vy",
+          "network": {
+            "id": "bbc_6music",
+            "key": "6music",
+            "short_title": "Radio 6 Music",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.2.8/networks/bbc_6music/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "BBC Music Introducing Mixtape",
+            "secondary": "The BBC Music Introducing Mixtape With Tom Robinson",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "An hour of top tunes from Connie Constance, Oya Paya, Sans Soucis, and edbl.",
+            "medium": "An hour of top tunes from Connie Constance, Oya Paya, Sans Soucis, edbl, Folkatron Sessions, Lovely Assistant, Jodie Nicholson, The New Consistent, porij, and Blanketman.",
+            "long": "An hour of top tunes from Connie Constance, Oya Paya, Sans Soucis, edbl, Folkatron Sessions, Lovely Assistant, Jodie Nicholson, The New Consistent, porij, Blanketman, Vyvienne Long, Matti Roots, Mesadorm, Abel Gray, Rarely Always, Lauren Auder, and OMADHAUN, handpicked by Tom Robinson from the BBC Introducing Uploader."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p06s7wfm.jpg",
+          "duration": {
+            "value": 3600,
+            "label": "60 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "series",
+            "id": "p02nrw4q",
+            "urn": "urn:bbc:radio:series:p02nrw4q",
+            "title": "BBC Music Introducing Mixtape",
+            "synopses": {
+              "short": "Fresh new tunes from BBC Music Introducing handpicked by Tom Robinson.",
+              "medium": "An hour of fresh new tunes from BBC Music Introducing handpicked by Tom Robinson each week in the early hours of Monday morning.",
+              "long": "An hour of fresh new tunes from BBC Music Introducing handpicked by Tom Robinson each week in the early hours of Monday morning."
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "non_drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 128,
+                "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p08vh00t.mp3",
+                "file_size": 58000000,
+                "label": "58 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p08vh00t.mp3",
+                "file_size": 58000000,
+                "label": "58 MB"
+              },
+              "high": {
+                "bitrate": 128,
+                "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p08vh00t.mp3",
+                "file_size": 58000000,
+                "label": "58 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2020-10-18T01:00:00Z",
+            "to": "2020-11-17T01:00:00Z",
+            "label": "Available for 19 days"
+          },
+          "release": {
+            "date": "2020-10-18T00:00:00Z",
+            "label": "18 Oct 2020"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/my/programmes/playable?container=p02nrw4q&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m000nkk4",
+          "urn": "urn:bbc:radio:episode:m000nkk5",
+          "network": {
+            "id": "bbc_radio_four",
+            "key": "radio4",
+            "short_title": "Radio 4",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.2.8/networks/bbc_radio_four/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "From Our Own Correspondent",
+            "secondary": "Looking at America",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Stories on how Africa and China see the US elections, and from Brazil, Russia and Belgium.",
+            "medium": "Stories on African parallels with the US elections, on China's view of Donald Trump, from Brazil's Amazon, on a Russian political suicide and Belgian street names. With Kate Adie.",
+            "long": "Journalists in Africa like to play a game where they take language often used in Western reports on African stories (\"armed militias\", \"strongmen\", \"rigged elections\") and apply it to the US. This has become more tempting, and yielding more ironies, recently. There is a further similarity in South Africa: could ex-president Jacob Zuma be a \"proto-Trump\"? Andrew Harding teases out the parallels. \nChina, too, is watching the US elections closely. And opinions are quite divided. Not, however, between those who are pro-Trump and pro-Biden, but between those who are pro- or anti-Trump. And, as Stephen McDonell reports, the pro-Trump camp unites some unlikely bedfellows, from Hong Kong activists and Falun Gong believers to Communist party leaders.\nIn Brazil, fires are burning again in the Amazon, to turn land that's been deforested into pasture. Jair Bolsonaro's government supports turning the rainforest into ranches. But with the Pantanal wetlands badly affected this year too, what does this mean for the future of Brazil's environment asks Katy Watson. \nIn Russia, investigative journalist Irina Slavina was a thorn in the side of the local authorities in the city of Nizhny Novgorod, and was often punished with huge fines. And then after a dawn raid on her flat, she killed herself by setting herself alight, leaving a note to blame the Russian Federation. Sarah Rainsford went to Nizhny to find out more. \nWhen coronavirus rules restrict our movements, going for walks closer to home can become more appealing.  And previously unheeded details, such as who the streets are actually named after, can suddenly become interesting. Kevin Connolly finds his own neighbourhood's street names reveal a lot about the local history.  \n\nPresenter: Kate Adie \nProducer: Arlene Gregorius"
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08vknt7.jpg",
+          "duration": {
+            "value": 1680,
+            "label": "28 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "b006qjlq",
+            "urn": "urn:bbc:radio:brand:b006qjlq",
+            "title": "From Our Own Correspondent",
+            "synopses": {
+              "short": "Insight, wit and analysis from BBC correspondents, journalists and writers",
+              "medium": "Insight, wit and analysis from BBC correspondents, journalists and writers from around the world",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 24000000,
+                "label": "24 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 31000000,
+                "label": "31 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 75000000,
+                "label": "75 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2020-10-17T11:01:00Z",
+            "to": null,
+            "label": "Available for over a year"
+          },
+          "release": {
+            "date": "2020-10-17T00:00:00Z",
+            "label": "17 Oct 2020"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/my/programmes/playable?container=b006qjlq&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null
+        },
+        {
+          "type": "playable_item",
+          "id": "p08wljts",
+          "urn": "urn:bbc:radio:episode:p08wlpv8",
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.2.8/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Radio 1's Scott Mills Daily Podcast",
+            "secondary": "Is Scott's Korea Over?",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Scott's start to the week hasn't quite gone to plan.",
+            "medium": "Scott's start to the week hasn't quite gone to plan. Plus a Sam Smith Live Lounge review, Blow Your Own Trumpet and a bardcore round on Don't Look It Up.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p06m8h1q.jpg",
+          "duration": {
+            "value": 2190,
+            "label": "36 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "series",
+            "id": "p02nrv1j",
+            "urn": "urn:bbc:radio:series:p02nrv1j",
+            "title": "Radio 1's Scott Mills Daily Podcast",
+            "synopses": {
+              "short": "Scott & Chris entertain the nation!",
+              "medium": "Scott & Chris entertain the nation – The podcast that walks the line between the funny, awkward and outrageous.",
+              "long": "Scott & Chris entertain the nation – The podcast that walks the line between the funny, awkward and outrageous. Including Innuendo Bingo, the world’s most popular and only conception feature ‘Where Do You Think They Were?’ and often some spectacular oversharing from the listeners."
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "non_drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 128,
+                "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p08wljts.mp3",
+                "file_size": 36000000,
+                "label": "36 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p08wljts.mp3",
+                "file_size": 36000000,
+                "label": "36 MB"
+              },
+              "high": {
+                "bitrate": 128,
+                "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p08wljts.mp3",
+                "file_size": 36000000,
+                "label": "36 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2020-10-27T17:41:25Z",
+            "to": null,
+            "label": "Available for over a year"
+          },
+          "release": {
+            "date": "2020-10-27T00:00:00Z",
+            "label": "27 Oct 2020"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/my/programmes/playable?container=p02nrv1j&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m000nvp3",
+          "urn": "urn:bbc:radio:episode:m000nvp4",
+          "network": {
+            "id": "bbc_6music",
+            "key": "6music",
+            "short_title": "Radio 6 Music",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.2.8/networks/bbc_6music/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "6 Music Recommends",
+            "secondary": "with Tom Ravenscroft",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Tom Ravenscroft curates an hour of his favourite new music.",
+            "medium": "Tom Ravenscroft curates an hour of his favourite new music.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p084lvkn.jpg",
+          "duration": {
+            "value": 3600,
+            "label": "60 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "b00rz79k",
+            "urn": "urn:bbc:radio:brand:b00rz79k",
+            "title": "6 Music Recommends",
+            "synopses": {
+              "short": "A look at the week's new releases.",
+              "medium": "A look at the week's new releases.",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 49000000,
+                "label": "49 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 65000000,
+                "label": "65 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 160000000,
+                "label": "160 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2020-10-28T01:01:49Z",
+            "to": "2020-11-27T01:00:00Z",
+            "label": "Available for 29 days"
+          },
+          "release": {
+            "date": "2020-10-28T00:00:00Z",
+            "label": "28 Oct 2020"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/my/programmes/playable?container=b00rz79k&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m000nvpr",
+          "urn": "urn:bbc:radio:episode:m000nvps",
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.2.8/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Radio 1's Future Artists with Jack Saunders",
+            "secondary": "Jelani Blackman in Session",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Jelani Blackman in session for Radio 1's Future Artists.",
+            "medium": "Jelani Blackman in session for Radio 1's Future Artists.",
+            "long": "Jelani Blackman performs two songs in session for Radio 1's Future Artists, and Jack chats to Atlanta-based multi-instrumentalist and producer Hollow Sinatra in Next Wave."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0745zt6.jpg",
+          "duration": {
+            "value": 7200,
+            "label": "120 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "m000m5bw",
+            "urn": "urn:bbc:radio:brand:m000m5bw",
+            "title": "Radio 1's Future Artists with Jack Saunders",
+            "synopses": {
+              "short": "The new artists we're most excited about!",
+              "medium": "The new artists we're most excited about!",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 97000000,
+                "label": "97 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 128000000,
+                "label": "128 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 318000000,
+                "label": "318 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2020-10-28T00:02:34Z",
+            "to": "2020-11-27T00:00:00Z",
+            "label": "Available for 29 days"
+          },
+          "release": {
+            "date": "2020-10-27T00:00:00Z",
+            "label": "27 Oct 2020"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/my/programmes/playable?container=m000m5bw&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null
+        },
+        {
+          "type": "playable_item",
+          "id": "m000nl6q",
+          "urn": "urn:bbc:radio:episode:m000nl6r",
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.2.8/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Radio 1's Workout Anthems",
+            "secondary": "Workout Anthems from Moloko, Les Rhythmes Digitales and Too Many Zooz",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "Motivational tunes from the likes of Moloko, Les Rhythmes Digitales and Too Many Zooz.",
+            "medium": "Motivational tunes from the likes of Moloko, Les Rhythmes Digitales and Too Many Zooz.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p07grdmd.jpg",
+          "duration": {
+            "value": 3600,
+            "label": "60 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "brand",
+            "id": "p04m6tcs",
+            "urn": "urn:bbc:radio:brand:p04m6tcs",
+            "title": "Radio 1's Workout Anthems",
+            "synopses": {
+              "short": "Motivational tunes to get you moving!",
+              "medium": "Motivational tunes to get you moving!",
+              "long": null
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 96,
+                "file_url": null,
+                "file_size": 49000000,
+                "label": "49 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": null,
+                "file_size": 65000000,
+                "label": "65 MB"
+              },
+              "high": {
+                "bitrate": 320,
+                "file_url": null,
+                "file_size": 160000000,
+                "label": "160 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2020-10-20T03:02:37Z",
+            "to": "2020-11-25T16:00:00Z",
+            "label": "Available for 28 days"
+          },
+          "release": {
+            "date": "2020-10-20T00:00:00Z",
+            "label": "20 Oct 2020"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/my/programmes/playable?container=p04m6tcs&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null
+        },
+        {
+          "type": "playable_item",
+          "id": "p08wnh3d",
+          "urn": "urn:bbc:radio:episode:p08wnhjs",
+          "network": {
+            "id": "bbc_radio_four",
+            "key": "radio4",
+            "short_title": "Radio 4",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.2.8/networks/bbc_radio_four/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Best of Today",
+            "secondary": "Wednesday's business with Dominic O'Connell",
+            "tertiary": null
+          },
+          "synopses": {
+            "short": "As its boss Carolyn Fairbairn steps down, why is the CBI so estranged from government?",
+            "medium": "As its boss Carolyn Fairbairn steps down, why is the CBI so estranged from government? Plus life during the pandemic for north west supermarket chain Booths. (Photo: Getty Images)",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08wnhkr.jpg",
+          "duration": {
+            "value": 756,
+            "label": "12 mins"
+          },
+          "progress": null,
+          "container": {
+            "type": "series",
+            "id": "p02nrtvg",
+            "urn": "urn:bbc:radio:series:p02nrtvg",
+            "title": "Best of Today",
+            "synopses": {
+              "short": "Insight, analysis and expert debate from BBC Radio 4's Today programme.",
+              "medium": "Insight, analysis and expert debate as key policy makers are challenged on the latest news stories. From BBC Radio 4's Today programme",
+              "long": "Insight, analysis and expert debate as key policy makers are challenged on the latest news stories. From BBC Radio 4's Today programme"
+            },
+            "activities": []
+          },
+          "download": {
+            "type": "non_drm",
+            "quality_variants": {
+              "low": {
+                "bitrate": 128,
+                "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p08wnh3d.mp3",
+                "file_size": 13000000,
+                "label": "13 MB"
+              },
+              "medium": {
+                "bitrate": 128,
+                "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p08wnh3d.mp3",
+                "file_size": 13000000,
+                "label": "13 MB"
+              },
+              "high": {
+                "bitrate": 128,
+                "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p08wnh3d.mp3",
+                "file_size": 13000000,
+                "label": "13 MB"
+              }
+            }
+          },
+          "availability": {
+            "from": "2020-10-28T07:13:55Z",
+            "to": "2020-11-04T07:11:00Z",
+            "label": "Available for 6 days"
+          },
+          "release": {
+            "date": "2020-10-28T00:00:00Z",
+            "label": "28 Oct 2020"
+          },
+          "guidance": {
+            "competition_warning": false,
+            "warnings": null
+          },
+          "activities": [],
+          "uris": [
+            {
+              "type": "latest",
+              "id": null,
+              "label": "Latest",
+              "uri": "/v2/my/programmes/playable?container=p02nrtvg&sort=sequential&type=episode&experience=domestic"
+            }
+          ],
+          "play_context": null
+        }
+      ]
+    }
+  ]
+}

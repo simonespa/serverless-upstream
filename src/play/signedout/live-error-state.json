@@ -1,0 +1,121 @@
+{
+  "$schema": "https://rms.api.bbc.co.uk/docs/swagger.json#/definitions/ExperienceResponse",
+  "data": [
+    {
+      "type": "inline_display_module",
+      "id": "live_play_area",
+      "style": null,
+      "title": "Player",
+      "description": "Sorry, we're having some trouble loading our play. Come back soon to try again.",
+      "state": "error",
+      "uris": null,
+      "controls": null,
+      "total": null,
+      "data": [
+        {
+          "type": "display_item",
+          "id": "live_play_area_error",
+          "urn": "bbc:radio:content:live_play_area_error",
+          "network": null,
+          "titles": {
+            "primary": "Sorry, we're having some trouble loading our play. Come back soon to try again.",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": null,
+          "uris": [],
+          "cta_text": null,
+          "item": null
+        }
+      ]
+    },
+    {
+      "type": "inline_display_module",
+      "id": "recent_tracks",
+      "style": null,
+      "title": "Recent Tracks",
+      "description": "Sorry, we're having some trouble loading our recent tracks. Come back soon to try again.",
+      "state": "error",
+      "uris": null,
+      "controls": null,
+      "total": null,
+      "data": [
+        {
+          "type": "display_item",
+          "id": "recent_tracks_error",
+          "urn": "bbc:radio:content:recent_tracks_error",
+          "network": null,
+          "titles": {
+            "primary": "Sorry, we're having some trouble loading our recent tracks. Come back soon to try again.",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": null,
+          "uris": [],
+          "cta_text": null,
+          "item": null
+        }
+      ]
+    },
+    {
+      "type": "inline_display_module",
+      "id": "display_promos",
+      "style": null,
+      "title": "Highlights",
+      "description": "Sorry, we're having some trouble loading our network promos. Come back soon to try again.",
+      "state": "error",
+      "uris": null,
+      "controls": null,
+      "total": null,
+      "data": [
+        {
+          "type": "display_item",
+          "id": "display_promos_error",
+          "urn": "bbc:radio:content:display_promos_error",
+          "network": null,
+          "titles": {
+            "primary": "Sorry, we're having some trouble loading our network promos. Come back soon to try again.",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": null,
+          "uris": [],
+          "cta_text": null,
+          "item": null
+        }
+      ]
+    },
+    {
+      "type": "inline_display_module",
+      "id": "playable_promos",
+      "style": null,
+      "title": "More from this Station",
+      "description": "Sorry, we're having some trouble loading our network promos. Come back soon to try again.",
+      "state": "error",
+      "uris": null,
+      "controls": null,
+      "total": null,
+      "data": [
+        {
+          "type": "display_item",
+          "id": "playable_promos_error",
+          "urn": "bbc:radio:content:playable_promos_error",
+          "network": null,
+          "titles": {
+            "primary": "Sorry, we're having some trouble loading our network promos. Come back soon to try again.",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": null,
+          "uris": [],
+          "cta_text": null,
+          "item": null
+        }
+      ]
+    }
+  ]
+}

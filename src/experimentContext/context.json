@@ -1,0 +1,812 @@
+{
+  "experimentConfiguration": {
+    "projectId": "14280410220"
+  },
+  "experimentMapping": [
+    {
+      "trackingKeys": ["OnDemandPlayStarts"],
+      "experimentKey": "sounds_web06_chapters",
+      "scope": "chapters",
+      "visitorId": "USER_ID",
+      "attributeNames": [],
+      "platforms": ["web"],
+      "implementationPlatforms": ["web"]
+    }
+  ],
+  "trackingConfiguration": [
+    {
+      "trackingKey": "LiveCompletes",
+      "configurations": [
+        {
+          "visitorId": "USER_ID",
+          "attributeNames": ["platform", "aseg"]
+        },
+        {
+          "visitorId": "DEVICE_ID",
+          "attributeNames": ["platform"]
+        }
+      ]
+    },
+    {
+      "trackingKey": "LivePlayStarts",
+      "configurations": [
+        {
+          "visitorId": "USER_ID",
+          "attributeNames": ["platform", "aseg"]
+        },
+        {
+          "visitorId": "DEVICE_ID",
+          "attributeNames": ["platform"]
+        }
+      ]
+    },
+    {
+      "trackingKey": "OnDemandCompletes",
+      "configurations": [
+        {
+          "visitorId": "USER_ID",
+          "attributeNames": ["platform", "aseg"]
+        },
+        {
+          "visitorId": "DEVICE_ID",
+          "attributeNames": ["platform"]
+        }
+      ]
+    },
+    {
+      "trackingKey": "OnDemandPlayStarts",
+      "configurations": [
+        {
+          "visitorId": "USER_ID",
+          "attributeNames": ["platform", "aseg"]
+        },
+        {
+          "visitorId": "DEVICE_ID",
+          "attributeNames": ["platform"]
+        }
+      ]
+    },
+    {
+      "trackingKey": "PromoBannerClick",
+      "configurations": [
+        {
+          "visitorId": "USER_ID",
+          "attributeNames": ["platform", "aseg"]
+        },
+        {
+          "visitorId": "DEVICE_ID",
+          "attributeNames": ["platform"]
+        }
+      ]
+    },
+    {
+      "trackingKey": "SignIn",
+      "configurations": [
+        {
+          "visitorId": "USER_ID",
+          "attributeNames": ["platform", "aseg"]
+        },
+        {
+          "visitorId": "DEVICE_ID",
+          "attributeNames": ["platform"]
+        }
+      ]
+    },
+    {
+      "trackingKey": "SoundsUniqueDailyVisitsPerClient",
+      "configurations": [
+        {
+          "visitorId": "USER_ID",
+          "attributeNames": ["platform", "aseg"]
+        },
+        {
+          "visitorId": "DEVICE_ID",
+          "attributeNames": ["platform"]
+        }
+      ]
+    },
+    {
+      "trackingKey": "TV-click-listen-aod",
+      "configurations": [
+        {
+          "visitorId": "USER_ID",
+          "attributeNames": ["platform", "aseg"]
+        },
+        {
+          "visitorId": "DEVICE_ID",
+          "attributeNames": ["platform"]
+        }
+      ]
+    },
+    {
+      "trackingKey": "TV-click-listen-categories",
+      "configurations": [
+        {
+          "visitorId": "USER_ID",
+          "attributeNames": ["platform", "aseg"]
+        },
+        {
+          "visitorId": "DEVICE_ID",
+          "attributeNames": ["platform"]
+        }
+      ]
+    },
+    {
+      "trackingKey": "TV-click-listen-continue_listening",
+      "configurations": [
+        {
+          "visitorId": "USER_ID",
+          "attributeNames": ["platform", "aseg"]
+        },
+        {
+          "visitorId": "DEVICE_ID",
+          "attributeNames": ["platform"]
+        }
+      ]
+    },
+    {
+      "trackingKey": "TV-click-listen-editorial_collection",
+      "configurations": [
+        {
+          "visitorId": "USER_ID",
+          "attributeNames": ["platform", "aseg"]
+        },
+        {
+          "visitorId": "DEVICE_ID",
+          "attributeNames": ["platform"]
+        }
+      ]
+    },
+    {
+      "trackingKey": "TV-click-listen-listen_live",
+      "configurations": [
+        {
+          "visitorId": "USER_ID",
+          "attributeNames": ["platform", "aseg"]
+        },
+        {
+          "visitorId": "DEVICE_ID",
+          "attributeNames": ["platform"]
+        }
+      ]
+    },
+    {
+      "trackingKey": "TV-click-listen-local_rail",
+      "configurations": [
+        {
+          "visitorId": "USER_ID",
+          "attributeNames": ["platform", "aseg"]
+        },
+        {
+          "visitorId": "DEVICE_ID",
+          "attributeNames": ["platform"]
+        }
+      ]
+    },
+    {
+      "trackingKey": "TV-click-listen-music_mixes",
+      "configurations": [
+        {
+          "visitorId": "USER_ID",
+          "attributeNames": ["platform", "aseg"]
+        },
+        {
+          "visitorId": "DEVICE_ID",
+          "attributeNames": ["platform"]
+        }
+      ]
+    },
+    {
+      "trackingKey": "TV-click-listen-priority_brands",
+      "configurations": [
+        {
+          "visitorId": "USER_ID",
+          "attributeNames": ["platform", "aseg"]
+        },
+        {
+          "visitorId": "DEVICE_ID",
+          "attributeNames": ["platform"]
+        }
+      ]
+    },
+    {
+      "trackingKey": "TV-click-listen-recommendations",
+      "configurations": [
+        {
+          "visitorId": "USER_ID",
+          "attributeNames": ["platform", "aseg"]
+        },
+        {
+          "visitorId": "DEVICE_ID",
+          "attributeNames": ["platform"]
+        }
+      ]
+    },
+    {
+      "trackingKey": "TV-click-listen",
+      "configurations": [
+        {
+          "visitorId": "USER_ID",
+          "attributeNames": ["platform", "aseg"]
+        },
+        {
+          "visitorId": "DEVICE_ID",
+          "attributeNames": ["platform"]
+        }
+      ]
+    }
+  ],
+  "experimentDefinitions": {
+    "accountId": "4621041136",
+    "projectId": "14280410220",
+    "revision": "922",
+    "attributes": [
+      {
+        "id": "14867330957",
+        "key": "platform"
+      },
+      {
+        "id": "15072650434",
+        "key": "over_35"
+      },
+      {
+        "id": "15103630027",
+        "key": "au35"
+      },
+      {
+        "id": "15109220354",
+        "key": "under_35"
+      },
+      {
+        "id": "15322780427",
+        "key": "aseg"
+      },
+      {
+        "id": "20321865218",
+        "key": "model"
+      },
+      {
+        "id": "20330093995",
+        "key": "brand"
+      },
+      {
+        "id": "22015166757",
+        "key": "df_app_type"
+      },
+      {
+        "id": "22043263057",
+        "key": "df_age_range"
+      },
+      {
+        "id": "22052730411",
+        "key": "df_visit_frequency"
+      }
+    ],
+    "audiences": [
+      {
+        "id": "$opt_dummy_audience",
+        "name": "Optimizely-Generated Audience for Backwards Compatibility",
+        "conditions": "[\"or\", {\"match\": \"exact\", \"name\": \"$opt_dummy_attribute\", \"type\": \"custom_attribute\", \"value\": \"$opt_dummy_value\"}]"
+      }
+    ],
+    "version": "4",
+    "events": [
+      {
+        "id": "14884930353",
+        "experimentIds": ["24727270857"],
+        "key": "LivePlayStarts"
+      },
+      {
+        "id": "15066870972",
+        "experimentIds": ["24727270857"],
+        "key": "OnDemandCompletes"
+      },
+      {
+        "id": "15115160186",
+        "experimentIds": ["24727270857"],
+        "key": "LiveCompletes"
+      },
+      {
+        "id": "15124990368",
+        "experimentIds": [
+          "24617131430",
+          "24727270857",
+          "24783741105",
+          "24874590447"
+        ],
+        "key": "OnDemandPlayStarts"
+      },
+      {
+        "id": "17416580521",
+        "experimentIds": [],
+        "key": "SoundsUniqueDailyVisitsPerClient"
+      },
+      {
+        "id": "18862581681",
+        "experimentIds": [],
+        "key": "PromoBannerClick"
+      },
+      {
+        "id": "21461040178",
+        "experimentIds": [],
+        "key": "SignIn"
+      },
+      {
+        "id": "21837581416",
+        "experimentIds": ["24727270857"],
+        "key": "TV-click-listen-continue_listening"
+      },
+      {
+        "id": "21838671032",
+        "experimentIds": [],
+        "key": "TV-click-listen-recommendations"
+      },
+      {
+        "id": "21840761006",
+        "experimentIds": [],
+        "key": "TV-click-listen-editorial_collection"
+      },
+      {
+        "id": "21847312064",
+        "experimentIds": [],
+        "key": "TV-click-listen-priority_brands"
+      },
+      {
+        "id": "21860020907",
+        "experimentIds": [],
+        "key": "TV-click-listen-listen_live"
+      },
+      {
+        "id": "21865451593",
+        "experimentIds": [],
+        "key": "TV-click-listen-music_mixes"
+      },
+      {
+        "id": "21873061163",
+        "experimentIds": [],
+        "key": "TV-click-listen-categories"
+      },
+      {
+        "id": "21886320027",
+        "experimentIds": [],
+        "key": "TV-click-listen"
+      },
+      {
+        "id": "22007345122",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-started-aod-music-page"
+      },
+      {
+        "id": "22014423962",
+        "experimentIds": ["24727270857"],
+        "key": "df-sndxp-ep-listened-aod"
+      },
+      {
+        "id": "22017464518",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-started-live-music-page"
+      },
+      {
+        "id": "22017555123",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-started-all"
+      },
+      {
+        "id": "22020792921",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-started-aod-web-playspace-recommended-for-you"
+      },
+      {
+        "id": "22025385126",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-listened-live-homepage-listen-live"
+      },
+      {
+        "id": "22027537042",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-started-aod-homepage-recommended-for-you"
+      },
+      {
+        "id": "22027785833",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-listened-all-music-page"
+      },
+      {
+        "id": "22027785834",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-listened-aod-any-page-recommended-for-you"
+      },
+      {
+        "id": "22029346880",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-listened-aod-web-playspace-recommended-for-you"
+      },
+      {
+        "id": "22029368519",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-listened-all"
+      },
+      {
+        "id": "22033257142",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-listened-aod-homepage-music-mixes"
+      },
+      {
+        "id": "22038092943",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-listened-aod-music-page-back-to-back-sounds"
+      },
+      {
+        "id": "22038391885",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-started-aod-music-page-back-to-back-sounds"
+      },
+      {
+        "id": "22040542957",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-listened-live"
+      },
+      {
+        "id": "22043293058",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-started-aod-homepage-unmissable-sounds"
+      },
+      {
+        "id": "22045183104",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-started-aod-homepage"
+      },
+      {
+        "id": "22047282104",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-listened-aod-homepage"
+      },
+      {
+        "id": "22049074327",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-started-live-homepage"
+      },
+      {
+        "id": "22049373268",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-listened-aod-search-page-show-search"
+      },
+      {
+        "id": "22050152285",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-listened-aod-search-page-episode-search"
+      },
+      {
+        "id": "22050740638",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-started-aod-any-page-recommended-for-you"
+      },
+      {
+        "id": "22052021479",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-listened-live-music-page"
+      },
+      {
+        "id": "22052091161",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-started-all-music-page"
+      },
+      {
+        "id": "22054400687",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-started-aod-homepage-music-mixes"
+      },
+      {
+        "id": "22054680664",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-listened-aod-podcast-page"
+      },
+      {
+        "id": "22056500039",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-listened-all-homepage"
+      },
+      {
+        "id": "22057622190",
+        "experimentIds": ["24727270857"],
+        "key": "df-sndxp-ep-listened-aod-homepage-continue-listening"
+      },
+      {
+        "id": "22060070548",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-listened-aod-homepage-unmissable-sounds"
+      },
+      {
+        "id": "22060440262",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-listened-aod-web-playspace"
+      },
+      {
+        "id": "22061511794",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-started-live"
+      },
+      {
+        "id": "22062520297",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-started-aod-any-page-music-mixes"
+      },
+      {
+        "id": "22064530538",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-started-aod-search-page"
+      },
+      {
+        "id": "22065532370",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-started-aod-podcast-page"
+      },
+      {
+        "id": "22066470009",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-started-aod-web-playspace"
+      },
+      {
+        "id": "22068070043",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-started-aod-homepage-single-item-promo"
+      },
+      {
+        "id": "22068330197",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-listened-aod-music-page"
+      },
+      {
+        "id": "22069531597",
+        "experimentIds": ["24727270857"],
+        "key": "df-sndxp-ep-started-aod-homepage-continue-listening"
+      },
+      {
+        "id": "22069750843",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-listened-aod-search-page"
+      },
+      {
+        "id": "22071105045",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-listened-live-homepage"
+      },
+      {
+        "id": "22071660765",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-started-live-homepage-listen-live"
+      },
+      {
+        "id": "22075370895",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-listened-aod-homepage-single-item-promo"
+      },
+      {
+        "id": "22076931078",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-started-aod-search-page-episode-search"
+      },
+      {
+        "id": "22077371063",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-listened-aod-homepage-recommended-for-you"
+      },
+      {
+        "id": "22077780197",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-started-aod-search-page-show-search"
+      },
+      {
+        "id": "22079111311",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-started-aod-music-page-music-mixes"
+      },
+      {
+        "id": "22079630447",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-listened-aod-any-page-music-mixes"
+      },
+      {
+        "id": "22081600114",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-listened-aod-music-page-music-mixes"
+      },
+      {
+        "id": "22083260829",
+        "experimentIds": ["24727270857"],
+        "key": "df-sndxp-ep-started-aod"
+      },
+      {
+        "id": "22085460342",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-started-all-homepage"
+      },
+      {
+        "id": "22176092450",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-started-aod-podcast-content"
+      },
+      {
+        "id": "22191302212",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-listened-aod-music-mix-content"
+      },
+      {
+        "id": "22220680244",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-started-aod-music-mix-content"
+      },
+      {
+        "id": "22259000352",
+        "experimentIds": [],
+        "key": "df-sndxp-ep-listened-aod-podcast-content"
+      },
+      {
+        "id": "22541170105",
+        "experimentIds": [],
+        "key": "df-sndxp-visit-product"
+      },
+      {
+        "id": "23176540169",
+        "experimentIds": [],
+        "key": "TV-click-listen-local_rail"
+      },
+      {
+        "id": "23215850076",
+        "experimentIds": ["24727270857"],
+        "key": "TV-click-listen-aod"
+      }
+    ],
+    "anonymizeIP": true,
+    "botFiltering": false,
+    "typedAudiences": [],
+    "variables": [],
+    "environmentKey": "production",
+    "sdkKey": "4kTyVaYYbMVePMqXBY6fGW",
+    "featureFlags": [],
+    "rollouts": [],
+    "experiments": [
+      {
+        "forcedVariations": {},
+        "id": "24617131430",
+        "key": "sounds_mob07_homepage_content_tagging",
+        "status": "Running",
+        "trafficAllocation": [
+          {
+            "entityId": "24601201579",
+            "endOfRange": 3000
+          },
+          {
+            "entityId": "24628590502",
+            "endOfRange": 3600
+          },
+          {
+            "entityId": "",
+            "endOfRange": 5000
+          },
+          {
+            "entityId": "24628590502",
+            "endOfRange": 7400
+          },
+          {
+            "entityId": "",
+            "endOfRange": 8000
+          },
+          {
+            "entityId": "",
+            "endOfRange": 8400
+          },
+          {
+            "entityId": "",
+            "endOfRange": 10000
+          }
+        ],
+        "variations": [
+          {
+            "id": "24628590502",
+            "key": "control",
+            "variables": []
+          },
+          {
+            "id": "24601201579",
+            "key": "experiment",
+            "variables": []
+          }
+        ],
+        "layerId": "24632550154",
+        "audienceIds": []
+      },
+      {
+        "forcedVariations": {},
+        "id": "24727270857",
+        "key": "sounds_tv08_continue_listening",
+        "status": "Running",
+        "trafficAllocation": [
+          {
+            "entityId": "24719390524",
+            "endOfRange": 5000
+          },
+          {
+            "entityId": "24723820278",
+            "endOfRange": 10000
+          }
+        ],
+        "variations": [
+          {
+            "id": "24723820278",
+            "key": "control",
+            "variables": []
+          },
+          {
+            "id": "24719390524",
+            "key": "variation_1",
+            "variables": []
+          }
+        ],
+        "layerId": "24739240456",
+        "audienceIds": []
+      },
+      {
+        "forcedVariations": {},
+        "id": "24783741105",
+        "key": "sounds_xp29_search_categories",
+        "status": "Running",
+        "trafficAllocation": [
+          {
+            "entityId": "24784021175",
+            "endOfRange": 5000
+          },
+          {
+            "entityId": "24790530922",
+            "endOfRange": 10000
+          }
+        ],
+        "variations": [
+          {
+            "id": "24784021175",
+            "key": "control",
+            "variables": []
+          },
+          {
+            "id": "24790530922",
+            "key": "variant",
+            "variables": []
+          }
+        ],
+        "layerId": "24762580794",
+        "audienceIds": []
+      },
+      {
+        "forcedVariations": {},
+        "id": "24874590447",
+        "key": "sounds_web06_chapters",
+        "status": "Running",
+        "trafficAllocation": [
+          {
+            "entityId": "24899200425",
+            "endOfRange": 5000
+          },
+          {
+            "entityId": "24900410396",
+            "endOfRange": 10000
+          }
+        ],
+        "variations": [
+          {
+            "id": "24900410396",
+            "key": "control",
+            "variables": []
+          },
+          {
+            "id": "24899200425",
+            "key": "variant",
+            "variables": []
+          }
+        ],
+        "layerId": "24894490325",
+        "audienceIds": []
+      }
+    ],
+    "groups": []
+  }
+}

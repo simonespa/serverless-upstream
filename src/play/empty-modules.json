@@ -1,0 +1,4 @@
+{
+  "$schema": "https://rms.api.bbc.co.uk/docs/swagger.json#/definitions/ExperienceResponse",
+  "data": [ {}, {}, {} ]
+}

@@ -1,0 +1,38 @@
+service: mockery
+
+custom:
+  region: ${opt:region, 'eu-west-1'}
+  stage: ${opt:stage, 'dev'}
+  prefix: ${self:custom.stage}-${self:service}
+
+provider:
+  name: aws
+  runtime: nodejs18.x
+  region: ${self:custom.region}
+  stage: ${self:custom.stage}
+  stackName: ${self:custom.prefix}
+  apiName: ${self:custom.prefix}
+  httpApi:
+    cors: true
+  logRetentionInDays: 1
+  iamRoleStatements:
+    - Effect: Allow
+      Action:
+        - logs:CreateLogGroup
+        - logs:CreateLogStream
+        - logs:PutLogEvents
+      Resource: '*'
+
+package:
+  include:
+    - src/**
+
+functions:
+  upstreams:
+    handler: src/handler.upstreams # required, handler set in AWS Lambda
+    name: ${self:custom.prefix}-upstreams # optional, Deployed Lambda name
+    description: Mock upstream API # optional, Description to publish to AWS
+    memorySize: 512 # optional, in MB, default is 1024
+    events:
+      - http: ANY /
+      - http: 'ANY {proxy+}'

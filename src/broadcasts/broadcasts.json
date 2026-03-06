@@ -1,0 +1,183 @@
+{
+  "$schema": "https://rms.api.bbc.co.uk/docs/swagger.json#/definitions/BroadcastsSummaryResponse",
+  "total": 29,
+  "limit": 5,
+  "offset": 0,
+  "data": [
+    {
+      "type": "broadcast_summary",
+      "id": "p0d53f38",
+      "urn": "urn:bbc:radio:episode:m001dd2b",
+      "start": "2022-11-03T13:00:00Z",
+      "end": "2022-11-03T15:30:00Z",
+      "service_id": "bbc_radio_one",
+      "duration": 9000,
+      "network": {
+        "id": "bbc_radio_one",
+        "key": "radio1",
+        "short_title": "Radio 1",
+        "logo_url": "https://sounds.files.bbci.co.uk/3.4.2/networks/bbc_radio_one/{type}_{size}.{format}",
+        "network_type": "master_brand"
+      },
+      "titles": {
+        "primary": "Dean and Vicky",
+        "secondary": "Overheard at Radio 1",
+        "tertiary": ""
+      },
+      "synopses": {
+        "short": "DCIs McCullough and Hawkesworth investigate this week's strange happening at Radio 1.",
+        "medium": "DCIs McCullough and Hawkesworth need your help identifying the strange thing that happened on Radio 1 this week.",
+        "long": null
+      },
+      "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0d4q2dn.jpg",
+      "container": {
+        "type": "brand",
+        "id": "m001bhmv",
+        "urn": "urn:bbc:radio:brand:m001bhmv",
+        "title": "Dean and Vicky",
+        "activities": []
+      },
+      "playable_item": null
+    },
+    {
+      "type": "broadcast_summary",
+      "id": "p0d53f3d",
+      "urn": "urn:bbc:radio:episode:m001dd2d",
+      "start": "2022-11-03T15:30:00Z",
+      "end": "2022-11-03T15:32:00Z",
+      "service_id": "bbc_radio_one",
+      "duration": 120,
+      "network": {
+        "id": "bbc_radio_one",
+        "key": "radio1",
+        "short_title": "Radio 1",
+        "logo_url": "https://sounds.files.bbci.co.uk/3.4.2/networks/bbc_radio_one/{type}_{size}.{format}",
+        "network_type": "master_brand"
+      },
+      "titles": {
+        "primary": "Radio 1 Newsbeat",
+        "secondary": "03/11/2022",
+        "tertiary": ""
+      },
+      "synopses": {
+        "short": "Get up to date on all the latest news with Radio 1's Newsbeat team.",
+        "medium": "Get up to date on all the latest news with Radio 1's Newsbeat team.",
+        "long": null
+      },
+      "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0d6cbyn.jpg",
+      "container": {
+        "type": "brand",
+        "id": "m001c7s9",
+        "urn": "urn:bbc:radio:brand:m001c7s9",
+        "title": "Radio 1 Newsbeat",
+        "activities": []
+      },
+      "playable_item": null
+    },
+    {
+      "type": "broadcast_summary",
+      "id": "p0d53f3j",
+      "urn": "urn:bbc:radio:episode:m001dd2g",
+      "start": "2022-11-03T15:32:00Z",
+      "end": "2022-11-03T17:45:00Z",
+      "service_id": "bbc_radio_one",
+      "duration": 7980,
+      "network": {
+        "id": "bbc_radio_one",
+        "key": "radio1",
+        "short_title": "Radio 1",
+        "logo_url": "https://sounds.files.bbci.co.uk/3.4.2/networks/bbc_radio_one/{type}_{size}.{format}",
+        "network_type": "master_brand"
+      },
+      "titles": {
+        "primary": "Going Home with Vick and Jordan on Radio 1",
+        "secondary": "Complete the Year",
+        "tertiary": ""
+      },
+      "synopses": {
+        "short": "Radio’s hardest quiz returns – can anyone Complete the Year?",
+        "medium": "Can anyone answer twelve questions from a throwback year? Find out in radio’s hardest quiz – Complete the Year!",
+        "long": null
+      },
+      "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0d2y16n.jpg",
+      "container": {
+        "type": "brand",
+        "id": "m000zc11",
+        "urn": "urn:bbc:radio:brand:m000zc11",
+        "title": "Going Home with Vick and Jordan on Radio 1",
+        "activities": []
+      },
+      "playable_item": null
+    },
+    {
+      "type": "broadcast_summary",
+      "id": "p0d53f3l",
+      "urn": "urn:bbc:radio:episode:m001dcyv",
+      "start": "2022-11-03T17:45:00Z",
+      "end": "2022-11-03T18:00:00Z",
+      "service_id": "bbc_radio_one",
+      "duration": 900,
+      "network": {
+        "id": "bbc_radio_one",
+        "key": "radio1",
+        "short_title": "Radio 1",
+        "logo_url": "https://sounds.files.bbci.co.uk/3.4.2/networks/bbc_radio_one/{type}_{size}.{format}",
+        "network_type": "master_brand"
+      },
+      "titles": {
+        "primary": "Newsbeat",
+        "secondary": "03/11/2022",
+        "tertiary": ""
+      },
+      "synopses": {
+        "short": "The latest news from around the UK and around the world.",
+        "medium": "The latest news from around the UK and around the world.",
+        "long": null
+      },
+      "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0d6cbyn.jpg",
+      "container": {
+        "type": "brand",
+        "id": "b006wkry",
+        "urn": "urn:bbc:radio:brand:b006wkry",
+        "title": "Newsbeat",
+        "activities": []
+      },
+      "playable_item": null
+    },
+    {
+      "type": "broadcast_summary",
+      "id": "p0d53f3n",
+      "urn": "urn:bbc:radio:episode:m001dd2j",
+      "start": "2022-11-03T18:00:00Z",
+      "end": "2022-11-03T20:00:00Z",
+      "service_id": "bbc_radio_one",
+      "duration": 7200,
+      "network": {
+        "id": "bbc_radio_one",
+        "key": "radio1",
+        "short_title": "Radio 1",
+        "logo_url": "https://sounds.files.bbci.co.uk/3.4.2/networks/bbc_radio_one/{type}_{size}.{format}",
+        "network_type": "master_brand"
+      },
+      "titles": {
+        "primary": "Radio 1's Future Sounds with Clara Amfo",
+        "secondary": "Self Esteem Hottest Record",
+        "tertiary": ""
+      },
+      "synopses": {
+        "short": "Sian Eleri plays the best new music, including Radio 1’s Hottest Record from Self Esteem.",
+        "medium": "Sian Eleri plays the best new music in the world, including Radio 1’s Hottest Record from Self Esteem.",
+        "long": null
+      },
+      "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p0bwzym5.jpg",
+      "container": {
+        "type": "brand",
+        "id": "b006wkh9",
+        "urn": "urn:bbc:radio:brand:b006wkh9",
+        "title": "Radio 1's Future Sounds with Clara Amfo",
+        "activities": []
+      },
+      "playable_item": null
+    }
+  ]
+}

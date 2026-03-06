@@ -1,0 +1,31 @@
+{
+  "$schema": "https://rms.api.bbc.co.uk/docs/swagger.json#/definitions/ExperienceResponse",
+  "data": [
+    {
+      "type": "inline_display_module",
+      "id": "schedule_items",
+      "style": null,
+      "title": "Schedules",
+      "description": null,
+      "state": "error",
+      "uris": null,
+      "controls": null,
+      "total": null,
+      "data": [
+        {
+          "type": "display_item",
+          "id": "schedule_items_error",
+          "urn": "bbc:radio:content:schedule_items_error",
+          "network": null,
+          "titles": {
+            "primary": "Sorry, we’re having some trouble loading the schedules. Please come back soon to try again.",
+            "secondary": null,
+            "tertiary": null
+          },
+          "synopses": null,
+          "image_url": null
+        }
+      ]
+    }
+  ]
+}

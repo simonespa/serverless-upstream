@@ -1,0 +1,1382 @@
+{
+  "$schema": "https://rms.api.bbc.co.uk/docs/swagger.json#/definitions/ExperienceResponse",
+  "data": [
+    {
+      "type": "inline_display_module",
+      "id": "schedule_items",
+      "style": null,
+      "title": "2021-07-15",
+      "description": null,
+      "state": "ok",
+      "uris": null,
+      "controls": null,
+      "total": null,
+      "data": [
+        {
+          "type": "broadcast_summary",
+          "id": "p09mhxv6",
+          "urn": "urn:bbc:radio:episode:m000xr5d",
+          "start": "2021-07-14T23:00:00Z",
+          "end": "2021-07-15T01:00:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 7200,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Benji B",
+            "secondary": "Mo sits in for Benji",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "Mo Ayoub is in for Benji with future beats from around the world.",
+            "medium": "Mo Ayoub is in for Benji with future beats from around the world.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09lrf7l.jpg",
+          "container": {
+            "type": "brand",
+            "id": "b00v4tv3",
+            "urn": "urn:bbc:radio:brand:b00v4tv3",
+            "title": "Benji B",
+            "activities": []
+          },
+          "playable_item": {
+            "type": "playable_item",
+            "id": "m000xr5c",
+            "urn": "urn:bbc:radio:episode:m000xr5d",
+            "network": {
+              "id": "bbc_radio_one",
+              "key": "radio1",
+              "short_title": "Radio 1",
+              "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+            },
+            "titles": {
+              "primary": "Benji B",
+              "secondary": "Mo sits in for Benji",
+              "tertiary": null
+            },
+            "synopses": {
+              "short": "Mo Ayoub is in for Benji with future beats from around the world.",
+              "medium": "Mo Ayoub is in for Benji with future beats from around the world.",
+              "long": null
+            },
+            "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09lrf7l.jpg",
+            "duration": {
+              "value": 7200,
+              "label": "120 mins"
+            },
+            "progress": null,
+            "container": {
+              "type": "brand",
+              "id": "b00v4tv3",
+              "urn": "urn:bbc:radio:brand:b00v4tv3",
+              "title": "Benji B",
+              "synopses": {
+                "short": "Exploring future beats from around the world.",
+                "medium": "Exploring future beats from around the world.",
+                "long": null
+              },
+              "activities": []
+            },
+            "download": {
+              "type": "drm",
+              "quality_variants": {
+                "low": {
+                  "bitrate": 96,
+                  "file_url": null,
+                  "file_size": 97000000,
+                  "label": "97 MB"
+                },
+                "medium": {
+                  "bitrate": 128,
+                  "file_url": null,
+                  "file_size": 128000000,
+                  "label": "128 MB"
+                },
+                "high": {
+                  "bitrate": 320,
+                  "file_url": null,
+                  "file_size": 318000000,
+                  "label": "318 MB"
+                }
+              }
+            },
+            "availability": {
+              "from": "2021-07-15T01:02:11Z",
+              "to": "2021-08-14T02:00:00Z",
+              "label": "Available for 29 days"
+            },
+            "release": {
+              "date": "2021-07-15T00:00:00Z",
+              "label": "15 Jul 2021"
+            },
+            "guidance": {
+              "competition_warning": false,
+              "warnings": null
+            },
+            "activities": [],
+            "uris": [
+              {
+                "type": "latest",
+                "id": null,
+                "label": "Latest",
+                "uri": "/v2/programmes/playable?container=b00v4tv3&sort=sequential&type=episode&experience=domestic"
+              }
+            ],
+            "play_context": null,
+            "recommendation": null
+          }
+        },
+        {
+          "type": "broadcast_summary",
+          "id": "p09mhxv7",
+          "urn": "urn:bbc:radio:episode:m000xr5g",
+          "start": "2021-07-15T01:00:00Z",
+          "end": "2021-07-15T01:13:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 780,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "The Radio 1 Interview",
+            "secondary": "Jungle on ripping up the rule book for their second album",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "Josh Lloyd-Watson talks to Jack Saunders about their new album Loving in Stereo.",
+            "medium": "One half of the production duo, Josh Lloyd-Watson, talks to Jack Saunders about their forthcoming new album Loving in Stereo.",
+            "long": "One half of the London-based production duo, Josh Lloyd-Watson, talks to Jack Saunders about Jungle's forthcoming new album Loving in Stereo, leaning into their hip hop tendencies and some of the new artists he's into."
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08pxtw7.jpg",
+          "container": {
+            "type": "brand",
+            "id": "m000m5dl",
+            "urn": "urn:bbc:radio:brand:m000m5dl",
+            "title": "The Radio 1 Interview",
+            "activities": []
+          },
+          "playable_item": {
+            "type": "playable_item",
+            "id": "m000xr5f",
+            "urn": "urn:bbc:radio:episode:m000xr5g",
+            "network": {
+              "id": "bbc_radio_one",
+              "key": "radio1",
+              "short_title": "Radio 1",
+              "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+            },
+            "titles": {
+              "primary": "The Radio 1 Interview",
+              "secondary": "Jungle on ripping up the rule book for their second album",
+              "tertiary": null
+            },
+            "synopses": {
+              "short": "Josh Lloyd-Watson talks to Jack Saunders about their new album Loving in Stereo.",
+              "medium": "One half of the production duo, Josh Lloyd-Watson, talks to Jack Saunders about their forthcoming new album Loving in Stereo.",
+              "long": "One half of the London-based production duo, Josh Lloyd-Watson, talks to Jack Saunders about Jungle's forthcoming new album Loving in Stereo, leaning into their hip hop tendencies and some of the new artists he's into."
+            },
+            "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08pxtw7.jpg",
+            "duration": {
+              "value": 900,
+              "label": "15 mins"
+            },
+            "progress": null,
+            "container": {
+              "type": "brand",
+              "id": "m000m5dl",
+              "urn": "urn:bbc:radio:brand:m000m5dl",
+              "title": "The Radio 1 Interview",
+              "synopses": {
+                "short": "Get closer to the biggest, most exciting artists every week on Radio 1.",
+                "medium": "Get closer to the biggest, most exciting artists every week on Radio 1.",
+                "long": null
+              },
+              "activities": []
+            },
+            "download": {
+              "type": "drm",
+              "quality_variants": {
+                "low": {
+                  "bitrate": 96,
+                  "file_url": null,
+                  "file_size": 13000000,
+                  "label": "13 MB"
+                },
+                "medium": {
+                  "bitrate": 128,
+                  "file_url": null,
+                  "file_size": 17000000,
+                  "label": "17 MB"
+                },
+                "high": {
+                  "bitrate": 320,
+                  "file_url": null,
+                  "file_size": 41000000,
+                  "label": "41 MB"
+                }
+              }
+            },
+            "availability": {
+              "from": "2021-07-15T01:14:48Z",
+              "to": "2021-08-14T01:13:00Z",
+              "label": "Available for 29 days"
+            },
+            "release": {
+              "date": "2021-07-15T00:00:00Z",
+              "label": "15 Jul 2021"
+            },
+            "guidance": {
+              "competition_warning": false,
+              "warnings": null
+            },
+            "activities": [],
+            "uris": [
+              {
+                "type": "latest",
+                "id": null,
+                "label": "Latest",
+                "uri": "/v2/programmes/playable?container=m000m5dl&sort=sequential&type=episode&experience=domestic"
+              }
+            ],
+            "play_context": null,
+            "recommendation": null
+          }
+        },
+        {
+          "type": "broadcast_summary",
+          "id": "p09mhxv8",
+          "urn": "urn:bbc:radio:episode:m000xr5j",
+          "start": "2021-07-15T01:13:00Z",
+          "end": "2021-07-15T01:30:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 1020,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "The YUNGBLUD Podcast",
+            "secondary": "Lena & Josie",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "Yungblud speaks to Lena & Josie about losing a loved one to suicide.",
+            "medium": null,
+            "long": "In 2019 Lena lost her boyfriend Liam to suicide. She applied to come on the podcast to highlight that it’s okay to be different. After his death, Liam’s family took Lena under their wing, and she has become close with his sister Josie, who is joining her to share Liam's story with Yungblud. \n\nDetails of organisations offering information and support on mental health are available at bbc.co.uk/actionline"
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08svpcd.jpg",
+          "container": {
+            "type": "brand",
+            "id": "p08stzr6",
+            "urn": "urn:bbc:radio:brand:p08stzr6",
+            "title": "The YUNGBLUD Podcast",
+            "activities": []
+          },
+          "playable_item": {
+            "type": "playable_item",
+            "id": "p09pdysn",
+            "urn": "urn:bbc:radio:episode:m000xr5j",
+            "network": {
+              "id": "bbc_sounds_podcasts",
+              "key": "podcasts",
+              "short_title": "Sounds",
+              "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_sounds_podcasts/{type}_{size}.{format}"
+            },
+            "titles": {
+              "primary": "The YUNGBLUD Podcast",
+              "secondary": "Lena & Josie",
+              "tertiary": null
+            },
+            "synopses": {
+              "short": "Yungblud speaks to Lena & Josie about losing a loved one to suicide.",
+              "medium": null,
+              "long": "In 2019 Lena lost her boyfriend Liam to suicide. She applied to come on the podcast to highlight that it’s okay to be different. After his death, Liam’s family took Lena under their wing, and she has become close with his sister Josie, who is joining her to share Liam's story with Yungblud. \n\nDetails of organisations offering information and support on mental health are available at bbc.co.uk/actionline"
+            },
+            "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08svpcd.jpg",
+            "duration": {
+              "value": 1009,
+              "label": "16 mins"
+            },
+            "progress": null,
+            "container": {
+              "type": "brand",
+              "id": "p08stzr6",
+              "urn": "urn:bbc:radio:brand:p08stzr6",
+              "title": "The YUNGBLUD Podcast",
+              "synopses": {
+                "short": "Yungblud talks to friends and fans about the big stuff going on in their lives.",
+                "medium": "Singer, songwriter and all-round musician Yungblud talks to friends and fans about the big stuff going on in their lives. Expect lots of fun, chaos and mischief.",
+                "long": null
+              },
+              "activities": []
+            },
+            "download": {
+              "type": "non_drm",
+              "quality_variants": {
+                "low": {
+                  "bitrate": 128,
+                  "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p09pdysn.mp3",
+                  "file_size": 17000000,
+                  "label": "17 MB"
+                },
+                "medium": {
+                  "bitrate": 128,
+                  "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p09pdysn.mp3",
+                  "file_size": 17000000,
+                  "label": "17 MB"
+                },
+                "high": {
+                  "bitrate": 128,
+                  "file_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p09pdysn.mp3",
+                  "file_size": 17000000,
+                  "label": "17 MB"
+                }
+              }
+            },
+            "availability": {
+              "from": "2021-07-15T01:30:00Z",
+              "to": null,
+              "label": "Available for over a year"
+            },
+            "release": {
+              "date": "2021-07-15T00:00:00Z",
+              "label": "15 Jul 2021"
+            },
+            "guidance": {
+              "competition_warning": false,
+              "warnings": {
+                "short": "Contains strong language and some upsetting scenes.",
+                "long": "Contains strong language and some scenes which some viewers may find upsetting."
+              }
+            },
+            "activities": [],
+            "uris": [
+              {
+                "type": "latest",
+                "id": null,
+                "label": "Latest",
+                "uri": "/v2/programmes/playable?container=p08stzr6&sort=sequential&type=episode&experience=domestic"
+              }
+            ],
+            "play_context": null,
+            "recommendation": null
+          }
+        },
+        {
+          "type": "broadcast_summary",
+          "id": "p09mhxv9",
+          "urn": "urn:bbc:radio:episode:m000xr5l",
+          "start": "2021-07-15T01:30:00Z",
+          "end": "2021-07-15T02:00:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 1800,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Radio 1 Playlists",
+            "secondary": "15/07/2021",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "The sound of Radio 1, uninterrupted...",
+            "medium": "The sound of Radio 1, uninterrupted...",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08qxzl1.jpg",
+          "container": {
+            "type": "brand",
+            "id": "m000mtcg",
+            "urn": "urn:bbc:radio:brand:m000mtcg",
+            "title": "Radio 1 Playlists",
+            "activities": []
+          },
+          "playable_item": {
+            "type": "playable_item",
+            "id": "m000xr5k",
+            "urn": "urn:bbc:radio:episode:m000xr5l",
+            "network": {
+              "id": "bbc_radio_one",
+              "key": "radio1",
+              "short_title": "Radio 1",
+              "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+            },
+            "titles": {
+              "primary": "Radio 1 Playlists",
+              "secondary": "15/07/2021",
+              "tertiary": null
+            },
+            "synopses": {
+              "short": "The sound of Radio 1, uninterrupted...",
+              "medium": "The sound of Radio 1, uninterrupted...",
+              "long": null
+            },
+            "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p08qxzl1.jpg",
+            "duration": {
+              "value": 1800,
+              "label": "30 mins"
+            },
+            "progress": null,
+            "container": {
+              "type": "brand",
+              "id": "m000mtcg",
+              "urn": "urn:bbc:radio:brand:m000mtcg",
+              "title": "Radio 1 Playlists",
+              "synopses": {
+                "short": "The sound of Radio 1...",
+                "medium": "The sound of Radio 1...",
+                "long": null
+              },
+              "activities": []
+            },
+            "download": {
+              "type": "drm",
+              "quality_variants": {
+                "low": {
+                  "bitrate": 96,
+                  "file_url": null,
+                  "file_size": 25000000,
+                  "label": "25 MB"
+                },
+                "medium": {
+                  "bitrate": 128,
+                  "file_url": null,
+                  "file_size": 33000000,
+                  "label": "33 MB"
+                },
+                "high": {
+                  "bitrate": 320,
+                  "file_url": null,
+                  "file_size": 81000000,
+                  "label": "81 MB"
+                }
+              }
+            },
+            "availability": {
+              "from": "2021-07-15T02:01:52Z",
+              "to": "2021-08-14T02:00:00Z",
+              "label": "Available for 29 days"
+            },
+            "release": {
+              "date": "2021-07-15T00:00:00Z",
+              "label": "15 Jul 2021"
+            },
+            "guidance": {
+              "competition_warning": false,
+              "warnings": null
+            },
+            "activities": [],
+            "uris": [
+              {
+                "type": "latest",
+                "id": null,
+                "label": "Latest",
+                "uri": "/v2/programmes/playable?container=m000mtcg&sort=sequential&type=episode&experience=domestic"
+              }
+            ],
+            "play_context": null,
+            "recommendation": null
+          }
+        },
+        {
+          "type": "broadcast_summary",
+          "id": "p09mhxvc",
+          "urn": "urn:bbc:radio:episode:m000xr5n",
+          "start": "2021-07-15T02:00:00Z",
+          "end": "2021-07-15T03:00:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 3600,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Radio 1's Ibiza Anthems",
+            "secondary": "Listen to 1 hour of FEEL GOOD dance anthems from Jax Jones, Daft Punk, Duke Dumont and more!",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "60 minutes of EPIC Ibiza vibes to get the party started!",
+            "medium": "60 minutes of EPIC Ibiza vibes to get the party started!",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09lvxt3.jpg",
+          "container": {
+            "type": "brand",
+            "id": "m000xf54",
+            "urn": "urn:bbc:radio:brand:m000xf54",
+            "title": "Radio 1's Ibiza Anthems",
+            "activities": []
+          },
+          "playable_item": {
+            "type": "playable_item",
+            "id": "m000xr5m",
+            "urn": "urn:bbc:radio:episode:m000xr5n",
+            "network": {
+              "id": "bbc_radio_one",
+              "key": "radio1",
+              "short_title": "Radio 1",
+              "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+            },
+            "titles": {
+              "primary": "Radio 1's Ibiza Anthems",
+              "secondary": "Listen to 1 hour of FEEL GOOD dance anthems from Jax Jones, Daft Punk, Duke Dumont and more!",
+              "tertiary": null
+            },
+            "synopses": {
+              "short": "60 minutes of EPIC Ibiza vibes to get the party started!",
+              "medium": "60 minutes of EPIC Ibiza vibes to get the party started!",
+              "long": null
+            },
+            "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09lvxt3.jpg",
+            "duration": {
+              "value": 3600,
+              "label": "60 mins"
+            },
+            "progress": null,
+            "container": {
+              "type": "brand",
+              "id": "m000xf54",
+              "urn": "urn:bbc:radio:brand:m000xf54",
+              "title": "Radio 1's Ibiza Anthems",
+              "synopses": {
+                "short": "Huge anthems guaranteed to get you moving!",
+                "medium": "Huge anthems guaranteed to get you moving!",
+                "long": null
+              },
+              "activities": []
+            },
+            "download": {
+              "type": "drm",
+              "quality_variants": {
+                "low": {
+                  "bitrate": 96,
+                  "file_url": null,
+                  "file_size": 49000000,
+                  "label": "49 MB"
+                },
+                "medium": {
+                  "bitrate": 128,
+                  "file_url": null,
+                  "file_size": 65000000,
+                  "label": "65 MB"
+                },
+                "high": {
+                  "bitrate": 320,
+                  "file_url": null,
+                  "file_size": 160000000,
+                  "label": "160 MB"
+                }
+              }
+            },
+            "availability": {
+              "from": "2021-07-15T03:01:51Z",
+              "to": "2021-08-14T03:00:00Z",
+              "label": "Available for 29 days"
+            },
+            "release": {
+              "date": "2021-07-15T00:00:00Z",
+              "label": "15 Jul 2021"
+            },
+            "guidance": {
+              "competition_warning": false,
+              "warnings": null
+            },
+            "activities": [],
+            "uris": [
+              {
+                "type": "latest",
+                "id": null,
+                "label": "Latest",
+                "uri": "/v2/programmes/playable?container=m000xf54&sort=sequential&type=episode&experience=domestic"
+              }
+            ],
+            "play_context": null,
+            "recommendation": null
+          }
+        },
+        {
+          "type": "broadcast_summary",
+          "id": "p09mhxvd",
+          "urn": "urn:bbc:radio:episode:m000xr5q",
+          "start": "2021-07-15T03:00:00Z",
+          "end": "2021-07-15T04:00:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 3600,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Radio 1 Dance",
+            "secondary": "24/7 Dance...",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "Classic hits and the best new dance tracks.",
+            "medium": "Classic hits and the best new dance tracks.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p090hlbf.jpg",
+          "container": {
+            "type": "brand",
+            "id": "m0009y7t",
+            "urn": "urn:bbc:radio:brand:m0009y7t",
+            "title": "Radio 1 Dance",
+            "activities": []
+          },
+          "playable_item": {
+            "type": "playable_item",
+            "id": "m000xr5p",
+            "urn": "urn:bbc:radio:episode:m000xr5q",
+            "network": {
+              "id": "bbc_radio_one",
+              "key": "radio1",
+              "short_title": "Radio 1",
+              "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+            },
+            "titles": {
+              "primary": "Radio 1 Dance",
+              "secondary": "24/7 Dance...",
+              "tertiary": null
+            },
+            "synopses": {
+              "short": "Classic hits and the best new dance tracks.",
+              "medium": "Classic hits and the best new dance tracks.",
+              "long": null
+            },
+            "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p090hlbf.jpg",
+            "duration": {
+              "value": 3600,
+              "label": "60 mins"
+            },
+            "progress": null,
+            "container": {
+              "type": "brand",
+              "id": "m0009y7t",
+              "urn": "urn:bbc:radio:brand:m0009y7t",
+              "title": "Radio 1 Dance",
+              "synopses": {
+                "short": "Current, classic and future dance hits.",
+                "medium": "Current, classic and future dance hits.",
+                "long": null
+              },
+              "activities": []
+            },
+            "download": {
+              "type": "drm",
+              "quality_variants": {
+                "low": {
+                  "bitrate": 96,
+                  "file_url": null,
+                  "file_size": 49000000,
+                  "label": "49 MB"
+                },
+                "medium": {
+                  "bitrate": 128,
+                  "file_url": null,
+                  "file_size": 65000000,
+                  "label": "65 MB"
+                },
+                "high": {
+                  "bitrate": 320,
+                  "file_url": null,
+                  "file_size": 160000000,
+                  "label": "160 MB"
+                }
+              }
+            },
+            "availability": {
+              "from": "2021-07-15T04:02:06Z",
+              "to": "2021-08-14T09:00:00Z",
+              "label": "Available for 29 days"
+            },
+            "release": {
+              "date": "2021-07-15T00:00:00Z",
+              "label": "15 Jul 2021"
+            },
+            "guidance": {
+              "competition_warning": false,
+              "warnings": null
+            },
+            "activities": [],
+            "uris": [
+              {
+                "type": "latest",
+                "id": null,
+                "label": "Latest",
+                "uri": "/v2/programmes/playable?container=m0009y7t&sort=sequential&type=episode&experience=domestic"
+              }
+            ],
+            "play_context": null,
+            "recommendation": null
+          }
+        },
+        {
+          "type": "broadcast_summary",
+          "id": "p09mhxvf",
+          "urn": "urn:bbc:radio:episode:m000xr5s",
+          "start": "2021-07-15T04:00:00Z",
+          "end": "2021-07-15T06:00:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 7200,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Radio 1 Early Breakfast",
+            "secondary": "with Arielle Free",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "Arielle has Radio 1's Early Breakfast.",
+            "medium": "Arielle has Radio 1's Early Breakfast.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09cj7tb.jpg",
+          "container": {
+            "type": "brand",
+            "id": "m000qx3p",
+            "urn": "urn:bbc:radio:brand:m000qx3p",
+            "title": "Radio 1 Early Breakfast",
+            "activities": []
+          },
+          "playable_item": {
+            "type": "playable_item",
+            "id": "m000xr5r",
+            "urn": "urn:bbc:radio:episode:m000xr5s",
+            "network": {
+              "id": "bbc_radio_one",
+              "key": "radio1",
+              "short_title": "Radio 1",
+              "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+            },
+            "titles": {
+              "primary": "Radio 1 Early Breakfast",
+              "secondary": "with Arielle Free",
+              "tertiary": null
+            },
+            "synopses": {
+              "short": "Arielle has Radio 1's Early Breakfast.",
+              "medium": "Arielle has Radio 1's Early Breakfast.",
+              "long": null
+            },
+            "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09cj7tb.jpg",
+            "duration": {
+              "value": 7200,
+              "label": "120 mins"
+            },
+            "progress": null,
+            "container": {
+              "type": "brand",
+              "id": "m000qx3p",
+              "urn": "urn:bbc:radio:brand:m000qx3p",
+              "title": "Radio 1 Early Breakfast",
+              "synopses": {
+                "short": "The one for those getting up and those still up!",
+                "medium": "The one for those getting up and those still up!",
+                "long": null
+              },
+              "activities": []
+            },
+            "download": {
+              "type": "drm",
+              "quality_variants": {
+                "low": {
+                  "bitrate": 96,
+                  "file_url": null,
+                  "file_size": 97000000,
+                  "label": "97 MB"
+                },
+                "medium": {
+                  "bitrate": 128,
+                  "file_url": null,
+                  "file_size": 128000000,
+                  "label": "128 MB"
+                },
+                "high": {
+                  "bitrate": 320,
+                  "file_url": null,
+                  "file_size": 318000000,
+                  "label": "318 MB"
+                }
+              }
+            },
+            "availability": {
+              "from": "2021-07-15T06:02:08Z",
+              "to": "2021-08-14T06:00:00Z",
+              "label": "Available for 29 days"
+            },
+            "release": {
+              "date": "2021-07-15T00:00:00Z",
+              "label": "15 Jul 2021"
+            },
+            "guidance": {
+              "competition_warning": false,
+              "warnings": null
+            },
+            "activities": [],
+            "uris": [
+              {
+                "type": "latest",
+                "id": null,
+                "label": "Latest",
+                "uri": "/v2/programmes/playable?container=m000qx3p&sort=sequential&type=episode&experience=domestic"
+              }
+            ],
+            "play_context": null,
+            "recommendation": null
+          }
+        },
+        {
+          "type": "broadcast_summary",
+          "id": "p09mhg2r",
+          "urn": "urn:bbc:radio:episode:m000xsp5",
+          "start": "2021-07-15T06:00:00Z",
+          "end": "2021-07-15T09:00:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 10800,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Radio 1 Breakfast with Greg James",
+            "secondary": "15/07/2021",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "Morning nonsense, star listeners and all the latest things...",
+            "medium": "Morning nonsense, star listeners and all the latest things...",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09b0f91.jpg",
+          "container": {
+            "type": "brand",
+            "id": "b0080x5m",
+            "urn": "urn:bbc:radio:brand:b0080x5m",
+            "title": "Radio 1 Breakfast with Greg James",
+            "activities": []
+          },
+          "playable_item": {
+            "type": "playable_item",
+            "id": "m000xsp4",
+            "urn": "urn:bbc:radio:episode:m000xsp5",
+            "network": {
+              "id": "bbc_radio_one",
+              "key": "radio1",
+              "short_title": "Radio 1",
+              "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+            },
+            "titles": {
+              "primary": "Radio 1 Breakfast with Greg James",
+              "secondary": "15/07/2021",
+              "tertiary": null
+            },
+            "synopses": {
+              "short": "Morning nonsense, star listeners and all the latest things...",
+              "medium": "Morning nonsense, star listeners and all the latest things...",
+              "long": null
+            },
+            "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09b0f91.jpg",
+            "duration": {
+              "value": 10800,
+              "label": "180 mins"
+            },
+            "progress": null,
+            "container": {
+              "type": "brand",
+              "id": "b0080x5m",
+              "urn": "urn:bbc:radio:brand:b0080x5m",
+              "title": "Radio 1 Breakfast with Greg James",
+              "synopses": {
+                "short": "Morning nonsense, star listeners and all the latest things...",
+                "medium": "Morning nonsense, star listeners and all the latest things...",
+                "long": null
+              },
+              "activities": []
+            },
+            "download": {
+              "type": "drm",
+              "quality_variants": {
+                "low": {
+                  "bitrate": 96,
+                  "file_url": null,
+                  "file_size": 144000000,
+                  "label": "144 MB"
+                },
+                "medium": {
+                  "bitrate": 128,
+                  "file_url": null,
+                  "file_size": 192000000,
+                  "label": "192 MB"
+                },
+                "high": {
+                  "bitrate": 320,
+                  "file_url": null,
+                  "file_size": 477000000,
+                  "label": "477 MB"
+                }
+              }
+            },
+            "availability": {
+              "from": "2021-07-15T09:02:50Z",
+              "to": "2021-08-14T09:00:00Z",
+              "label": "Available for 29 days"
+            },
+            "release": {
+              "date": "2021-07-15T00:00:00Z",
+              "label": "15 Jul 2021"
+            },
+            "guidance": {
+              "competition_warning": false,
+              "warnings": null
+            },
+            "activities": [],
+            "uris": [
+              {
+                "type": "latest",
+                "id": null,
+                "label": "Latest",
+                "uri": "/v2/programmes/playable?container=b0080x5m&sort=sequential&type=episode&experience=domestic"
+              }
+            ],
+            "play_context": null,
+            "recommendation": null
+          }
+        },
+        {
+          "type": "broadcast_summary",
+          "id": "p09mhg2v",
+          "urn": "urn:bbc:radio:episode:m000xsp7",
+          "start": "2021-07-15T09:00:00Z",
+          "end": "2021-07-15T09:32:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 1920,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Radio 1 Anthems",
+            "secondary": "with Greg James",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "Big anthems and tunes you haven't heard in ages!",
+            "medium": "Big anthems and tunes you haven't heard in ages!",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p091jz16.jpg",
+          "container": {
+            "type": "brand",
+            "id": "b094db4n",
+            "urn": "urn:bbc:radio:brand:b094db4n",
+            "title": "Radio 1 Anthems",
+            "activities": []
+          },
+          "playable_item": null
+        },
+        {
+          "type": "broadcast_summary",
+          "id": "p09mhg2w",
+          "urn": "urn:bbc:radio:episode:m000xsp9",
+          "start": "2021-07-15T09:32:00Z",
+          "end": "2021-07-15T10:02:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 1800,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Radio 1 Anthems",
+            "secondary": "with Clara Amfo",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "Big anthems and tunes you haven't heard in ages!",
+            "medium": "Big anthems and tunes you haven't heard in ages!",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p07t89mr.jpg",
+          "container": {
+            "type": "brand",
+            "id": "b094db4n",
+            "urn": "urn:bbc:radio:brand:b094db4n",
+            "title": "Radio 1 Anthems",
+            "activities": []
+          },
+          "playable_item": null
+        },
+        {
+          "type": "broadcast_summary",
+          "id": "p09mhg2y",
+          "urn": "urn:bbc:radio:episode:m000xspc",
+          "start": "2021-07-15T10:02:00Z",
+          "end": "2021-07-15T11:45:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 6180,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Clara Amfo",
+            "secondary": "15/07/2021",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "The home of Radio 1's Live Lounge.",
+            "medium": "The home of Radio 1's Live Lounge.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09b0gd5.jpg",
+          "container": {
+            "type": "brand",
+            "id": "b039rx03",
+            "urn": "urn:bbc:radio:brand:b039rx03",
+            "title": "Clara Amfo",
+            "activities": []
+          },
+          "playable_item": null
+        },
+        {
+          "type": "broadcast_summary",
+          "id": "p09mhg30",
+          "urn": "urn:bbc:radio:episode:m000xspf",
+          "start": "2021-07-15T11:45:00Z",
+          "end": "2021-07-15T12:00:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 900,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Newsbeat",
+            "secondary": "15/07/2021",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "The latest news from around the UK and around the world.",
+            "medium": "The latest news from around the UK and around the world.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p06s6rc4.jpg",
+          "container": {
+            "type": "brand",
+            "id": "b006wkry",
+            "urn": "urn:bbc:radio:brand:b006wkry",
+            "title": "Newsbeat",
+            "activities": []
+          },
+          "playable_item": null
+        },
+        {
+          "type": "broadcast_summary",
+          "id": "p09mhg33",
+          "urn": "urn:bbc:radio:episode:m000xsph",
+          "start": "2021-07-15T12:00:00Z",
+          "end": "2021-07-15T14:32:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 9120,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Scott Mills",
+            "secondary": "15/07/2021",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "Scott and Chris entertain the nation.",
+            "medium": "Scott and Chris entertain the nation.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09b0gqt.jpg",
+          "container": {
+            "type": "brand",
+            "id": "b006wkt4",
+            "urn": "urn:bbc:radio:brand:b006wkt4",
+            "title": "Scott Mills",
+            "activities": []
+          },
+          "playable_item": null
+        },
+        {
+          "type": "broadcast_summary",
+          "id": "p09mhg34",
+          "urn": "urn:bbc:radio:episode:m000xspk",
+          "start": "2021-07-15T14:32:00Z",
+          "end": "2021-07-15T16:45:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 7980,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Nick Grimshaw",
+            "secondary": "Going Home Anthems",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "Grimmy has 30 minutes of anthems for your Thursday afternoon!",
+            "medium": "Grimmy has 30 minutes of anthems for your Thursday afternoon!",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09b0lnc.jpg",
+          "container": {
+            "type": "brand",
+            "id": "b01mrh21",
+            "urn": "urn:bbc:radio:brand:b01mrh21",
+            "title": "Nick Grimshaw",
+            "activities": []
+          },
+          "playable_item": null
+        },
+        {
+          "type": "broadcast_summary",
+          "id": "p09mhg36",
+          "urn": "urn:bbc:radio:episode:m000xspm",
+          "start": "2021-07-15T16:45:00Z",
+          "end": "2021-07-15T17:00:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 900,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Newsbeat",
+            "secondary": "15/07/2021",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "The latest news from around the UK and around the world.",
+            "medium": "The latest news from around the UK and around the world.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p06s6rc4.jpg",
+          "container": {
+            "type": "brand",
+            "id": "b006wkry",
+            "urn": "urn:bbc:radio:brand:b006wkry",
+            "title": "Newsbeat",
+            "activities": []
+          },
+          "playable_item": null
+        },
+        {
+          "type": "broadcast_summary",
+          "id": "p09mhg37",
+          "urn": "urn:bbc:radio:episode:m000xspp",
+          "start": "2021-07-15T17:00:00Z",
+          "end": "2021-07-15T19:00:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 7200,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Radio 1's Future Sounds with Annie Mac",
+            "secondary": "Mahalia Hottest Record + The Streets co-host",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "A journey of musical discovery and recommendation.",
+            "medium": "A journey of musical discovery and recommendation.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09my23f.jpg",
+          "container": {
+            "type": "brand",
+            "id": "b006wkh9",
+            "urn": "urn:bbc:radio:brand:b006wkh9",
+            "title": "Radio 1's Future Sounds with Annie Mac",
+            "activities": []
+          },
+          "playable_item": null
+        },
+        {
+          "type": "broadcast_summary",
+          "id": "p09mhg38",
+          "urn": "urn:bbc:radio:episode:m000xspr",
+          "start": "2021-07-15T19:00:00Z",
+          "end": "2021-07-15T20:30:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 5400,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Rickie, Melvin and Charlie",
+            "secondary": "Night Time Requests",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "You’re in control, picking the tunes on the Night Time Requests.",
+            "medium": "You’re in control, picking the tunes on the Night Time Requests.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09b0jb7.jpg",
+          "container": {
+            "type": "brand",
+            "id": "m0003ln4",
+            "urn": "urn:bbc:radio:brand:m0003ln4",
+            "title": "Rickie, Melvin and Charlie",
+            "activities": []
+          },
+          "playable_item": null
+        },
+        {
+          "type": "broadcast_summary",
+          "id": "p09mhg39",
+          "urn": "urn:bbc:radio:episode:m000xspt",
+          "start": "2021-07-15T20:30:00Z",
+          "end": "2021-07-15T21:00:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 1800,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Club Charlie",
+            "secondary": "15/07/2021",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "Charlie Hedges goes in the mix with nothing but high-energy house beats.",
+            "medium": "Charlie Hedges goes in the mix with nothing but high-energy house beats.",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09bk7pn.jpg",
+          "container": {
+            "type": "brand",
+            "id": "m000szq4",
+            "urn": "urn:bbc:radio:brand:m000szq4",
+            "title": "Club Charlie",
+            "activities": []
+          },
+          "playable_item": null
+        },
+        {
+          "type": "broadcast_summary",
+          "id": "p09mhg3c",
+          "urn": "urn:bbc:radio:episode:m000xspw",
+          "start": "2021-07-15T21:00:00Z",
+          "end": "2021-07-15T23:00:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 7200,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Radio 1's Indie Show with Jack Saunders",
+            "secondary": "gglum Next Wave",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "The best new indie and alternative music from around the world!",
+            "medium": "The best new indie and alternative music from around the world!",
+            "long": "Jack introduces you to 18-year-old singer/songwriter Ella Smoker, aka gglum, in Next Wave and plays the best new indie and alternative music from around the world!"
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09b26t7.jpg",
+          "container": {
+            "type": "brand",
+            "id": "m00008zy",
+            "urn": "urn:bbc:radio:brand:m00008zy",
+            "title": "Radio 1's Indie Show with Jack Saunders",
+            "activities": []
+          },
+          "playable_item": null
+        },
+        {
+          "type": "broadcast_summary",
+          "id": "p09mhg3d",
+          "urn": "urn:bbc:radio:episode:m000xspy",
+          "start": "2021-07-15T23:00:00Z",
+          "end": "2021-07-16T01:00:00Z",
+          "service_id": "bbc_radio_one",
+          "duration": 7200,
+          "network": {
+            "id": "bbc_radio_one",
+            "key": "radio1",
+            "short_title": "Radio 1",
+            "logo_url": "https://sounds.files.bbci.co.uk/2.3.0/networks/bbc_radio_one/{type}_{size}.{format}"
+          },
+          "titles": {
+            "primary": "Radio 1's Soundsystem with Jeremiah Asiamah",
+            "secondary": "16/07/2021",
+            "tertiary": ""
+          },
+          "synopses": {
+            "short": "Jeremiah brings the carnival vibes...",
+            "medium": "Jeremiah brings the carnival vibes...",
+            "long": null
+          },
+          "image_url": "https://ichef.bbci.co.uk/images/ic/{recipe}/p09b0mkp.jpg",
+          "container": {
+            "type": "brand",
+            "id": "m000myrd",
+            "urn": "urn:bbc:radio:brand:m000myrd",
+            "title": "Radio 1's Soundsystem with Jeremiah Asiamah",
+            "activities": []
+          },
+          "playable_item": null
+        }
+      ],
+      "image_url": null
+    }
+  ]
+}
